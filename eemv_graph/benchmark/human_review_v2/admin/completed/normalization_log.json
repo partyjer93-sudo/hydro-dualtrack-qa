@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "normalization": [
+    {
+      "file": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\packages\\response_annotator_A_已标注.csv",
+      "sha256": "27588961a7192d282a82b69b96164a1e0939ef6acef9ef2341fdfa2c5da672af",
+      "change": "empty first header -> blind_id",
+      "data_rows_changed": 0
+    }
+  ],
+  "B_copy": {
+    "file": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\annotator_B\\response_annotator_B.csv",
+    "sha256": "6cf4c15e6f8c97396ba8cac6358bb8ff056fef25ab0be7e2ac2affd4f15de44b",
+    "change": "none"
+  }
+}

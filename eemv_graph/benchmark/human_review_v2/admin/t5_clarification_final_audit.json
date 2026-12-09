@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "n_t5_clarification_items": 20,
+  "t5_clarification_decisions": {
+    "DROP": 2,
+    "KEEP": 18
+  },
+  "final_human_decision_counts": {
+    "PASS": 70,
+    "EXCLUDE": 2,
+    "REVISE": 8
+  },
+  "proposed_v3_action_counts": {
+    "KEEP": 70,
+    "DROP_AND_REPLACE": 2,
+    "REVISE": 8
+  },
+  "revision_qids": [
+    "TST-158",
+    "TST-166",
+    "TST-208",
+    "TST-242",
+    "TST-243",
+    "TST-300",
+    "TST-301",
+    "TST-318"
+  ],
+  "drop_and_replace_qids": [
+    "TST-336",
+    "TST-352"
+  ],
+  "original_adjudication_preserved": true,
+  "t5_clarification_source_preserved": true,
+  "benchmark_data_hashes_unchanged": true,
+  "v3_actions_applied": true,
+  "errors": [],
+  "sha256": {
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\benchmark_human_review_receipt.json": "ad2e10a63125514a5da513e8f212be14af737690e5e6fd16687a2b798506611a",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\completed\\results\\t5_clarification_completed_raw.csv": "27fa6f7a3194f4e8fdd8dc4bc2292ce12d8a211d85deca8d72bcfaa88530c202",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_clarification_completed_audit.json": "9be6995fdb14e6ff52f2047bb529c6819a24f90ebf1ebad4822179acf8e4d85e",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\eval\\results\\final_receipts_v2.json": "6e4a1629fe2820750bc377daa4ccb2e4fd580165c8f5825ca9075bdea34d614b"
+  }
+}

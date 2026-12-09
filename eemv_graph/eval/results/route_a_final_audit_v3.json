@@ -1,0 +1,98 @@
+{
+  "generated_date": "2026-11-24",
+  "status": "PASS",
+  "benchmark_version": "v3",
+  "n_main_methods_per_backbone": 8,
+  "n_retrieval_questions": 320,
+  "n_per_type_ablation_cells": 30,
+  "token_rows_verified": 6400,
+  "exact_prompt_matches": 6400,
+  "efficiency_api_calls": 0,
+  "targeted_rerun_api_calls": 277,
+  "targeted_rerun_cache_hits": 103,
+  "human_review_agreement_headline": {
+    "answerable_from_evidence": {
+      "n_agree": 79,
+      "n": 80,
+      "observed_agreement_po": 0.9875,
+      "expected_agreement_pe": 0.5975,
+      "cohen_kappa": 0.968944,
+      "kappa_ci95": [
+        0.89704,
+        1.0
+      ],
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.73125
+    },
+    "evidence_sufficient": {
+      "n_agree": 74,
+      "n": 80,
+      "observed_agreement_po": 0.925,
+      "expected_agreement_pe": 0.576563,
+      "cohen_kappa": 0.822878,
+      "kappa_ci95": [
+        0.691781,
+        0.940097
+      ],
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.725
+    },
+    "benchmark_decision": {
+      "n_agree": 60,
+      "n": 80,
+      "observed_agreement_po": 0.75,
+      "expected_agreement_pe": 0.519687,
+      "cohen_kappa": 0.479506,
+      "kappa_ci95": [
+        0.356568,
+        0.60368
+      ],
+      "dominant_category": "PASS",
+      "dominant_rating_share": 0.7
+    },
+    "question_clear": {
+      "n_agree": 74,
+      "n": 80,
+      "observed_agreement_po": 0.925,
+      "expected_agreement_pe": 0.914062,
+      "cohen_kappa": 0.127273,
+      "kappa_ci95": [
+        -0.01983,
+        0.327731
+      ],
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.95625
+    }
+  },
+  "sha256": {
+    "benchmark/dev_100_v3.jsonl": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+    "benchmark/test_400_v3.jsonl": "20c27a4946eed58262ec740d1601935c44c39236f59537dca3112a162e721636",
+    "benchmark/hydro_multihop_500_v3.jsonl": "7cb61ecf68187c1c04b2b77080898725a5a4cc06098560fe99091412384d8ab2",
+    "benchmark/benchmark_manifest_v3.json": "909f1c35b9e8aa0cd38b39faa31dab64e05b43d0654071b647b7125a6daabcbe",
+    "benchmark/benchmark_validation_v3.json": "2803dd31d92f99e78c52ac3e170489284c0b2a7d76a6e4ecb50a3dfe0ce8b058",
+    "benchmark/benchmark_qc_diff_v3.json": "d92c96513383d6299b49c013457c660003a28e21dfb1988f6ed37410207cc581",
+    "human_review/agreement_contingency_tables.json": "040f6eb283a7157c1443d6f46353b533f824522a68b77e50b6e9a71c449ba871",
+    "human_review/agreement_contingency_tables.csv": "bd1a59954b617a54cbe05be8b805f2613afce84620b81a0aede55f58be9bc392",
+    "eval/test_400_v3_main_table.json": "0f2b9a70578389082ee386980912222accb433352abb707e94670eab749eb468",
+    "eval/test_400_v3_ablations.json": "5ca9279bd486a18323ce42a519c06c9113f75d12960dfc342957afafb89a8d7f",
+    "eval/test_400_v3_sensitivity.json": "345249666cde32381f8a55b4d28f73925cce2fa3a9c1b97edb44fe08addb5561",
+    "eval/route_a_statistics_v3.json": "a1a8f5f64c78f9855e0968e1f5418125c98e308de5edba9575a22961e43c897c",
+    "eval/route_a_per_type_ablations_v3.csv": "06ac5a633fed2ae7c4b4e8577a0fbf64bcd5bff9662ea912bd62270f69171332",
+    "eval/route_a_efficiency_v3.json": "d97e369e630686b7251b3c8d93887e77ca6fbfaea0901d9c9b001f4bfd097357",
+    "eval/v3_targeted_api_audit.json": "494401b7e96a250add5cf9805b39e4e6f03e8a41ae503c54b337de665a0ac5a3",
+    "eval/route_a_figures_audit_v3.json": "ca2a435f4cb6b11d28796bde6ccf27e68e21224c8163875db3dc7a013f1cdeaf",
+    "eval/final_receipts_v3.json": "409a2745d2f6d22b828dd6cbbf80847ce94fc5d97853c82ef88591898eed9bfb",
+    "figures/fig1_eemv_hipporag_framework.svg": "23bcd1097e453830da16b63e9c27f1623644de5885a70ac93e47e770a3a59baf",
+    "figures/fig1_eemv_hipporag_framework.png": "f8b60cef4fbf4f9b9497d582a452632a9aef2644cf3bbcb8b836505fb701433e",
+    "figures/fig1_eemv_hipporag_framework.pdf": "983e14deecaf5410111939ba01b3d1c8e1698e1512825414cb07eb2c1fa70da0",
+    "figures/fig2_main_comparison_by_type.svg": "7c138707e78f9d88ab52ff980df62061adf008120619a9359f2e3fd5b007f2b2",
+    "figures/fig2_main_comparison_by_type.png": "6a0933c8faa766806251bae4d7bec833453a258e3ace964911df6c1ab14273b7",
+    "figures/fig2_main_comparison_by_type.pdf": "8b3984f486f30d5c44c1c44586f1e8bec39262c4f0bc37ca142e04e0bf6483f0",
+    "figures/fig3_ablation_study.svg": "b3d307ff6dfd3cebb00051f629a021caca84f8d8ca6330aea3646afc1b7417ae",
+    "figures/fig3_ablation_study.png": "489c6a4e4cb85f059bc4628f12c61e8c9cff47692b1d818d8fae7dd96b48849f",
+    "figures/fig3_ablation_study.pdf": "d0cd51bcde04620fe8b6ea3da591c42e7f6c3fd516b81a8045bf64195af90c37",
+    "figures/fig4_sensitivity_and_pareto.svg": "05d804a4af40b0e4d28f623b90da2ed1967f6aac30e070cffd99651d51780889",
+    "figures/fig4_sensitivity_and_pareto.png": "99a322c56ff8802f13068491ca72e2879babe06218068ef9c5eabb85e5b2e6d4",
+    "figures/fig4_sensitivity_and_pareto.pdf": "369180ee7c8ed4b385ffca7b5aa206c1ac15ebcf55b8053580e8d299390c075f"
+  }
+}

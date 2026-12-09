@@ -1,0 +1,664 @@
+{
+  "benchmark": "test_400_v3.jsonl",
+  "complete": true,
+  "summaries": {
+    "Full_EEMV_HippoRAG": {
+      "n_questions": 400,
+      "n_retrieval_questions": 320,
+      "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+      "overall_strict_acc": 0.905,
+      "overall_strict_ci95": [
+        0.875,
+        0.9325
+      ],
+      "overall_relaxed_acc": 0.945,
+      "overall_token_f1": 0.8483,
+      "ea_precision": 0.0,
+      "ea_recall": 0.0,
+      "ea_f1": 0.0,
+      "citation_coverage": 0.0,
+      "recall_at_5": 0.8788,
+      "recall_at_10": 0.932,
+      "ndcg_at_10": 0.8314,
+      "avg_cpu_ms": 5.979,
+      "avg_context_chars": 4144.9,
+      "by_type": {
+        "T1_single_hop": {
+          "n": 80,
+          "strict_acc": 0.9625,
+          "strict_ci95": [
+            0.9125,
+            1.0
+          ],
+          "relaxed_acc": 0.9625,
+          "token_f1": 0.8254
+        },
+        "T2_static": {
+          "n": 80,
+          "strict_acc": 0.925,
+          "strict_ci95": [
+            0.8625,
+            0.975
+          ],
+          "relaxed_acc": 0.925,
+          "token_f1": 0.7596
+        },
+        "T3_multihop": {
+          "n": 80,
+          "strict_acc": 0.8875,
+          "strict_ci95": [
+            0.8125,
+            0.95
+          ],
+          "relaxed_acc": 0.8875,
+          "token_f1": 0.8081
+        },
+        "T4_aggregation": {
+          "n": 80,
+          "strict_acc": 0.9125,
+          "strict_ci95": [
+            0.85,
+            0.975
+          ],
+          "relaxed_acc": 0.95,
+          "token_f1": 0.8485
+        },
+        "T5_unanswerable": {
+          "n": 80,
+          "strict_acc": 0.8375,
+          "strict_ci95": [
+            0.75,
+            0.9125
+          ],
+          "relaxed_acc": 1.0,
+          "token_f1": 1.0
+        }
+      },
+      "strict_reason_counts": {
+        "numeric_match": 231,
+        "abstained": 14,
+        "wrong_number_or_unit": 4,
+        "descriptive_keywords": 25,
+        "descriptive_mismatch": 5,
+        "numeric_label_match": 39,
+        "missing_extrema_label:第三场拦蓄洪量": 1,
+        "missing_extrema_label:保育中心": 1,
+        "valid_abstention": 67,
+        "fabricated_quantity": 13
+      },
+      "est_prompt_tokens": 3078.5,
+      "model": "deepseek-v4.1-flash",
+      "method": "Full_EEMV_HippoRAG",
+      "pending_qids": []
+    },
+    "wo_Passage_Nodes": {
+      "n_questions": 400,
+      "n_retrieval_questions": 320,
+      "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+      "overall_strict_acc": 0.7325,
+      "overall_strict_ci95": [
+        0.6875,
+        0.7775
+      ],
+      "overall_relaxed_acc": 0.755,
+      "overall_token_f1": 0.7438,
+      "ea_precision": 0.0,
+      "ea_recall": 0.0,
+      "ea_f1": 0.0,
+      "citation_coverage": 0.0,
+      "recall_at_5": 0.8482,
+      "recall_at_10": 0.9178,
+      "ndcg_at_10": 0.7768,
+      "avg_cpu_ms": 5.919,
+      "avg_context_chars": 870.6,
+      "by_type": {
+        "T1_single_hop": {
+          "n": 80,
+          "strict_acc": 0.925,
+          "strict_ci95": [
+            0.8625,
+            0.975
+          ],
+          "relaxed_acc": 0.925,
+          "token_f1": 0.7926
+        },
+        "T2_static": {
+          "n": 80,
+          "strict_acc": 0.6375,
+          "strict_ci95": [
+            0.5375,
+            0.7375
+          ],
+          "relaxed_acc": 0.6375,
+          "token_f1": 0.6064
+        },
+        "T3_multihop": {
+          "n": 80,
+          "strict_acc": 0.7,
+          "strict_ci95": [
+            0.6,
+            0.8
+          ],
+          "relaxed_acc": 0.7,
+          "token_f1": 0.7264
+        },
+        "T4_aggregation": {
+          "n": 80,
+          "strict_acc": 0.5,
+          "strict_ci95": [
+            0.3875,
+            0.6125
+          ],
+          "relaxed_acc": 0.525,
+          "token_f1": 0.6061
+        },
+        "T5_unanswerable": {
+          "n": 80,
+          "strict_acc": 0.9,
+          "strict_ci95": [
+            0.825,
+            0.9625
+          ],
+          "relaxed_acc": 0.9875,
+          "token_f1": 0.9875
+        }
+      },
+      "strict_reason_counts": {
+        "numeric_match": 191,
+        "abstained": 61,
+        "descriptive_mismatch": 25,
+        "descriptive_keywords": 5,
+        "wrong_number_or_unit": 11,
+        "numeric_label_match": 25,
+        "missing_extrema_label:太湖流域累计": 1,
+        "missing_extrema_label:保育中心": 1,
+        "valid_abstention": 72,
+        "failed_to_abstain": 1,
+        "fabricated_quantity": 7
+      },
+      "est_prompt_tokens": 852.0,
+      "model": "deepseek-v4.1-flash",
+      "method": "wo_Passage_Nodes",
+      "pending_qids": []
+    },
+    "wo_Temporal_Weight": {
+      "n_questions": 400,
+      "n_retrieval_questions": 320,
+      "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+      "overall_strict_acc": 0.9175,
+      "overall_strict_ci95": [
+        0.89,
+        0.9425
+      ],
+      "overall_relaxed_acc": 0.945,
+      "overall_token_f1": 0.8481,
+      "ea_precision": 0.0,
+      "ea_recall": 0.0,
+      "ea_f1": 0.0,
+      "citation_coverage": 0.0,
+      "recall_at_5": 0.8794,
+      "recall_at_10": 0.932,
+      "ndcg_at_10": 0.8277,
+      "avg_cpu_ms": 5.941,
+      "avg_context_chars": 4134.9,
+      "by_type": {
+        "T1_single_hop": {
+          "n": 80,
+          "strict_acc": 0.975,
+          "strict_ci95": [
+            0.9375,
+            1.0
+          ],
+          "relaxed_acc": 0.975,
+          "token_f1": 0.8334
+        },
+        "T2_static": {
+          "n": 80,
+          "strict_acc": 0.925,
+          "strict_ci95": [
+            0.8625,
+            0.975
+          ],
+          "relaxed_acc": 0.925,
+          "token_f1": 0.7579
+        },
+        "T3_multihop": {
+          "n": 80,
+          "strict_acc": 0.8875,
+          "strict_ci95": [
+            0.8125,
+            0.95
+          ],
+          "relaxed_acc": 0.8875,
+          "token_f1": 0.8062
+        },
+        "T4_aggregation": {
+          "n": 80,
+          "strict_acc": 0.9,
+          "strict_ci95": [
+            0.825,
+            0.9625
+          ],
+          "relaxed_acc": 0.9375,
+          "token_f1": 0.843
+        },
+        "T5_unanswerable": {
+          "n": 80,
+          "strict_acc": 0.9,
+          "strict_ci95": [
+            0.825,
+            0.9625
+          ],
+          "relaxed_acc": 1.0,
+          "token_f1": 1.0
+        }
+      },
+      "strict_reason_counts": {
+        "numeric_match": 231,
+        "abstained": 13,
+        "wrong_number_or_unit": 5,
+        "descriptive_keywords": 25,
+        "descriptive_mismatch": 5,
+        "numeric_label_match": 39,
+        "missing_extrema_label:第三场拦蓄洪量": 1,
+        "missing_extrema_label:保育中心": 1,
+        "valid_abstention": 72,
+        "fabricated_quantity": 8
+      },
+      "est_prompt_tokens": 3071.7,
+      "model": "deepseek-v4.1-flash",
+      "method": "wo_Temporal_Weight",
+      "pending_qids": []
+    },
+    "wo_Atomic_Closure_Guard_Kept": {
+      "n_questions": 400,
+      "n_retrieval_questions": 320,
+      "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+      "overall_strict_acc": 0.9025,
+      "overall_strict_ci95": [
+        0.8725,
+        0.9325
+      ],
+      "overall_relaxed_acc": 0.94,
+      "overall_token_f1": 0.8461,
+      "ea_precision": 0.0,
+      "ea_recall": 0.0,
+      "ea_f1": 0.0,
+      "citation_coverage": 0.0,
+      "recall_at_5": 0.8788,
+      "recall_at_10": 0.932,
+      "ndcg_at_10": 0.8314,
+      "avg_cpu_ms": 7.213,
+      "avg_context_chars": 4201.3,
+      "by_type": {
+        "T1_single_hop": {
+          "n": 80,
+          "strict_acc": 0.9625,
+          "strict_ci95": [
+            0.9125,
+            1.0
+          ],
+          "relaxed_acc": 0.9625,
+          "token_f1": 0.8214
+        },
+        "T2_static": {
+          "n": 80,
+          "strict_acc": 0.9125,
+          "strict_ci95": [
+            0.85,
+            0.975
+          ],
+          "relaxed_acc": 0.9125,
+          "token_f1": 0.7609
+        },
+        "T3_multihop": {
+          "n": 80,
+          "strict_acc": 0.8875,
+          "strict_ci95": [
+            0.8125,
+            0.95
+          ],
+          "relaxed_acc": 0.8875,
+          "token_f1": 0.8125
+        },
+        "T4_aggregation": {
+          "n": 80,
+          "strict_acc": 0.9125,
+          "strict_ci95": [
+            0.8375,
+            0.975
+          ],
+          "relaxed_acc": 0.9375,
+          "token_f1": 0.8357
+        },
+        "T5_unanswerable": {
+          "n": 80,
+          "strict_acc": 0.8375,
+          "strict_ci95": [
+            0.75,
+            0.9125
+          ],
+          "relaxed_acc": 1.0,
+          "token_f1": 1.0
+        }
+      },
+      "strict_reason_counts": {
+        "numeric_match": 230,
+        "abstained": 15,
+        "descriptive_keywords": 24,
+        "descriptive_mismatch": 6,
+        "wrong_number_or_unit": 3,
+        "numeric_label_match": 40,
+        "missing_extrema_label:第三场拦蓄洪量": 1,
+        "missing_extrema_label:保育中心": 1,
+        "valid_abstention": 67,
+        "fabricated_quantity": 13
+      },
+      "est_prompt_tokens": 3116.9,
+      "method": "wo_Atomic_Closure_Guard_Kept",
+      "model": "deepseek-v4.1-flash",
+      "pending_qids": []
+    },
+    "wo_Aggregation_Guard": {
+      "n_questions": 400,
+      "n_retrieval_questions": 320,
+      "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+      "overall_strict_acc": 0.9025,
+      "overall_strict_ci95": [
+        0.8749,
+        0.9301
+      ],
+      "overall_relaxed_acc": 0.945,
+      "overall_token_f1": 0.8489,
+      "ea_precision": 0.0,
+      "ea_recall": 0.0,
+      "ea_f1": 0.0,
+      "citation_coverage": 0.0,
+      "recall_at_5": 0.8788,
+      "recall_at_10": 0.932,
+      "ndcg_at_10": 0.8314,
+      "avg_cpu_ms": 6.6,
+      "avg_context_chars": 4098.6,
+      "by_type": {
+        "T1_single_hop": {
+          "n": 80,
+          "strict_acc": 0.9625,
+          "strict_ci95": [
+            0.9125,
+            1.0
+          ],
+          "relaxed_acc": 0.9625,
+          "token_f1": 0.8254
+        },
+        "T2_static": {
+          "n": 80,
+          "strict_acc": 0.925,
+          "strict_ci95": [
+            0.8625,
+            0.975
+          ],
+          "relaxed_acc": 0.925,
+          "token_f1": 0.7615
+        },
+        "T3_multihop": {
+          "n": 80,
+          "strict_acc": 0.8875,
+          "strict_ci95": [
+            0.8125,
+            0.95
+          ],
+          "relaxed_acc": 0.8875,
+          "token_f1": 0.8091
+        },
+        "T4_aggregation": {
+          "n": 80,
+          "strict_acc": 0.9125,
+          "strict_ci95": [
+            0.85,
+            0.975
+          ],
+          "relaxed_acc": 0.95,
+          "token_f1": 0.8483
+        },
+        "T5_unanswerable": {
+          "n": 80,
+          "strict_acc": 0.825,
+          "strict_ci95": [
+            0.7375,
+            0.9
+          ],
+          "relaxed_acc": 1.0,
+          "token_f1": 1.0
+        }
+      },
+      "strict_reason_counts": {
+        "numeric_match": 231,
+        "abstained": 14,
+        "wrong_number_or_unit": 4,
+        "descriptive_keywords": 25,
+        "descriptive_mismatch": 5,
+        "numeric_label_match": 39,
+        "missing_extrema_label:第三场拦蓄洪量": 1,
+        "missing_extrema_label:保育中心": 1,
+        "valid_abstention": 66,
+        "fabricated_quantity": 13,
+        "fabricated_final_number": 1
+      },
+      "est_prompt_tokens": 3047.0,
+      "model": "deepseek-v4.1-flash",
+      "method": "wo_Aggregation_Guard",
+      "pending_qids": []
+    },
+    "wo_Synonym_and_Weak": {
+      "n_questions": 400,
+      "n_retrieval_questions": 320,
+      "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+      "overall_strict_acc": 0.9175,
+      "overall_strict_ci95": [
+        0.89,
+        0.9425
+      ],
+      "overall_relaxed_acc": 0.9525,
+      "overall_token_f1": 0.8483,
+      "ea_precision": 0.0,
+      "ea_recall": 0.0,
+      "ea_f1": 0.0,
+      "citation_coverage": 0.0,
+      "recall_at_5": 0.8819,
+      "recall_at_10": 0.9335,
+      "ndcg_at_10": 0.8327,
+      "avg_cpu_ms": 6.255,
+      "avg_context_chars": 4139.6,
+      "by_type": {
+        "T1_single_hop": {
+          "n": 80,
+          "strict_acc": 0.9625,
+          "strict_ci95": [
+            0.9125,
+            1.0
+          ],
+          "relaxed_acc": 0.9625,
+          "token_f1": 0.8235
+        },
+        "T2_static": {
+          "n": 80,
+          "strict_acc": 0.95,
+          "strict_ci95": [
+            0.9,
+            0.9875
+          ],
+          "relaxed_acc": 0.95,
+          "token_f1": 0.7547
+        },
+        "T3_multihop": {
+          "n": 80,
+          "strict_acc": 0.8875,
+          "strict_ci95": [
+            0.8125,
+            0.95
+          ],
+          "relaxed_acc": 0.8875,
+          "token_f1": 0.8104
+        },
+        "T4_aggregation": {
+          "n": 80,
+          "strict_acc": 0.9375,
+          "strict_ci95": [
+            0.875,
+            0.9875
+          ],
+          "relaxed_acc": 0.9625,
+          "token_f1": 0.8527
+        },
+        "T5_unanswerable": {
+          "n": 80,
+          "strict_acc": 0.85,
+          "strict_ci95": [
+            0.7625,
+            0.925
+          ],
+          "relaxed_acc": 1.0,
+          "token_f1": 1.0
+        }
+      },
+      "strict_reason_counts": {
+        "numeric_match": 232,
+        "abstained": 14,
+        "descriptive_keywords": 26,
+        "descriptive_mismatch": 4,
+        "wrong_number_or_unit": 1,
+        "numeric_label_match": 41,
+        "missing_extrema_label:第三场拦蓄洪量": 1,
+        "missing_extrema_label:保育中心": 1,
+        "valid_abstention": 68,
+        "fabricated_quantity": 12
+      },
+      "est_prompt_tokens": 3074.9,
+      "model": "deepseek-v4.1-flash",
+      "method": "wo_Synonym_and_Weak",
+      "pending_qids": []
+    }
+  },
+  "significance_vs_full": {
+    "Full_vs_wo_Passage_Nodes": {
+      "strict": {
+        "delta_acc": 0.1725,
+        "ci95": [
+          0.135,
+          0.21
+        ],
+        "n10_ours_only": 78,
+        "n01_base_only": 9,
+        "mcnemar_p": 0.0,
+        "cohens_g": 0.3966
+      },
+      "relaxed": {
+        "delta_acc": 0.19,
+        "ci95": [
+          0.1525,
+          0.2275
+        ],
+        "n10_ours_only": 78,
+        "n01_base_only": 2,
+        "mcnemar_p": 0.0,
+        "cohens_g": 0.475
+      }
+    },
+    "Full_vs_wo_Temporal_Weight": {
+      "strict": {
+        "delta_acc": -0.0125,
+        "ci95": [
+          -0.03,
+          0.005
+        ],
+        "n10_ours_only": 4,
+        "n01_base_only": 9,
+        "mcnemar_p": 0.266846,
+        "cohens_g": -0.1923
+      },
+      "relaxed": {
+        "delta_acc": 0.0,
+        "ci95": [
+          -0.01,
+          0.01
+        ],
+        "n10_ours_only": 2,
+        "n01_base_only": 2,
+        "mcnemar_p": 1.0,
+        "cohens_g": 0.0
+      }
+    },
+    "Full_vs_wo_Atomic_Closure_Guard_Kept": {
+      "strict": {
+        "delta_acc": 0.0025,
+        "ci95": [
+          -0.0125,
+          0.02
+        ],
+        "n10_ours_only": 6,
+        "n01_base_only": 5,
+        "mcnemar_p": 1.0,
+        "cohens_g": 0.0455
+      },
+      "relaxed": {
+        "delta_acc": 0.005,
+        "ci95": [
+          -0.0075,
+          0.02
+        ],
+        "n10_ours_only": 5,
+        "n01_base_only": 3,
+        "mcnemar_p": 0.726562,
+        "cohens_g": 0.125
+      }
+    },
+    "Full_vs_wo_Aggregation_Guard": {
+      "strict": {
+        "delta_acc": 0.0025,
+        "ci95": [
+          -0.005,
+          0.0125
+        ],
+        "n10_ours_only": 2,
+        "n01_base_only": 1,
+        "mcnemar_p": 1.0,
+        "cohens_g": 0.1667
+      },
+      "relaxed": {
+        "delta_acc": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n10_ours_only": 0,
+        "n01_base_only": 0,
+        "mcnemar_p": 1.0,
+        "cohens_g": 0.0
+      }
+    },
+    "Full_vs_wo_Synonym_and_Weak": {
+      "strict": {
+        "delta_acc": -0.0125,
+        "ci95": [
+          -0.025,
+          -0.0025
+        ],
+        "n10_ours_only": 0,
+        "n01_base_only": 5,
+        "mcnemar_p": 0.0625,
+        "cohens_g": -0.5
+      },
+      "relaxed": {
+        "delta_acc": -0.0075,
+        "ci95": [
+          -0.0175,
+          0.0
+        ],
+        "n10_ours_only": 0,
+        "n01_base_only": 3,
+        "mcnemar_p": 0.25,
+        "cohens_g": -0.5
+      }
+    }
+  }
+}

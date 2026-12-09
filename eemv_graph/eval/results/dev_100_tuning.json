@@ -1,0 +1,78 @@
+{
+  "locked_alpha": 0.5,
+  "locked_beta": 0.5,
+  "grid": [
+    {
+      "alpha": 0.3,
+      "beta": 0.5,
+      "dev_recall_at_5": 0.8637,
+      "dev_ndcg_at_10": 0.8141,
+      "combined_score": 0.8439,
+      "avg_cpu_ms": 6.707
+    },
+    {
+      "alpha": 0.3,
+      "beta": 1.5,
+      "dev_recall_at_5": 0.8575,
+      "dev_ndcg_at_10": 0.8152,
+      "combined_score": 0.8406,
+      "avg_cpu_ms": 6.437
+    },
+    {
+      "alpha": 0.3,
+      "beta": 2.5,
+      "dev_recall_at_5": 0.8575,
+      "dev_ndcg_at_10": 0.8176,
+      "combined_score": 0.8416,
+      "avg_cpu_ms": 6.472
+    },
+    {
+      "alpha": 0.5,
+      "beta": 0.5,
+      "dev_recall_at_5": 0.87,
+      "dev_ndcg_at_10": 0.8281,
+      "combined_score": 0.8532,
+      "avg_cpu_ms": 5.698
+    },
+    {
+      "alpha": 0.5,
+      "beta": 1.5,
+      "dev_recall_at_5": 0.8575,
+      "dev_ndcg_at_10": 0.8294,
+      "combined_score": 0.8463,
+      "avg_cpu_ms": 5.643
+    },
+    {
+      "alpha": 0.5,
+      "beta": 2.5,
+      "dev_recall_at_5": 0.8575,
+      "dev_ndcg_at_10": 0.8273,
+      "combined_score": 0.8454,
+      "avg_cpu_ms": 5.729
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.5,
+      "dev_recall_at_5": 0.8688,
+      "dev_ndcg_at_10": 0.8263,
+      "combined_score": 0.8518,
+      "avg_cpu_ms": 5.211
+    },
+    {
+      "alpha": 0.7,
+      "beta": 1.5,
+      "dev_recall_at_5": 0.8688,
+      "dev_ndcg_at_10": 0.8272,
+      "combined_score": 0.8521,
+      "avg_cpu_ms": 5.216
+    },
+    {
+      "alpha": 0.7,
+      "beta": 2.5,
+      "dev_recall_at_5": 0.8562,
+      "dev_ndcg_at_10": 0.8245,
+      "combined_score": 0.8435,
+      "avg_cpu_ms": 5.251
+    }
+  ]
+}

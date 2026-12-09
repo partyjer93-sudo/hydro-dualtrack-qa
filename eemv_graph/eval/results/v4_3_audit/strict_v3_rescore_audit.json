@@ -1,0 +1,3757 @@
+{
+  "empty_unit_count_sensitivity": [
+    [
+      "qwen3.7-flash",
+      "B2_Naive_Dense_RAG",
+      "TST-176",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B2_Naive_Dense_RAG",
+      "TST-280",
+      4,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B3_Top8_7500",
+      "TST-176",
+      0.0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B3_Top8_7500",
+      "TST-214",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B4_LightRAG",
+      "TST-214",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B4_LightRAG",
+      "TST-280",
+      4.0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B5_Vanilla_HippoRAG2",
+      "TST-214",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B6_EEMV_Baseline",
+      "TST-164",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B7_EEMV_Vanilla_PPR",
+      "TST-280",
+      4,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B8_Flat_BM25_Dense_EEMV",
+      "TST-164",
+      0.0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B8_Flat_BM25_Dense_EEMV",
+      "TST-176",
+      0.0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "B8_Flat_BM25_Dense_EEMV",
+      "TST-214",
+      0.0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Clean_Closure_Only_NoGuard",
+      "TST-164",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Clean_Closure_Only_NoGuard",
+      "TST-176",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "F2x2_B_VanillaPPR_Inject",
+      "TST-164",
+      0.0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "F2x2_C_TMPPR_PassagesOnly",
+      "TST-280",
+      4,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Ours_AutoBeta0",
+      "TST-164",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Ours_EEMV_HippoRAG",
+      "TST-164",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Ours_EEMV_HippoRAG",
+      "TST-176",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Pruned_Light_EEMV",
+      "TST-164",
+      0.0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Router_2Branch",
+      "TST-164",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Router_2Branch",
+      "TST-176",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "Router_3Branch_AutoBeta0",
+      "TST-164",
+      0,
+      "",
+      "个"
+    ],
+    [
+      "qwen3.7-flash",
+      "wo_Temporal_Weight",
+      "TST-164",
+      0,
+      "",
+      "个"
+    ]
+  ],
+  "main_summary": {
+    "deepseek-v4.1-flash": {
+      "B1_Zero_Shot": {
+        "v2": {
+          "n": 400,
+          "overall": 0.2125,
+          "basic_T1T2": 0.0312,
+          "complex_T3T4": 0.0,
+          "T1_single_hop": 0.0125,
+          "T2_static": 0.05,
+          "T3_multihop": 0.0,
+          "T4_aggregation": 0.0,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.2125,
+          "basic_T1T2": 0.0312,
+          "complex_T3T4": 0.0,
+          "T1_single_hop": 0.0125,
+          "T2_static": 0.05,
+          "T3_multihop": 0.0,
+          "T4_aggregation": 0.0,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B2_Naive_Dense_RAG": {
+        "v2": {
+          "n": 400,
+          "overall": 0.87,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.7688,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.725,
+          "T4_aggregation": 0.8125,
+          "T5_unanswerable": 0.8625
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.87,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.7688,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.725,
+          "T4_aggregation": 0.8125,
+          "T5_unanswerable": 0.8625
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B3_Hybrid_BM25_Dense": {
+        "v2": {
+          "n": 400,
+          "overall": 0.88,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.8063,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.975,
+          "T3_multihop": 0.775,
+          "T4_aggregation": 0.8375,
+          "T5_unanswerable": 0.8375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.88,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.8063,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.975,
+          "T3_multihop": 0.775,
+          "T4_aggregation": 0.8375,
+          "T5_unanswerable": 0.8375
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B3_Top8_7500": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9325,
+          "basic_T1T2": 0.9812,
+          "complex_T3T4": 0.925,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.925,
+          "T4_aggregation": 0.925,
+          "T5_unanswerable": 0.85
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9325,
+          "basic_T1T2": 0.9812,
+          "complex_T3T4": 0.925,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.925,
+          "T4_aggregation": 0.925,
+          "T5_unanswerable": 0.85
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B4_LightRAG": {
+        "v2": {
+          "n": 400,
+          "overall": 0.665,
+          "basic_T1T2": 0.6875,
+          "complex_T3T4": 0.5687,
+          "T1_single_hop": 0.7375,
+          "T2_static": 0.6375,
+          "T3_multihop": 0.675,
+          "T4_aggregation": 0.4625,
+          "T5_unanswerable": 0.8125
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.665,
+          "basic_T1T2": 0.6875,
+          "complex_T3T4": 0.5687,
+          "T1_single_hop": 0.7375,
+          "T2_static": 0.6375,
+          "T3_multihop": 0.675,
+          "T4_aggregation": 0.4625,
+          "T5_unanswerable": 0.8125
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "v2": {
+          "n": 400,
+          "overall": 0.85,
+          "basic_T1T2": 0.9187,
+          "complex_T3T4": 0.7812,
+          "T1_single_hop": 0.9375,
+          "T2_static": 0.9,
+          "T3_multihop": 0.8125,
+          "T4_aggregation": 0.75,
+          "T5_unanswerable": 0.85
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.85,
+          "basic_T1T2": 0.9187,
+          "complex_T3T4": 0.7812,
+          "T1_single_hop": 0.9375,
+          "T2_static": 0.9,
+          "T3_multihop": 0.8125,
+          "T4_aggregation": 0.75,
+          "T5_unanswerable": 0.85
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B6_EEMV_Baseline": {
+        "v2": {
+          "n": 400,
+          "overall": 0.6725,
+          "basic_T1T2": 0.6937,
+          "complex_T3T4": 0.55,
+          "T1_single_hop": 0.775,
+          "T2_static": 0.6125,
+          "T3_multihop": 0.5375,
+          "T4_aggregation": 0.5625,
+          "T5_unanswerable": 0.875
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.6725,
+          "basic_T1T2": 0.6937,
+          "complex_T3T4": 0.55,
+          "T1_single_hop": 0.775,
+          "T2_static": 0.6125,
+          "T3_multihop": 0.5375,
+          "T4_aggregation": 0.5625,
+          "T5_unanswerable": 0.875
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "v2": {
+          "n": 400,
+          "overall": 0.885,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.8375,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9375,
+          "T3_multihop": 0.8125,
+          "T4_aggregation": 0.8625,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8825,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.8313,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9375,
+          "T3_multihop": 0.8125,
+          "T4_aggregation": 0.85,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-319",
+            "qtype": "T4_aggregation",
+            "v2": 1,
+            "v2_reason": "numeric_label_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 5247.8,
+            "fu": "亿m³",
+            "gold_val": 4536.4,
+            "gold_unit": "亿m³",
+            "question": "2021年三峡水库来水总量与初步设计均值、建库以来均值三项水量中，最大的是哪一项，数值为多少亿m³？",
+            "pred_answer": "三项水量中最大的是2020年同期来水总量，为5247.8亿m³；2021年三峡水库来水总量为4536.4亿m³，初步设计均值为4510亿m³，建库以来均值为4119.9亿m³。"
+          }
+        ]
+      },
+      "B8_Flat_BM25_Dense_EEMV": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9375,
+          "basic_T1T2": 0.9812,
+          "complex_T3T4": 0.9125,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.975,
+          "T3_multihop": 0.9125,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.935,
+          "basic_T1T2": 0.9812,
+          "complex_T3T4": 0.9062,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.975,
+          "T3_multihop": 0.9125,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-294",
+            "qtype": "T4_aggregation",
+            "v2": 1,
+            "v2_reason": "numeric_label_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 1.4,
+            "fu": "mm",
+            "gold_val": 2.0,
+            "gold_unit": "mm",
+            "question": "2021年三峡大坝坝基垂直位移年变化量上限、重力坝各相邻坝段沉降差上限、坝基水平位移年变化量上限三个同口径位移指标中，数值最大的是哪一项，数值为多少mm？",
+            "pred_answer": "三项指标中数值最大的是坝基垂直位移年变化量上限，为1.40mm（2021年与2020年相比）；重力坝各相邻坝段沉降差上限为2.0mm以内，坝基水平位移年变化量上限为±0.50mm。"
+          }
+        ]
+      },
+      "Clean_Closure_Only_NoGuard": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Clean_Guard_Only": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9075,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.8875,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.875
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9075,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.8875,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.875
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "F2x2_B_VanillaPPR_Inject": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9,
+          "basic_T1T2": 0.9313,
+          "complex_T3T4": 0.8625,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.8875,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.8375,
+          "T5_unanswerable": 0.9125
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8975,
+          "basic_T1T2": 0.9313,
+          "complex_T3T4": 0.8562,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.8875,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.825,
+          "T5_unanswerable": 0.9125
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-294",
+            "qtype": "T4_aggregation",
+            "v2": 1,
+            "v2_reason": "numeric_label_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 1.4,
+            "fu": "mm",
+            "gold_val": 2.0,
+            "gold_unit": "mm",
+            "question": "2021年三峡大坝坝基垂直位移年变化量上限、重力坝各相邻坝段沉降差上限、坝基水平位移年变化量上限三个同口径位移指标中，数值最大的是哪一项，数值为多少mm？",
+            "pred_answer": "数值最大的是坝基垂直位移年变化量上限，为1.40mm；重力坝各相邻坝段沉降差上限为2.0mm以内，坝基水平位移年变化量上限为±0.50mm。"
+          }
+        ]
+      },
+      "F2x2_C_TMPPR_PassagesOnly": {
+        "v2": {
+          "n": 400,
+          "overall": 0.895,
+          "basic_T1T2": 0.9688,
+          "complex_T3T4": 0.8375,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8125,
+          "T4_aggregation": 0.8625,
+          "T5_unanswerable": 0.8625
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8925,
+          "basic_T1T2": 0.9688,
+          "complex_T3T4": 0.8313,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8125,
+          "T4_aggregation": 0.85,
+          "T5_unanswerable": 0.8625
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-319",
+            "qtype": "T4_aggregation",
+            "v2": 1,
+            "v2_reason": "numeric_label_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 5247.8,
+            "fu": "亿m³",
+            "gold_val": 4536.4,
+            "gold_unit": "亿m³",
+            "question": "2021年三峡水库来水总量与初步设计均值、建库以来均值三项水量中，最大的是哪一项，数值为多少亿m³？",
+            "pred_answer": "三项水量中最大的是2020年同期来水总量，为5247.8亿m³；2021年三峡水库来水总量为4536.4亿m³，初步设计均值为4510亿m³，建库以来均值为4119.9亿m³。"
+          }
+        ]
+      },
+      "Full_EEMV_HippoRAG": {
+        "v2": {
+          "n": 400,
+          "overall": 0.905,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.905,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Ours_AutoBeta0": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Ours_EEMV_HippoRAG": {
+        "v2": {
+          "n": 400,
+          "overall": 0.905,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.905,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Pruned_Light_EEMV": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9125,
+          "basic_T1T2": 0.9563,
+          "complex_T3T4": 0.9125,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9375,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9125,
+          "basic_T1T2": 0.9563,
+          "complex_T3T4": 0.9125,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9375,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Router_2Branch": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Router_3Branch_AutoBeta0": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9225,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8625
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9225,
+          "basic_T1T2": 0.975,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8625
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "wo_Aggregation_Guard": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "wo_Atomic_Closure_Guard_Kept": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9375,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9375,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9125,
+          "T5_unanswerable": 0.8375
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "wo_Passage_Nodes": {
+        "v2": {
+          "n": 400,
+          "overall": 0.7325,
+          "basic_T1T2": 0.7812,
+          "complex_T3T4": 0.6,
+          "T1_single_hop": 0.925,
+          "T2_static": 0.6375,
+          "T3_multihop": 0.7,
+          "T4_aggregation": 0.5,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.7325,
+          "basic_T1T2": 0.7812,
+          "complex_T3T4": 0.6,
+          "T1_single_hop": 0.925,
+          "T2_static": 0.6375,
+          "T3_multihop": 0.7,
+          "T4_aggregation": 0.5,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "wo_Synonym_and_Weak": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.9563,
+          "complex_T3T4": 0.9125,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9375,
+          "T5_unanswerable": 0.85
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.9563,
+          "complex_T3T4": 0.9125,
+          "T1_single_hop": 0.9625,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9375,
+          "T5_unanswerable": 0.85
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "wo_Temporal_Weight": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8938,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8938,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      }
+    },
+    "qwen3.7-flash": {
+      "B1_Zero_Shot": {
+        "v2": {
+          "n": 400,
+          "overall": 0.2075,
+          "basic_T1T2": 0.025,
+          "complex_T3T4": 0.0,
+          "T1_single_hop": 0.0125,
+          "T2_static": 0.0375,
+          "T3_multihop": 0.0,
+          "T4_aggregation": 0.0,
+          "T5_unanswerable": 0.9875
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.2075,
+          "basic_T1T2": 0.025,
+          "complex_T3T4": 0.0,
+          "T1_single_hop": 0.0125,
+          "T2_static": 0.0375,
+          "T3_multihop": 0.0,
+          "T4_aggregation": 0.0,
+          "T5_unanswerable": 0.9875
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B2_Naive_Dense_RAG": {
+        "v2": {
+          "n": 400,
+          "overall": 0.855,
+          "basic_T1T2": 0.9688,
+          "complex_T3T4": 0.7438,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.95,
+          "T3_multihop": 0.7375,
+          "T4_aggregation": 0.75,
+          "T5_unanswerable": 0.85
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.855,
+          "basic_T1T2": 0.9688,
+          "complex_T3T4": 0.7438,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.95,
+          "T3_multihop": 0.7375,
+          "T4_aggregation": 0.75,
+          "T5_unanswerable": 0.85
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B3_Hybrid_BM25_Dense": {
+        "v2": {
+          "n": 400,
+          "overall": 0.87,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.7812,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.95,
+          "T3_multihop": 0.7625,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.8625
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.87,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.7812,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.95,
+          "T3_multihop": 0.7625,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.8625
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B3_Top8_7500": {
+        "v2": {
+          "n": 400,
+          "overall": 0.905,
+          "basic_T1T2": 0.9688,
+          "complex_T3T4": 0.8875,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9625,
+          "T3_multihop": 0.9125,
+          "T4_aggregation": 0.8625,
+          "T5_unanswerable": 0.8125
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.8875,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.95,
+          "T3_multihop": 0.9125,
+          "T4_aggregation": 0.8625,
+          "T5_unanswerable": 0.8125
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-135",
+            "qtype": "T2_static",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 34,
+            "fu": "台",
+            "gold_val": 32.0,
+            "gold_unit": "台",
+            "question": "三峡电站共有多少台700MW机组？",
+            "pred_answer": "根据检索证据，三峡电站共有34台机组。其中明确提及“32台700MW机组”连续三年实现“零非停”，且单机额定出力为700MW（34台×700MW=23800MW，接近满负荷22500MW，考虑到实际运行工况及表述习惯，通常指全部34台机组均"
+          }
+        ]
+      },
+      "B4_LightRAG": {
+        "v2": {
+          "n": 400,
+          "overall": 0.6575,
+          "basic_T1T2": 0.7125,
+          "complex_T3T4": 0.525,
+          "T1_single_hop": 0.7125,
+          "T2_static": 0.7125,
+          "T3_multihop": 0.6125,
+          "T4_aggregation": 0.4375,
+          "T5_unanswerable": 0.8125
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.6575,
+          "basic_T1T2": 0.7125,
+          "complex_T3T4": 0.525,
+          "T1_single_hop": 0.7125,
+          "T2_static": 0.7125,
+          "T3_multihop": 0.6125,
+          "T4_aggregation": 0.4375,
+          "T5_unanswerable": 0.8125
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "v2": {
+          "n": 400,
+          "overall": 0.8325,
+          "basic_T1T2": 0.9125,
+          "complex_T3T4": 0.7625,
+          "T1_single_hop": 0.9375,
+          "T2_static": 0.8875,
+          "T3_multihop": 0.8,
+          "T4_aggregation": 0.725,
+          "T5_unanswerable": 0.8125
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.83,
+          "basic_T1T2": 0.9062,
+          "complex_T3T4": 0.7625,
+          "T1_single_hop": 0.9375,
+          "T2_static": 0.875,
+          "T3_multihop": 0.8,
+          "T4_aggregation": 0.725,
+          "T5_unanswerable": 0.8125
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-135",
+            "qtype": "T2_static",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 34,
+            "fu": "台",
+            "gold_val": 32.0,
+            "gold_unit": "台",
+            "question": "三峡电站共有多少台700MW机组？",
+            "pred_answer": "根据检索证据，三峡电站共有34台机组。虽然2019年相关描述中提及“32台700MW机组”，但结合2020年和2021年的运行报告（均明确记载“34台机组”）及总装机容量22500MW（34×700=23800，实际设计为32台700MW+"
+          }
+        ]
+      },
+      "B6_EEMV_Baseline": {
+        "v2": {
+          "n": 400,
+          "overall": 0.665,
+          "basic_T1T2": 0.6875,
+          "complex_T3T4": 0.5375,
+          "T1_single_hop": 0.75,
+          "T2_static": 0.625,
+          "T3_multihop": 0.525,
+          "T4_aggregation": 0.55,
+          "T5_unanswerable": 0.875
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.665,
+          "basic_T1T2": 0.6875,
+          "complex_T3T4": 0.5375,
+          "T1_single_hop": 0.75,
+          "T2_static": 0.625,
+          "T3_multihop": 0.525,
+          "T4_aggregation": 0.55,
+          "T5_unanswerable": 0.875
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "v2": {
+          "n": 400,
+          "overall": 0.87,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8125,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.7875,
+          "T4_aggregation": 0.8375,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.87,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8125,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.7875,
+          "T4_aggregation": 0.8375,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B8_Flat_BM25_Dense_EEMV": {
+        "v2": {
+          "n": 400,
+          "overall": 0.8875,
+          "basic_T1T2": 0.9688,
+          "complex_T3T4": 0.8313,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8625,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.8375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8925,
+          "basic_T1T2": 0.9688,
+          "complex_T3T4": 0.8438,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.95,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.8375
+        },
+        "flips_up": 2,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "TST-174",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.13,
+            "fu": "mm",
+            "gold_val": 0.13,
+            "gold_unit": "mm",
+            "question": "2020年与2021年船闸水流向累计最大水平位移相差多少mm？",
+            "pred_answer": "2020年船闸水流向累计最大水平位移为4.51mm，截至2021年12月为4.38mm，两者相差-0.13mm。"
+          },
+          {
+            "qid": "TST-229",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.74,
+            "fu": "mm",
+            "gold_val": 0.74,
+            "gold_unit": "mm",
+            "question": "2019年与2021年船闸各闸首水流向累计最大水平位移相差多少mm？",
+            "pred_answer": "2019年各闸首水流向累计最大水平位移为5.12mm，截至2021年12月为4.38mm，两者相差-0.74mm。"
+          }
+        ]
+      },
+      "Clean_Closure_Only_NoGuard": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.8938,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.8938,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Clean_Guard_Only": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8812,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.8875,
+          "T5_unanswerable": 0.85
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8812,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.8875,
+          "T5_unanswerable": 0.85
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "F2x2_B_VanillaPPR_Inject": {
+        "v2": {
+          "n": 400,
+          "overall": 0.8875,
+          "basic_T1T2": 0.9313,
+          "complex_T3T4": 0.875,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.875,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.8625,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8875,
+          "basic_T1T2": 0.9313,
+          "complex_T3T4": 0.875,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.875,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.8625,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "F2x2_C_TMPPR_PassagesOnly": {
+        "v2": {
+          "n": 400,
+          "overall": 0.8575,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8063,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8,
+          "T4_aggregation": 0.8125,
+          "T5_unanswerable": 0.775
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8575,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8063,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8,
+          "T4_aggregation": 0.8125,
+          "T5_unanswerable": 0.775
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Ours_AutoBeta0": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.8875,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.8375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.9025,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.8938,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.8375
+        },
+        "flips_up": 1,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "TST-174",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.13,
+            "fu": "mm",
+            "gold_val": 0.13,
+            "gold_unit": "mm",
+            "question": "2020年与2021年船闸水流向累计最大水平位移相差多少mm？",
+            "pred_answer": "2020年船闸水流向累计最大水平位移为4.51mm，截至2021年12月为4.38mm，两者相差-0.13mm。"
+          }
+        ]
+      },
+      "Ours_EEMV_HippoRAG": {
+        "v2": {
+          "n": 400,
+          "overall": 0.8925,
+          "basic_T1T2": 0.9437,
+          "complex_T3T4": 0.875,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.875,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8925,
+          "basic_T1T2": 0.9375,
+          "complex_T3T4": 0.8812,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.875,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 1,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-082",
+            "qtype": "T2_static",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 3114.5,
+            "fu": "亿m³",
+            "gold_val": 2893.7,
+            "gold_unit": "亿ｍ3",
+            "question": "三峡工程自2003年建库以来至2020年，累计为下游补水的总量是多少亿立方米？",
+            "pred_answer": "根据检索证据，三峡水库自2003年建库以来累计为下游补水量存在两个统计口径的数据：一是2893.7亿m³（对应消落期间），二是3114.5亿m³（对应消落期间）。其中最大值为3114.5亿m³。"
+          },
+          {
+            "qid": "TST-174",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.13,
+            "fu": "mm",
+            "gold_val": 0.13,
+            "gold_unit": "mm",
+            "question": "2020年与2021年船闸水流向累计最大水平位移相差多少mm？",
+            "pred_answer": "2020年船闸水流向累计最大水平位移为4.51mm，截至2021年12月为4.38mm，两者相差-0.13mm。"
+          }
+        ]
+      },
+      "Pruned_Light_EEMV": {
+        "v2": {
+          "n": 400,
+          "overall": 0.8825,
+          "basic_T1T2": 0.9375,
+          "complex_T3T4": 0.875,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9,
+          "T3_multihop": 0.8625,
+          "T4_aggregation": 0.8875,
+          "T5_unanswerable": 0.7875
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8825,
+          "basic_T1T2": 0.9375,
+          "complex_T3T4": 0.875,
+          "T1_single_hop": 0.975,
+          "T2_static": 0.9,
+          "T3_multihop": 0.8625,
+          "T4_aggregation": 0.8875,
+          "T5_unanswerable": 0.7875
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Router_2Branch": {
+        "v2": {
+          "n": 400,
+          "overall": 0.91,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.875,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9375,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.875,
+          "T5_unanswerable": 0.875
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.91,
+          "basic_T1T2": 0.9563,
+          "complex_T3T4": 0.8812,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.925,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.875,
+          "T5_unanswerable": 0.875
+        },
+        "flips_up": 1,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "TST-082",
+            "qtype": "T2_static",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 3114.5,
+            "fu": "亿m³",
+            "gold_val": 2893.7,
+            "gold_unit": "亿ｍ3",
+            "question": "三峡工程自2003年建库以来至2020年，累计为下游补水的总量是多少亿立方米？",
+            "pred_answer": "根据检索证据，三峡水库自2003年建库以来累计为下游补水量存在两个统计口径的数据：一是2893.7亿m³（对应消落期间），二是3114.5亿m³（对应消落期间）。其中最大值为3114.5亿m³。"
+          },
+          {
+            "qid": "TST-174",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.13,
+            "fu": "mm",
+            "gold_val": 0.13,
+            "gold_unit": "mm",
+            "question": "2020年与2021年船闸水流向累计最大水平位移相差多少mm？",
+            "pred_answer": "2020年船闸水流向累计最大水平位移为4.51mm，截至2021年12月为4.38mm，两者相差-0.13mm。"
+          }
+        ]
+      },
+      "Router_3Branch_AutoBeta0": {
+        "v2": {
+          "n": 400,
+          "overall": 0.9175,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.8875,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9375,
+          "T3_multihop": 0.875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.8875
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.92,
+          "basic_T1T2": 0.9625,
+          "complex_T3T4": 0.8938,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9375,
+          "T3_multihop": 0.8875,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.8875
+        },
+        "flips_up": 1,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "TST-174",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.13,
+            "fu": "mm",
+            "gold_val": 0.13,
+            "gold_unit": "mm",
+            "question": "2020年与2021年船闸水流向累计最大水平位移相差多少mm？",
+            "pred_answer": "2020年船闸水流向累计最大水平位移为4.51mm，截至2021年12月为4.38mm，两者相差-0.13mm。"
+          }
+        ]
+      },
+      "wo_Passage_Nodes": {
+        "v2": {
+          "n": 400,
+          "overall": 0.6825,
+          "basic_T1T2": 0.775,
+          "complex_T3T4": 0.5625,
+          "T1_single_hop": 0.925,
+          "T2_static": 0.625,
+          "T3_multihop": 0.675,
+          "T4_aggregation": 0.45,
+          "T5_unanswerable": 0.7375
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.6825,
+          "basic_T1T2": 0.775,
+          "complex_T3T4": 0.5625,
+          "T1_single_hop": 0.925,
+          "T2_static": 0.625,
+          "T3_multihop": 0.675,
+          "T4_aggregation": 0.45,
+          "T5_unanswerable": 0.7375
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "wo_Temporal_Weight": {
+        "v2": {
+          "n": 400,
+          "overall": 0.895,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.875,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.85,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.825
+        },
+        "v3": {
+          "n": 400,
+          "overall": 0.8975,
+          "basic_T1T2": 0.95,
+          "complex_T3T4": 0.8812,
+          "T1_single_hop": 0.9875,
+          "T2_static": 0.9125,
+          "T3_multihop": 0.8625,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 0.825
+        },
+        "flips_up": 1,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "TST-174",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.13,
+            "fu": "mm",
+            "gold_val": 0.13,
+            "gold_unit": "mm",
+            "question": "2020年与2021年船闸水流向累计最大水平位移相差多少mm？",
+            "pred_answer": "2020年船闸水流向累计最大水平位移为4.51mm，截至2021年12月为4.38mm，两者相差-0.13mm。"
+          }
+        ]
+      }
+    }
+  },
+  "beijing_summary": {
+    "deepseek-v4.1-flash": {
+      "B3_Hybrid_BM25_Dense": {
+        "v2": {
+          "n": 100,
+          "overall": 0.89,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9667,
+          "T4_aggregation": 0.7667,
+          "T5_unanswerable": 0.8
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.89,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9667,
+          "T4_aggregation": 0.7667,
+          "T5_unanswerable": 0.8
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "v2": {
+          "n": 100,
+          "overall": 0.78,
+          "basic_T1T2": 0.8,
+          "complex_T3T4": 0.7667,
+          "T1_single_hop": 0.8667,
+          "T2_static": 0.7333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.6,
+          "T5_unanswerable": 0.8
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.78,
+          "basic_T1T2": 0.8,
+          "complex_T3T4": 0.7667,
+          "T1_single_hop": 0.8667,
+          "T2_static": 0.7333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.6,
+          "T5_unanswerable": 0.8
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "v2": {
+          "n": 100,
+          "overall": 0.92,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.9167,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.9333,
+          "T5_unanswerable": 0.7
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.91,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.8667,
+          "T4_aggregation": 0.9333,
+          "T5_unanswerable": 0.7
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "EXT-BJ-039",
+            "qtype": "T3_multihop",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 0.029,
+            "fu": "亿m³",
+            "gold_val": 0.03,
+            "gold_unit": "亿m³",
+            "question": "2023年与2024年北京市全市生产生活总用水量（不含损失）相差多少亿m³？",
+            "pred_answer": "2024年北京市全市生产生活总用水量（不含损失）为22.62亿m³，2023年为22.649亿m³，2024年比2023年少0.029亿m³（约0.03亿m³）。"
+          }
+        ]
+      },
+      "B8_Flat_BM25_Dense_EEMV": {
+        "v2": {
+          "n": 100,
+          "overall": 0.96,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 1.0,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.96,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 1.0,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "F2x2_B_VanillaPPR_Inject": {
+        "v2": {
+          "n": 100,
+          "overall": 0.95,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.9167,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.95,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.9167,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "F2x2_C_TMPPR_PassagesOnly": {
+        "v2": {
+          "n": 100,
+          "overall": 0.92,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.9167,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.9333,
+          "T5_unanswerable": 0.7
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.91,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.9,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.8667,
+          "T4_aggregation": 0.9333,
+          "T5_unanswerable": 0.7
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "EXT-BJ-039",
+            "qtype": "T3_multihop",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 0.029,
+            "fu": "亿m³",
+            "gold_val": 0.03,
+            "gold_unit": "亿m³",
+            "question": "2023年与2024年北京市全市生产生活总用水量（不含损失）相差多少亿m³？",
+            "pred_answer": "2024年北京市全市生产生活总用水量（不含损失）为22.62亿m³，2023年为22.649亿m³，2024年比2023年少0.029亿m³（约0.03亿m³）。"
+          }
+        ]
+      },
+      "Ours_AutoBeta0": {
+        "v2": {
+          "n": 100,
+          "overall": 0.94,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.7
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.94,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.7
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Ours_EEMV_HippoRAG": {
+        "v2": {
+          "n": 100,
+          "overall": 0.95,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.8
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.95,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.8
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Router_2Branch": {
+        "v2": {
+          "n": 100,
+          "overall": 0.94,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.8
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.94,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.8
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Router_3Branch_AutoBeta0": {
+        "v2": {
+          "n": 100,
+          "overall": 0.93,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.7
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.93,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.7
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "wo_Temporal_Weight": {
+        "v2": {
+          "n": 100,
+          "overall": 0.94,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.7
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.94,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.95,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.9667,
+          "T5_unanswerable": 0.7
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      }
+    },
+    "qwen3.7-flash": {
+      "B3_Hybrid_BM25_Dense": {
+        "v2": {
+          "n": 100,
+          "overall": 0.88,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8167,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 1.0,
+          "T4_aggregation": 0.6333,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.86,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.7833,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9667,
+          "T4_aggregation": 0.6,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 0,
+        "flips_down": 2,
+        "flips": [
+          {
+            "qid": "EXT-BJ-039",
+            "qtype": "T3_multihop",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 0.03181,
+            "fu": "亿m³",
+            "gold_val": 0.03,
+            "gold_unit": "亿m³",
+            "question": "2023年与2024年北京市全市生产生活总用水量（不含损失）相差多少亿m³？",
+            "pred_answer": "根据检索证据，2024年北京市全市生产生活总用水量（不含损失）为22.62亿m³（即226172.3万m³），2023年为22.65亿m³（即226490.4万m³）。两者相差0.03亿m³（具体差值为226490.4 - 226172.3"
+          },
+          {
+            "qid": "EXT-BJ-083",
+            "qtype": "T4_aggregation",
+            "v2": 1,
+            "v2_reason": "numeric_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 2.261723,
+            "fu": "亿m³",
+            "gold_val": 22.61,
+            "gold_unit": "亿m³",
+            "question": "2024年北京市生产生活总用水量（不含损失）由生产用水、生活用水、环卫绿化用水三项构成，请计算这三项用水量之和为多少亿m³？",
+            "pred_answer": "根据2024年北京市生产生活用水量表（不含损失），全市生产用水合计为46625.1万m³，生活用水合计为172008.0万m³，环卫绿化用水合计为7539.2万m³。三项用水量之和为：46625.1 + 172008.0 + 7539.2 "
+          }
+        ]
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "v2": {
+          "n": 100,
+          "overall": 0.77,
+          "basic_T1T2": 0.8,
+          "complex_T3T4": 0.7167,
+          "T1_single_hop": 0.8667,
+          "T2_static": 0.7333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.5,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.76,
+          "basic_T1T2": 0.8,
+          "complex_T3T4": 0.7,
+          "T1_single_hop": 0.8667,
+          "T2_static": 0.7333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.4667,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 0,
+        "flips_down": 1,
+        "flips": [
+          {
+            "qid": "EXT-BJ-081",
+            "qtype": "T4_aggregation",
+            "v2": 1,
+            "v2_reason": "numeric_label_match",
+            "v3": 0,
+            "v3_reason": "wrong_final_number_or_unit",
+            "fn": 2.29466,
+            "fu": "亿m³",
+            "gold_val": 2.37,
+            "gold_unit": "亿m³",
+            "question": "2024年北京市水资源配置利用量中，农业用水、工业用水、生活用水、人工生态环境补水四大行业用水量最小的是哪个行业，数值为多少亿m³？",
+            "pred_answer": "根据检索证据，2024年北京市生产生活用水量（不含损失）中，农业用水为2.36785亿m³，工业用水为2.29466亿m³，生活用水合计为17.2008亿m³。虽然证据中未直接列出“人工生态环境补水”的具体数值，但表中列出的“环卫绿化用水”"
+          }
+        ]
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "v2": {
+          "n": 100,
+          "overall": 0.92,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.8333,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.92,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.8333,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "B8_Flat_BM25_Dense_EEMV": {
+        "v2": {
+          "n": 100,
+          "overall": 0.91,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.8333,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.94,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.9167,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 1.0,
+          "T4_aggregation": 0.8333,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 3,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "EXT-BJ-039",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -0.03,
+            "fu": "亿m³",
+            "gold_val": 0.03,
+            "gold_unit": "亿m³",
+            "question": "2023年与2024年北京市全市生产生活总用水量（不含损失）相差多少亿m³？",
+            "pred_answer": "2023年北京市全市生产生活总用水量（不含损失）为22.65亿m³，2024年为22.62亿m³，两者相差-0.03亿m³。"
+          },
+          {
+            "qid": "EXT-BJ-047",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -927.5,
+            "fu": "万m³",
+            "gold_val": 927.5,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。"
+          },
+          {
+            "qid": "EXT-BJ-052",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -791.7,
+            "fu": "万m³",
+            "gold_val": 791.7,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年通州区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年通州区生产生活用水量（不含损失）为20657.8万m³，2024年为19866.1万m³，两者相差-791.7万m³。"
+          }
+        ]
+      },
+      "F2x2_B_VanillaPPR_Inject": {
+        "v2": {
+          "n": 100,
+          "overall": 0.89,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8333,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.7667,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.9,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.85,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.7667,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 1,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "EXT-BJ-047",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -927.5,
+            "fu": "万m³",
+            "gold_val": 927.5,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。"
+          }
+        ]
+      },
+      "F2x2_C_TMPPR_PassagesOnly": {
+        "v2": {
+          "n": 100,
+          "overall": 0.91,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.85,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 1.0
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.91,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.85,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 1.0
+        },
+        "flips_up": 0,
+        "flips_down": 0,
+        "flips": []
+      },
+      "Ours_AutoBeta0": {
+        "v2": {
+          "n": 100,
+          "overall": 0.89,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8333,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.8667,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.91,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 2,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "EXT-BJ-047",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -927.5,
+            "fu": "万m³",
+            "gold_val": 927.5,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。"
+          },
+          {
+            "qid": "EXT-BJ-052",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -791.7,
+            "fu": "万m³",
+            "gold_val": 791.7,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年通州区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年通州区生产生活用水量（不含损失）为20657.8万m³，2024年为19866.1万m³，两者相差-791.7万m³。"
+          }
+        ]
+      },
+      "Ours_EEMV_HippoRAG": {
+        "v2": {
+          "n": 100,
+          "overall": 0.88,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8333,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.8667,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.8
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.9,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.8
+        },
+        "flips_up": 2,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "EXT-BJ-047",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -927.5,
+            "fu": "万m³",
+            "gold_val": 927.5,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。"
+          },
+          {
+            "qid": "EXT-BJ-052",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -791.7,
+            "fu": "万m³",
+            "gold_val": 791.7,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年通州区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年通州区生产生活用水量（不含损失）为20657.8万m³，2024年为19866.1万m³，两者相差-791.7万m³。"
+          }
+        ]
+      },
+      "Router_2Branch": {
+        "v2": {
+          "n": 100,
+          "overall": 0.88,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8333,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.8667,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.9,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 2,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "EXT-BJ-047",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -927.5,
+            "fu": "万m³",
+            "gold_val": 927.5,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。"
+          },
+          {
+            "qid": "EXT-BJ-052",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -791.7,
+            "fu": "万m³",
+            "gold_val": 791.7,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年通州区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年通州区生产生活用水量（不含损失）为20657.8万m³，2024年为19866.1万m³，两者相差-791.7万m³。"
+          }
+        ]
+      },
+      "Router_3Branch_AutoBeta0": {
+        "v2": {
+          "n": 100,
+          "overall": 0.88,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8333,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.8667,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.9,
+          "basic_T1T2": 0.9667,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 0.9333,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 2,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "EXT-BJ-047",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -927.5,
+            "fu": "万m³",
+            "gold_val": 927.5,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。"
+          },
+          {
+            "qid": "EXT-BJ-052",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -791.7,
+            "fu": "万m³",
+            "gold_val": 791.7,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年通州区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年通州区生产生活用水量（不含损失）为20657.8万m³，2024年为19866.1万m³，两者相差-791.7万m³。"
+          }
+        ]
+      },
+      "wo_Temporal_Weight": {
+        "v2": {
+          "n": 100,
+          "overall": 0.89,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8333,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.8667,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "v3": {
+          "n": 100,
+          "overall": 0.91,
+          "basic_T1T2": 1.0,
+          "complex_T3T4": 0.8667,
+          "T1_single_hop": 1.0,
+          "T2_static": 1.0,
+          "T3_multihop": 0.9333,
+          "T4_aggregation": 0.8,
+          "T5_unanswerable": 0.9
+        },
+        "flips_up": 2,
+        "flips_down": 0,
+        "flips": [
+          {
+            "qid": "EXT-BJ-047",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -927.5,
+            "fu": "万m³",
+            "gold_val": 927.5,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。"
+          },
+          {
+            "qid": "EXT-BJ-052",
+            "qtype": "T3_multihop",
+            "v2": 0,
+            "v2_reason": "wrong_number_or_unit",
+            "v3": 1,
+            "v3_reason": "structured_match_sym_abs",
+            "fn": -791.7,
+            "fu": "万m³",
+            "gold_val": 791.7,
+            "gold_unit": "万m³",
+            "question": "2023年与2024年通州区生产生活用水量（不含损失）相差多少万m³？",
+            "pred_answer": "2023年通州区生产生活用水量（不含损失）为20657.8万m³，2024年为19866.1万m³，两者相差-791.7万m³。"
+          }
+        ]
+      }
+    }
+  },
+  "holm_families": {
+    "Family_A": [
+      {
+        "name": "deepseek-v4.1-flash:T1+T2:Ours_vs_B3",
+        "raw_p": 0.226562,
+        "holm_p": 0.453124,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:T3+T4:Ours_vs_B3",
+        "raw_p": 0.00149,
+        "holm_p": 0.00596,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:T1+T2:Ours_vs_B3",
+        "raw_p": 0.34375,
+        "holm_p": 0.453124,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:T3+T4:Ours_vs_B3",
+        "raw_p": 0.003719,
+        "holm_p": 0.011157,
+        "sig_005": true
+      }
+    ],
+    "Family_B": [
+      {
+        "name": "deepseek-v4.1-flash:Ours_vs_B2_Naive_Dense_RAG",
+        "raw_p": 0.048767,
+        "holm_p": 0.22192,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ours_vs_B4_LightRAG",
+        "raw_p": 0.0,
+        "holm_p": 0.0,
+        "sig_005": true
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ours_vs_B5_Vanilla_HippoRAG2",
+        "raw_p": 0.006218,
+        "holm_p": 0.043526,
+        "sig_005": true
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ours_vs_B6_EEMV_Baseline",
+        "raw_p": 0.0,
+        "holm_p": 0.0,
+        "sig_005": true
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ours_vs_B7_EEMV_Vanilla_PPR",
+        "raw_p": 0.136046,
+        "holm_p": 0.408138,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ours_vs_B8_Flat_BM25_Dense_EEMV",
+        "raw_p": 0.035698,
+        "holm_p": 0.214188,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:Ours_vs_B2_Naive_Dense_RAG",
+        "raw_p": 0.044384,
+        "holm_p": 0.22192,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:Ours_vs_B4_LightRAG",
+        "raw_p": 0.0,
+        "holm_p": 0.0,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Ours_vs_B5_Vanilla_HippoRAG2",
+        "raw_p": 0.002228,
+        "holm_p": 0.017824,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Ours_vs_B6_EEMV_Baseline",
+        "raw_p": 0.0,
+        "holm_p": 0.0,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Ours_vs_B7_EEMV_Vanilla_PPR",
+        "raw_p": 0.199591,
+        "holm_p": 0.408138,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:Ours_vs_B8_Flat_BM25_Dense_EEMV",
+        "raw_p": 1.0,
+        "holm_p": 1.0,
+        "sig_005": false
+      }
+    ],
+    "Family_C": [
+      {
+        "name": "deepseek-v4.1-flash:T3T4:B-A",
+        "raw_p": 0.523467,
+        "holm_p": 1.0,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:T3T4:D-C",
+        "raw_p": 0.012726,
+        "holm_p": 0.094544,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:T3T4:C-A",
+        "raw_p": 1.0,
+        "holm_p": 1.0,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:T3T4:D-B",
+        "raw_p": 0.039062,
+        "holm_p": 0.234372,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:T3T4:B-A",
+        "raw_p": 0.041389,
+        "holm_p": 0.234372,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:T3T4:D-C",
+        "raw_p": 0.011818,
+        "holm_p": 0.094544,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:T3T4:C-A",
+        "raw_p": 1.0,
+        "holm_p": 1.0,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:T3T4:D-B",
+        "raw_p": 1.0,
+        "holm_p": 1.0,
+        "sig_005": false
+      }
+    ],
+    "Family_D": [
+      {
+        "name": "deepseek-v4.1-flash:Overall:Router3_vs_B3",
+        "raw_p": 0.000911,
+        "holm_p": 0.002463,
+        "sig_005": true
+      },
+      {
+        "name": "deepseek-v4.1-flash:Overall:B8_vs_B3",
+        "raw_p": 0.000472,
+        "holm_p": 0.001888,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Overall:Router3_vs_B3",
+        "raw_p": 0.000821,
+        "holm_p": 0.002463,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Overall:B8_vs_B3",
+        "raw_p": 0.162756,
+        "holm_p": 0.162756,
+        "sig_005": false
+      }
+    ],
+    "Family_F": [
+      {
+        "name": "deepseek-v4.1-flash:Ext_Overall:Ours_vs_B5",
+        "raw_p": 0.000911,
+        "holm_p": 0.007288,
+        "sig_005": true
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ext_Overall:B8_vs_B3",
+        "raw_p": 0.015625,
+        "holm_p": 0.078125,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ext_T4:Ours_vs_B3",
+        "raw_p": 0.03125,
+        "holm_p": 0.09375,
+        "sig_005": false
+      },
+      {
+        "name": "deepseek-v4.1-flash:Ext_T4:B8_vs_B3",
+        "raw_p": 0.125,
+        "holm_p": 0.21875,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:Ext_Overall:Ours_vs_B5",
+        "raw_p": 0.004344,
+        "holm_p": 0.030408,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Ext_Overall:B8_vs_B3",
+        "raw_p": 0.007812,
+        "holm_p": 0.046872,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Ext_T4:Ours_vs_B3",
+        "raw_p": 0.109375,
+        "holm_p": 0.21875,
+        "sig_005": false
+      },
+      {
+        "name": "qwen3.7-flash:Ext_T4:B8_vs_B3",
+        "raw_p": 0.015625,
+        "holm_p": 0.078125,
+        "sig_005": false
+      }
+    ],
+    "Family_F2": [
+      {
+        "name": "deepseek-v4.1-flash:Ext_T4:Ours_vs_B5",
+        "raw_p": 0.000977,
+        "holm_p": 0.001954,
+        "sig_005": true
+      },
+      {
+        "name": "qwen3.7-flash:Ext_T4:Ours_vs_B5",
+        "raw_p": 0.001953,
+        "holm_p": 0.001954,
+        "sig_005": true
+      }
+    ]
+  },
+  "key_contrasts": {
+    "main": {
+      "deepseek-v4.1-flash": {
+        "Overall:Ours_vs_B3": {
+          "delta_acc": 0.025,
+          "ci95": [
+            -0.005,
+            0.0575
+          ],
+          "n10_ours_only": 26,
+          "n01_base_only": 16,
+          "mcnemar_p": 0.164149,
+          "cohens_g": 0.119,
+          "n": 400,
+          "acc_a": 0.905,
+          "acc_b": 0.88,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -0.95,
+              6.02
+            ],
+            "p_le_0": 0.085
+          }
+        },
+        "T3+T4:Ours_vs_B3": {
+          "delta_acc": 0.0938,
+          "ci95": [
+            0.0437,
+            0.15
+          ],
+          "n10_ours_only": 18,
+          "n01_base_only": 3,
+          "mcnemar_p": 0.00149,
+          "cohens_g": 0.3571,
+          "n": 160,
+          "acc_a": 0.9,
+          "acc_b": 0.8063,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              3.45,
+              15.72
+            ],
+            "p_le_0": 0.0014
+          }
+        },
+        "T3+T4:B8_vs_B3": {
+          "delta_acc": 0.1,
+          "ci95": [
+            0.0437,
+            0.1625
+          ],
+          "n10_ours_only": 21,
+          "n01_base_only": 5,
+          "mcnemar_p": 0.002494,
+          "cohens_g": 0.3077,
+          "n": 160,
+          "acc_a": 0.9062,
+          "acc_b": 0.8063,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              3.31,
+              16.67
+            ],
+            "p_le_0": 0.0016
+          }
+        },
+        "T1-T4:Ours_vs_B8": {
+          "delta_acc": -0.0219,
+          "ci95": [
+            -0.0469,
+            0.0031
+          ],
+          "n10_ours_only": 5,
+          "n01_base_only": 12,
+          "mcnemar_p": 0.143463,
+          "cohens_g": -0.2059,
+          "n": 320,
+          "acc_a": 0.9219,
+          "acc_b": 0.9437,
+          "cluster": {
+            "n_clusters": 144,
+            "cluster_ci95_pp": [
+              -4.73,
+              0.31
+            ],
+            "p_le_0": 0.9702
+          }
+        },
+        "T3+T4:D_minus_C": {
+          "delta_acc": 0.0688,
+          "ci95": [
+            0.0187,
+            0.1187
+          ],
+          "n10_ours_only": 14,
+          "n01_base_only": 3,
+          "mcnemar_p": 0.012726,
+          "cohens_g": 0.3235,
+          "n": 160,
+          "acc_a": 0.9,
+          "acc_b": 0.8313,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              2.26,
+              11.92
+            ],
+            "p_le_0": 0.001
+          }
+        },
+        "T3+T4:B_minus_A": {
+          "delta_acc": 0.025,
+          "ci95": [
+            -0.0312,
+            0.0813
+          ],
+          "n10_ours_only": 13,
+          "n01_base_only": 9,
+          "mcnemar_p": 0.523467,
+          "cohens_g": 0.0909,
+          "n": 160,
+          "acc_a": 0.8562,
+          "acc_b": 0.8313,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              -3.57,
+              8.33
+            ],
+            "p_le_0": 0.2464
+          }
+        },
+        "Overall:Router3_vs_B3": {
+          "delta_acc": 0.0425,
+          "ci95": [
+            0.02,
+            0.0675
+          ],
+          "n10_ours_only": 21,
+          "n01_base_only": 4,
+          "mcnemar_p": 0.000911,
+          "cohens_g": 0.34,
+          "n": 400,
+          "acc_a": 0.9225,
+          "acc_b": 0.88,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              1.56,
+              7.09
+            ],
+            "p_le_0": 0.0006
+          }
+        },
+        "T1-T4:Router3_vs_B3": {
+          "delta_acc": 0.0469,
+          "ci95": [
+            0.0187,
+            0.075
+          ],
+          "n10_ours_only": 19,
+          "n01_base_only": 4,
+          "mcnemar_p": 0.002599,
+          "cohens_g": 0.3261,
+          "n": 320,
+          "acc_a": 0.9375,
+          "acc_b": 0.8906,
+          "cluster": {
+            "n_clusters": 144,
+            "cluster_ci95_pp": [
+              1.52,
+              8.2
+            ],
+            "p_le_0": 0.0018
+          }
+        },
+        "Overall:Ours_vs_B5": {
+          "delta_acc": 0.055,
+          "ci95": [
+            0.02,
+            0.0925
+          ],
+          "n10_ours_only": 41,
+          "n01_base_only": 19,
+          "mcnemar_p": 0.006218,
+          "cohens_g": 0.1833,
+          "n": 400,
+          "acc_a": 0.905,
+          "acc_b": 0.85,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              1.22,
+              9.68
+            ],
+            "p_le_0": 0.0052
+          }
+        },
+        "Overall:Ours_vs_B7": {
+          "delta_acc": 0.0225,
+          "ci95": [
+            -0.0025,
+            0.0475
+          ],
+          "n10_ours_only": 19,
+          "n01_base_only": 10,
+          "mcnemar_p": 0.136046,
+          "cohens_g": 0.1552,
+          "n": 400,
+          "acc_a": 0.905,
+          "acc_b": 0.8825,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -0.27,
+              4.88
+            ],
+            "p_le_0": 0.0516
+          }
+        },
+        "Overall:Ours_vs_B8": {
+          "delta_acc": -0.03,
+          "ci95": [
+            -0.055,
+            -0.005
+          ],
+          "n10_ours_only": 8,
+          "n01_base_only": 20,
+          "mcnemar_p": 0.035698,
+          "cohens_g": -0.2143,
+          "n": 400,
+          "acc_a": 0.905,
+          "acc_b": 0.935,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -5.61,
+              -0.49
+            ],
+            "p_le_0": 0.9918
+          }
+        },
+        "Overall:Ours_vs_B3Top8_7500": {
+          "delta_acc": -0.0275,
+          "ci95": [
+            -0.0525,
+            -0.0025
+          ],
+          "n10_ours_only": 8,
+          "n01_base_only": 19,
+          "mcnemar_p": 0.052239,
+          "cohens_g": -0.2037,
+          "n": 400,
+          "acc_a": 0.905,
+          "acc_b": 0.9325,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -5.29,
+              -0.25
+            ],
+            "p_le_0": 0.9888
+          }
+        },
+        "T3+T4:Ours_vs_B3Top8_7500": {
+          "delta_acc": -0.025,
+          "ci95": [
+            -0.0625,
+            0.0125
+          ],
+          "n10_ours_only": 3,
+          "n01_base_only": 7,
+          "mcnemar_p": 0.34375,
+          "cohens_g": -0.2,
+          "n": 160,
+          "acc_a": 0.9,
+          "acc_b": 0.925,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              -6.36,
+              1.31
+            ],
+            "p_le_0": 0.9278
+          }
+        }
+      },
+      "qwen3.7-flash": {
+        "Overall:Ours_vs_B3": {
+          "delta_acc": 0.0225,
+          "ci95": [
+            -0.0125,
+            0.0575
+          ],
+          "n10_ours_only": 32,
+          "n01_base_only": 23,
+          "mcnemar_p": 0.28061,
+          "cohens_g": 0.0818,
+          "n": 400,
+          "acc_a": 0.8925,
+          "acc_b": 0.87,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -1.63,
+              6.02
+            ],
+            "p_le_0": 0.128
+          }
+        },
+        "T3+T4:Ours_vs_B3": {
+          "delta_acc": 0.1,
+          "ci95": [
+            0.0375,
+            0.1625
+          ],
+          "n10_ours_only": 22,
+          "n01_base_only": 6,
+          "mcnemar_p": 0.003719,
+          "cohens_g": 0.2857,
+          "n": 160,
+          "acc_a": 0.8812,
+          "acc_b": 0.7812,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              3.45,
+              16.97
+            ],
+            "p_le_0": 0.001
+          }
+        },
+        "T3+T4:B8_vs_B3": {
+          "delta_acc": 0.0625,
+          "ci95": [
+            0.0063,
+            0.1187
+          ],
+          "n10_ours_only": 15,
+          "n01_base_only": 5,
+          "mcnemar_p": 0.041389,
+          "cohens_g": 0.25,
+          "n": 160,
+          "acc_a": 0.8438,
+          "acc_b": 0.7812,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              1.18,
+              11.77
+            ],
+            "p_le_0": 0.0126
+          }
+        },
+        "T1-T4:Ours_vs_B8": {
+          "delta_acc": 0.0031,
+          "ci95": [
+            -0.025,
+            0.0312
+          ],
+          "n10_ours_only": 11,
+          "n01_base_only": 10,
+          "mcnemar_p": 1.0,
+          "cohens_g": 0.0238,
+          "n": 320,
+          "acc_a": 0.9094,
+          "acc_b": 0.9062,
+          "cluster": {
+            "n_clusters": 144,
+            "cluster_ci95_pp": [
+              -2.49,
+              3.14
+            ],
+            "p_le_0": 0.4568
+          }
+        },
+        "T3+T4:D_minus_C": {
+          "delta_acc": 0.075,
+          "ci95": [
+            0.0248,
+            0.1313
+          ],
+          "n10_ours_only": 16,
+          "n01_base_only": 4,
+          "mcnemar_p": 0.011818,
+          "cohens_g": 0.3,
+          "n": 160,
+          "acc_a": 0.8812,
+          "acc_b": 0.8063,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              2.42,
+              12.88
+            ],
+            "p_le_0": 0.0024
+          }
+        },
+        "T3+T4:B_minus_A": {
+          "delta_acc": 0.0625,
+          "ci95": [
+            0.0125,
+            0.1187
+          ],
+          "n10_ours_only": 15,
+          "n01_base_only": 5,
+          "mcnemar_p": 0.041389,
+          "cohens_g": 0.25,
+          "n": 160,
+          "acc_a": 0.875,
+          "acc_b": 0.8125,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              1.37,
+              10.97
+            ],
+            "p_le_0": 0.0064
+          }
+        },
+        "Overall:Router3_vs_B3": {
+          "delta_acc": 0.05,
+          "ci95": [
+            0.0225,
+            0.0775
+          ],
+          "n10_ours_only": 27,
+          "n01_base_only": 7,
+          "mcnemar_p": 0.000821,
+          "cohens_g": 0.2941,
+          "n": 400,
+          "acc_a": 0.92,
+          "acc_b": 0.87,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              2.06,
+              8.02
+            ],
+            "p_le_0": 0.0002
+          }
+        },
+        "T1-T4:Router3_vs_B3": {
+          "delta_acc": 0.0563,
+          "ci95": [
+            0.025,
+            0.0875
+          ],
+          "n10_ours_only": 23,
+          "n01_base_only": 5,
+          "mcnemar_p": 0.000912,
+          "cohens_g": 0.3214,
+          "n": 320,
+          "acc_a": 0.9281,
+          "acc_b": 0.8719,
+          "cluster": {
+            "n_clusters": 144,
+            "cluster_ci95_pp": [
+              2.33,
+              9.18
+            ],
+            "p_le_0": 0.0
+          }
+        },
+        "Overall:Ours_vs_B5": {
+          "delta_acc": 0.0625,
+          "ci95": [
+            0.025,
+            0.1
+          ],
+          "n10_ours_only": 44,
+          "n01_base_only": 19,
+          "mcnemar_p": 0.002228,
+          "cohens_g": 0.1984,
+          "n": 400,
+          "acc_a": 0.8925,
+          "acc_b": 0.83,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              2.18,
+              10.34
+            ],
+            "p_le_0": 0.0024
+          }
+        },
+        "Overall:Ours_vs_B7": {
+          "delta_acc": 0.0225,
+          "ci95": [
+            -0.0075,
+            0.0525
+          ],
+          "n10_ours_only": 24,
+          "n01_base_only": 15,
+          "mcnemar_p": 0.199591,
+          "cohens_g": 0.1154,
+          "n": 400,
+          "acc_a": 0.8925,
+          "acc_b": 0.87,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -0.56,
+              5.12
+            ],
+            "p_le_0": 0.0764
+          }
+        },
+        "Overall:Ours_vs_B8": {
+          "delta_acc": 0.0,
+          "ci95": [
+            -0.0275,
+            0.03
+          ],
+          "n10_ours_only": 17,
+          "n01_base_only": 17,
+          "mcnemar_p": 1.0,
+          "cohens_g": 0.0,
+          "n": 400,
+          "acc_a": 0.8925,
+          "acc_b": 0.8925,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -2.97,
+              2.91
+            ],
+            "p_le_0": 0.5334
+          }
+        },
+        "Overall:Ours_vs_B3Top8_7500": {
+          "delta_acc": -0.01,
+          "ci95": [
+            -0.0425,
+            0.02
+          ],
+          "n10_ours_only": 20,
+          "n01_base_only": 24,
+          "mcnemar_p": 0.651588,
+          "cohens_g": -0.0455,
+          "n": 400,
+          "acc_a": 0.8925,
+          "acc_b": 0.9025,
+          "cluster": {
+            "n_clusters": 219,
+            "cluster_ci95_pp": [
+              -4.2,
+              2.17
+            ],
+            "p_le_0": 0.755
+          }
+        },
+        "T3+T4:Ours_vs_B3Top8_7500": {
+          "delta_acc": -0.0063,
+          "ci95": [
+            -0.0625,
+            0.05
+          ],
+          "n10_ours_only": 9,
+          "n01_base_only": 10,
+          "mcnemar_p": 1.0,
+          "cohens_g": -0.0263,
+          "n": 160,
+          "acc_a": 0.8812,
+          "acc_b": 0.8875,
+          "cluster": {
+            "n_clusters": 89,
+            "cluster_ci95_pp": [
+              -5.77,
+              5.04
+            ],
+            "p_le_0": 0.6324
+          }
+        }
+      }
+    },
+    "beijing": {
+      "deepseek-v4.1-flash": {
+        "Overall:Ours_vs_B5": {
+          "delta_acc": 0.17,
+          "ci95": [
+            0.08,
+            0.26
+          ],
+          "n10_ours_only": 21,
+          "n01_base_only": 4,
+          "mcnemar_p": 0.000911,
+          "cohens_g": 0.34,
+          "n": 100,
+          "acc_a": 0.95,
+          "acc_b": 0.78,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              2.63,
+              27.52
+            ],
+            "p_le_0": 0.0134
+          }
+        },
+        "Overall:Ours_vs_B3": {
+          "delta_acc": 0.06,
+          "ci95": [
+            0.0,
+            0.13
+          ],
+          "n10_ours_only": 9,
+          "n01_base_only": 3,
+          "mcnemar_p": 0.145996,
+          "cohens_g": 0.25,
+          "n": 100,
+          "acc_a": 0.95,
+          "acc_b": 0.89,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              -3.49,
+              14.43
+            ],
+            "p_le_0": 0.1578
+          }
+        },
+        "Overall:B8_vs_B3": {
+          "delta_acc": 0.07,
+          "ci95": [
+            0.03,
+            0.12
+          ],
+          "n10_ours_only": 7,
+          "n01_base_only": 0,
+          "mcnemar_p": 0.015625,
+          "cohens_g": 0.5,
+          "n": 100,
+          "acc_a": 0.96,
+          "acc_b": 0.89,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              1.11,
+              13.64
+            ],
+            "p_le_0": 0.0102
+          }
+        },
+        "Overall:Ours_vs_B8": {
+          "delta_acc": -0.01,
+          "ci95": [
+            -0.06,
+            0.04
+          ],
+          "n10_ours_only": 3,
+          "n01_base_only": 4,
+          "mcnemar_p": 1.0,
+          "cohens_g": -0.0714,
+          "n": 100,
+          "acc_a": 0.95,
+          "acc_b": 0.96,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              -7.06,
+              2.63
+            ],
+            "p_le_0": 0.7462
+          }
+        },
+        "Overall:Router3_vs_B3": {
+          "delta_acc": 0.04,
+          "ci95": [
+            -0.02,
+            0.11
+          ],
+          "n10_ours_only": 8,
+          "n01_base_only": 4,
+          "mcnemar_p": 0.387695,
+          "cohens_g": 0.1667,
+          "n": 100,
+          "acc_a": 0.93,
+          "acc_b": 0.89,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              -5.68,
+              12.93
+            ],
+            "p_le_0": 0.2872
+          }
+        },
+        "T3+T4:Ours_vs_B5": {
+          "delta_acc": 0.1833,
+          "ci95": [
+            0.0833,
+            0.2833
+          ],
+          "n10_ours_only": 13,
+          "n01_base_only": 2,
+          "mcnemar_p": 0.007385,
+          "cohens_g": 0.3667,
+          "n": 60,
+          "acc_a": 0.95,
+          "acc_b": 0.7667,
+          "cluster": {
+            "n_clusters": 11,
+            "cluster_ci95_pp": [
+              -2.38,
+              30.56
+            ],
+            "p_le_0": 0.0522
+          }
+        },
+        "T3+T4:Ours_vs_B3": {
+          "delta_acc": 0.0833,
+          "ci95": [
+            0.0,
+            0.1833
+          ],
+          "n10_ours_only": 7,
+          "n01_base_only": 2,
+          "mcnemar_p": 0.179688,
+          "cohens_g": 0.2778,
+          "n": 60,
+          "acc_a": 0.95,
+          "acc_b": 0.8667,
+          "cluster": {
+            "n_clusters": 11,
+            "cluster_ci95_pp": [
+              -5.26,
+              19.18
+            ],
+            "p_le_0": 0.2334
+          }
+        },
+        "T4:Ours_vs_B5": {
+          "delta_acc": 0.3667,
+          "ci95": [
+            0.2,
+            0.5333
+          ],
+          "n10_ours_only": 11,
+          "n01_base_only": 0,
+          "mcnemar_p": 0.000977,
+          "cohens_g": 0.5,
+          "n": 30,
+          "acc_a": 0.9667,
+          "acc_b": 0.6,
+          "cluster": {
+            "n_clusters": 5,
+            "cluster_ci95_pp": [
+              6.25,
+              54.17
+            ],
+            "p_le_0": 0.0096
+          }
+        },
+        "T4:Ours_vs_B3": {
+          "delta_acc": 0.2,
+          "ci95": [
+            0.0667,
+            0.3333
+          ],
+          "n10_ours_only": 6,
+          "n01_base_only": 0,
+          "mcnemar_p": 0.03125,
+          "cohens_g": 0.5,
+          "n": 30,
+          "acc_a": 0.9667,
+          "acc_b": 0.7667,
+          "cluster": {
+            "n_clusters": 5,
+            "cluster_ci95_pp": [
+              0.0,
+              38.3
+            ],
+            "p_le_0": 0.3288
+          }
+        },
+        "T4:B8_vs_B3": {
+          "delta_acc": 0.1333,
+          "ci95": [
+            0.0333,
+            0.2667
+          ],
+          "n10_ours_only": 4,
+          "n01_base_only": 0,
+          "mcnemar_p": 0.125,
+          "cohens_g": 0.5,
+          "n": 30,
+          "acc_a": 0.9,
+          "acc_b": 0.7667,
+          "cluster": {
+            "n_clusters": 5,
+            "cluster_ci95_pp": [
+              0.0,
+              25.53
+            ],
+            "p_le_0": 0.3288
+          }
+        }
+      },
+      "qwen3.7-flash": {
+        "Overall:Ours_vs_B5": {
+          "delta_acc": 0.14,
+          "ci95": [
+            0.06,
+            0.22
+          ],
+          "n10_ours_only": 18,
+          "n01_base_only": 4,
+          "mcnemar_p": 0.004344,
+          "cohens_g": 0.3182,
+          "n": 100,
+          "acc_a": 0.9,
+          "acc_b": 0.76,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              -1.16,
+              24.81
+            ],
+            "p_le_0": 0.0396
+          }
+        },
+        "Overall:Ours_vs_B3": {
+          "delta_acc": 0.04,
+          "ci95": [
+            -0.03,
+            0.11
+          ],
+          "n10_ours_only": 10,
+          "n01_base_only": 6,
+          "mcnemar_p": 0.454498,
+          "cohens_g": 0.125,
+          "n": 100,
+          "acc_a": 0.9,
+          "acc_b": 0.86,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              -7.61,
+              13.49
+            ],
+            "p_le_0": 0.3056
+          }
+        },
+        "Overall:B8_vs_B3": {
+          "delta_acc": 0.08,
+          "ci95": [
+            0.03,
+            0.13
+          ],
+          "n10_ours_only": 8,
+          "n01_base_only": 0,
+          "mcnemar_p": 0.007812,
+          "cohens_g": 0.5,
+          "n": 100,
+          "acc_a": 0.94,
+          "acc_b": 0.86,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              0.0,
+              16.98
+            ],
+            "p_le_0": 0.116
+          }
+        },
+        "Overall:Ours_vs_B8": {
+          "delta_acc": -0.04,
+          "ci95": [
+            -0.11,
+            0.03
+          ],
+          "n10_ours_only": 4,
+          "n01_base_only": 8,
+          "mcnemar_p": 0.387695,
+          "cohens_g": -0.1667,
+          "n": 100,
+          "acc_a": 0.9,
+          "acc_b": 0.94,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              -9.23,
+              0.0
+            ],
+            "p_le_0": 0.9794
+          }
+        },
+        "Overall:Router3_vs_B3": {
+          "delta_acc": 0.04,
+          "ci95": [
+            -0.03,
+            0.11
+          ],
+          "n10_ours_only": 9,
+          "n01_base_only": 5,
+          "mcnemar_p": 0.42395,
+          "cohens_g": 0.1429,
+          "n": 100,
+          "acc_a": 0.9,
+          "acc_b": 0.86,
+          "cluster": {
+            "n_clusters": 21,
+            "cluster_ci95_pp": [
+              -5.97,
+              12.93
+            ],
+            "p_le_0": 0.2868
+          }
+        },
+        "T3+T4:Ours_vs_B5": {
+          "delta_acc": 0.1667,
+          "ci95": [
+            0.0667,
+            0.2667
+          ],
+          "n10_ours_only": 12,
+          "n01_base_only": 2,
+          "mcnemar_p": 0.012939,
+          "cohens_g": 0.3571,
+          "n": 60,
+          "acc_a": 0.8667,
+          "acc_b": 0.7,
+          "cluster": {
+            "n_clusters": 11,
+            "cluster_ci95_pp": [
+              -2.86,
+              29.69
+            ],
+            "p_le_0": 0.0766
+          }
+        },
+        "T3+T4:Ours_vs_B3": {
+          "delta_acc": 0.0833,
+          "ci95": [
+            -0.0333,
+            0.2
+          ],
+          "n10_ours_only": 9,
+          "n01_base_only": 4,
+          "mcnemar_p": 0.266846,
+          "cohens_g": 0.1923,
+          "n": 60,
+          "acc_a": 0.8667,
+          "acc_b": 0.7833,
+          "cluster": {
+            "n_clusters": 11,
+            "cluster_ci95_pp": [
+              -7.69,
+              20.2
+            ],
+            "p_le_0": 0.2286
+          }
+        },
+        "T4:Ours_vs_B5": {
+          "delta_acc": 0.3333,
+          "ci95": [
+            0.1667,
+            0.5
+          ],
+          "n10_ours_only": 10,
+          "n01_base_only": 0,
+          "mcnemar_p": 0.001953,
+          "cohens_g": 0.5,
+          "n": 30,
+          "acc_a": 0.8,
+          "acc_b": 0.4667,
+          "cluster": {
+            "n_clusters": 5,
+            "cluster_ci95_pp": [
+              6.25,
+              53.19
+            ],
+            "p_le_0": 0.0096
+          }
+        },
+        "T4:Ours_vs_B3": {
+          "delta_acc": 0.2,
+          "ci95": [
+            0.0,
+            0.4
+          ],
+          "n10_ours_only": 8,
+          "n01_base_only": 2,
+          "mcnemar_p": 0.109375,
+          "cohens_g": 0.3,
+          "n": 30,
+          "acc_a": 0.8,
+          "acc_b": 0.6,
+          "cluster": {
+            "n_clusters": 5,
+            "cluster_ci95_pp": [
+              -10.53,
+              39.58
+            ],
+            "p_le_0": 0.2102
+          }
+        },
+        "T4:B8_vs_B3": {
+          "delta_acc": 0.2333,
+          "ci95": [
+            0.1,
+            0.4
+          ],
+          "n10_ours_only": 7,
+          "n01_base_only": 0,
+          "mcnemar_p": 0.015625,
+          "cohens_g": 0.5,
+          "n": 30,
+          "acc_a": 0.8333,
+          "acc_b": 0.6,
+          "cluster": {
+            "n_clusters": 5,
+            "cluster_ci95_pp": [
+              0.0,
+              39.58
+            ],
+            "p_le_0": 0.0826
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "n": 80,
+  "unique_blind_ids": 80,
+  "unique_qids": 80,
+  "all_evidence_text_nonempty": true,
+  "all_evidence_passages_exist": true,
+  "public_leakage_scan": {
+    "TST-": false,
+    "DEV-": false,
+    "gold_answer": false,
+    "question_type": false,
+    "qc_note": false,
+    "requires_rerun": false
+  }
+}

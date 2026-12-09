@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "expected_n": 80,
+  "annotator_A": {
+    "label": "annotator_A",
+    "status": "PASS",
+    "n_rows": 80,
+    "missing_columns": [],
+    "duplicate_blind_ids": [],
+    "missing_blind_ids": [],
+    "extra_blind_ids": [],
+    "missing_values": {
+      "question_clear": [],
+      "answerable_from_evidence": [],
+      "single_correct_answer": [],
+      "units_caliber_consistent": [],
+      "evidence_sufficient": [],
+      "benchmark_decision": [],
+      "issue_category": [],
+      "proposed_answer": [],
+      "evidence_passage_ids": []
+    },
+    "invalid_values": {},
+    "warnings": []
+  },
+  "annotator_B": {
+    "label": "annotator_B",
+    "status": "PASS",
+    "n_rows": 80,
+    "missing_columns": [],
+    "duplicate_blind_ids": [],
+    "missing_blind_ids": [],
+    "extra_blind_ids": [],
+    "missing_values": {
+      "question_clear": [],
+      "answerable_from_evidence": [],
+      "single_correct_answer": [],
+      "units_caliber_consistent": [],
+      "evidence_sufficient": [],
+      "benchmark_decision": [],
+      "issue_category": [],
+      "proposed_answer": [],
+      "evidence_passage_ids": []
+    },
+    "invalid_values": {},
+    "warnings": []
+  },
+  "note": "PASS means structural completeness only; it is not a human-validity or agreement threshold."
+}

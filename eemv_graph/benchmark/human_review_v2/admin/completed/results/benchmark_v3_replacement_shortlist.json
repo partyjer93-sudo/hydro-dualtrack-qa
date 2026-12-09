@@ -1,0 +1,31 @@
+{
+  "status": "REQUIRES_HUMAN_REVIEW",
+  "n_candidates": 4,
+  "n_required": 2,
+  "candidates": [
+    {
+      "qid": "TST-324",
+      "question": "根据太湖流域及东南诸河2024年运行报告，太湖流域于6月19日入梅、7月4日出梅，请问2020年太湖流域的入梅日期和出梅日期分别是哪一天？",
+      "gold_answer": "报告未记载：太湖流域年报语料库仅收录2023-2024年数据，未收录2020年太湖流域梅雨期相关数据，故无答案。",
+      "reason": "Unsampled T5 candidate with a clear out-of-corpus-year abstention target; requires T5 human review before selection."
+    },
+    {
+      "qid": "TST-329",
+      "question": "2021年5月5—7日福建省富屯溪流域强降水过程中，顺昌县仁寿站的最大点雨量是多少毫米？",
+      "gold_answer": "报告未记载：太湖流域及东南诸河年报仅收录2023-2024年数据，语料库未收录2021年该指标数据。",
+      "reason": "Unsampled T5 candidate with a clear out-of-corpus-year abstention target; requires T5 human review before selection."
+    },
+    {
+      "qid": "TST-337",
+      "question": "根据三峡工程运行报告，2022年三峡电站34台机组全开运行累计了多少小时？",
+      "gold_answer": "报告未记载：语料库中三峡工程运行报告仅收录2019、2020、2021年数据，未收录2022年运行细项指标，故无答案。",
+      "reason": "Unsampled T5 candidate with a clear out-of-corpus-year abstention target; requires T5 human review before selection."
+    },
+    {
+      "qid": "TST-342",
+      "question": "2025年汛期各省市向太湖局水文局（信息中心）报汛的各类站点数量是多少个？",
+      "gold_answer": "报告未记载：太湖流域语料库仅收录2023-2024年数据，2025年属于超界年份，语料库中绝对无答案。",
+      "reason": "Unsampled T5 candidate with a clear out-of-corpus-year abstention target; requires T5 human review before selection."
+    }
+  ]
+}

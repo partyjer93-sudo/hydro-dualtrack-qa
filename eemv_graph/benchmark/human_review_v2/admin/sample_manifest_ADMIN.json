@@ -1,0 +1,2337 @@
+[
+  {
+    "blind_id": "HBR-001",
+    "qid": "TST-096",
+    "question_type": "T2_static",
+    "question": "2019年三峡工程船闸设备设施改造中，修理了多少台潜水泵？",
+    "gold_answer": "7台",
+    "gold_num_val": 7.0,
+    "gold_unit": "台",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U17-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U17-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-002",
+    "qid": "TST-279",
+    "question_type": "T4_aggregation",
+    "question": "2024年沿长江江苏段主要口门全年总引水量与总排水量相差多少亿立方米？",
+    "gold_answer": "3.6亿立方米（总引水量118.5 - 总排水量114.9）",
+    "gold_num_val": 3.6,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U03-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U03-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-003",
+    "qid": "TST-352",
+    "question_type": "T5_unanswerable",
+    "question": "2021年长江1号洪水的最大洪峰流量是多少m³/s？",
+    "gold_answer": "报告未记载：本切片明确记载2021年三峡水库最大洪峰流量为55000m³/s（出现在9月6日），但未提及发生任何编号洪水，语料库中亦无2021年长江编号洪水相关记录，该事件未发生，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2021-U07-P01",
+      "WH-SX-2021-U02-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U07-P01",
+      "WH-SX-2021-U02-P01",
+      "WH-SX-2021-U10-P01",
+      "WH-SX-2020-U10-P01",
+      "WH-SX-2021-U10-P03"
+    ],
+    "evidence_selection_basis": "benchmark_negative_evidence_plus_retrieval_context",
+    "selection_basis": "qc_changed_priority",
+    "requires_rerun": false,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-004",
+    "qid": "TST-243",
+    "question_type": "T4_aggregation",
+    "question": "2019年三峡左右岸电站厂房高程67m水轮机层垂直位移年变化量上限与累计沉降上限两项中，数值最大的是哪一项，数值为多少mm？",
+    "gold_answer": "累计沉降上限最大，为15.74mm",
+    "gold_num_val": 15.74,
+    "gold_unit": "mm",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "累计沉降上限"
+    ],
+    "gold_passage_ids": [
+      "WH-SX-2019-U04-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U04-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-005",
+    "qid": "TST-077",
+    "question_type": "T1_single_hop",
+    "question": "2024年梅雨期第二轮强降水期间，新安江水库自6月23日14时起开闸泄洪，至7月4日14时30分关闸，累计开闸泄洪历时多少小时？",
+    "gold_answer": "264.5小时",
+    "gold_num_val": 264.5,
+    "gold_unit": "小时",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U18-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U18-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-006",
+    "qid": "TST-095",
+    "question_type": "T2_static",
+    "question": "2020年三峡水库年平均入库流量是多少？",
+    "gold_answer": "16600m³/s",
+    "gold_num_val": 16600.0,
+    "gold_unit": "m³/s",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U07-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U07-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-007",
+    "qid": "TST-244",
+    "question_type": "T4_aggregation",
+    "question": "2023年钱塘江（富春江坝址以上）汛前、汛期和汛后三个时段的来水量中，最大的是哪个时段，数值为多少亿立方米？",
+    "gold_answer": "钱塘江汛期来水量最大，为98.82亿立方米",
+    "gold_num_val": 98.82,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "汛期"
+    ],
+    "gold_passage_ids": [
+      "WH-TH-2023-U16-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U16-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "qc_changed_priority",
+    "requires_rerun": false,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-008",
+    "qid": "TST-187",
+    "question_type": "T3_multihop",
+    "question": "截至2020年底与截至2021年底，三峡水库单独或联合溪洛渡、向家坝水库累计实施的促进四大家鱼繁殖生态调度次数相差多少次？",
+    "gold_answer": "2次（截至2020年底为14次，截至2021年底为16次）",
+    "gold_num_val": 2.0,
+    "gold_unit": "次",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U01-P01",
+      "WH-SX-2021-U01-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U01-P01",
+      "WH-SX-2021-U01-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-009",
+    "qid": "TST-176",
+    "question_type": "T3_multihop",
+    "question": "2020—2021年度岁修计划与2021—2022年度岁修计划中，三峡电站排沙孔全面检查和检修数量相差多少个？",
+    "gold_answer": "0个（2020—2021年度岁修计划8个，2021—2022年度岁修计划8个）",
+    "gold_num_val": 0.0,
+    "gold_unit": "个",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U17-P01",
+      "WH-SX-2021-U16-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U17-P01",
+      "WH-SX-2021-U16-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-010",
+    "qid": "TST-338",
+    "question_type": "T5_unanswerable",
+    "question": "2023年太湖流域杭嘉湖区嘉兴站水位监测设备的采购合同金额是多少万元？",
+    "gold_answer": "报告未记载：水利运行报告仅记载水位、发生时间等水情运行指标，绝不记载具体设备采购合同金额等微观财务数据，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U21-P01",
+      "WH-TH-2023-U08-P02",
+      "WH-TH-2023-U08-P01",
+      "WH-TH-2023-U02-P01",
+      "WH-TH-2023-U08-P03"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-011",
+    "qid": "TST-016",
+    "question_type": "T1_single_hop",
+    "question": "2019年，三峡坝区枫箱沟垃圾填埋场处理并达标排放垃圾渗沥液多少立方米？",
+    "gold_answer": "2727.20ｍ3",
+    "gold_num_val": 2727.2,
+    "gold_unit": "ｍ3",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U23-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U23-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-012",
+    "qid": "TST-278",
+    "question_type": "T4_aggregation",
+    "question": "2023年太湖流域武澄锡虞区无锡（大）、青阳、陈墅三个代表站的最高水位中，最高的是哪个站，数值为多少米？",
+    "gold_answer": "无锡（大）站最高，为4.58米",
+    "gold_num_val": 4.58,
+    "gold_unit": "米",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "2023年",
+      "无锡（大）",
+      "最高水位"
+    ],
+    "gold_passage_ids": [
+      "WH-TH-2023-U08-P02"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U08-P02"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "跨站水位不能直接相加；改为三个代表站最高水位极值。"
+  },
+  {
+    "blind_id": "HBR-013",
+    "qid": "TST-121",
+    "question_type": "T2_static",
+    "question": "太湖流域及东南诸河内各级水文部门积极开展的水情基础分析研究工作，主要为流域、区域哪两方面工作提供坚实支撑？",
+    "gold_answer": "为流域、区域水旱灾害防御及水资源调度提供了坚实的支撑。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [
+      "水旱灾害",
+      "防御",
+      "水资源调度"
+    ],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2023-U21-P01",
+      "WH-TH-2024-U21-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U21-P01",
+      "WH-TH-2024-U21-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-014",
+    "qid": "TST-388",
+    "question_type": "T5_unanswerable",
+    "question": "2019年三峡坝区污水处理厂扩容改造施工的具体采购合同金额是多少？",
+    "gold_answer": "报告未记载：水利运行报告仅宏观记载扩容改造顺利完成及日处理能力提升，绝不包含具体工程采购合同金额等微观财务指标，语料库中无此数据。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U23-P01",
+      "WH-SX-2019-U22-P01",
+      "WH-SX-2020-U17-P01",
+      "WH-SX-2020-U23-P01",
+      "WH-SX-2021-U22-P01",
+      "WH-SX-2020-U24-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-015",
+    "qid": "TST-246",
+    "question_type": "T4_aggregation",
+    "question": "2021年三峡坝区全年累计修剪灌木和草坪的面积合计是多少万m²？",
+    "gold_answer": "796万m²（灌木188 + 草坪608）",
+    "gold_num_val": 796.0,
+    "gold_unit": "万m²",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2021-U23-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U23-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-016",
+    "qid": "TST-118",
+    "question_type": "T2_static",
+    "question": "2021年汛末三峡水库于9月10日0时承接前期实时调蓄运用水位开始蓄水，起蓄水位为多少？",
+    "gold_answer": "167.92m",
+    "gold_num_val": 167.92,
+    "gold_unit": "m",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2021-U12-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U12-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-017",
+    "qid": "TST-378",
+    "question_type": "T5_unanswerable",
+    "question": "2021年汛期三峡水库在拦蓄第5场洪水期间，因削峰调度产生的单台机组发电增量收入是多少亿元？",
+    "gold_answer": "报告未记载：水利运行报告主要记载水文数据与防洪调度指标，不统计微观财务如单台机组发电增量收入等指标，语料库中绝对无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U10-P03",
+      "WH-SX-2021-U10-P01",
+      "WH-SX-2021-U02-P01",
+      "WH-SX-2021-U10-P02"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-018",
+    "qid": "TST-251",
+    "question_type": "T4_aggregation",
+    "question": "2023年浙江富春江水库、分水江水库、周公宅水库、皎口水库和亭下水库五座水库的年末蓄水量合计为多少亿立方米？",
+    "gold_answer": "6.074亿立方米（4.462 + 0.438 + 0.473 + 0.406 + 0.295）",
+    "gold_num_val": 6.074,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2023-U17-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U17-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "qc_changed_priority",
+    "requires_rerun": false,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-019",
+    "qid": "TST-328",
+    "question_type": "T5_unanswerable",
+    "question": "2012年三峡水库清溪场至万县段淤积量达7600万吨，该年度三峡库区泥沙清淤及坝区沉沙池设备采购合同总金额是多少亿元？",
+    "gold_answer": "报告未记载：水利运行报告仅记载库区泥沙冲淤量等水文与工程运行指标，绝不包含设备采购合同金额等微观财务数据，语料库中无此统计。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U26-P03",
+      "WH-SX-2021-U27-P03",
+      "WH-SX-2020-U27-P04",
+      "WH-SX-2020-U27-P03"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-020",
+    "qid": "TST-227",
+    "question_type": "T3_multihop",
+    "question": "2020年与2021年太平溪污水处理厂全年达标处理生活污水量相差多少万t？",
+    "gold_answer": "22.36万t（2020年为62.60万t，2021年为40.24万t）",
+    "gold_num_val": 22.36,
+    "gold_unit": "万t",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U23-P01",
+      "WH-SX-2021-U22-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U23-P01",
+      "WH-SX-2021-U22-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-021",
+    "qid": "TST-213",
+    "question_type": "T3_multihop",
+    "question": "2020年与2021年三峡电站年发电量相差多少亿kW·h？",
+    "gold_answer": "81.53亿kW·h（2020年为1118.02亿kW·h，2021年为1036.49亿kW·h）",
+    "gold_num_val": 81.53,
+    "gold_unit": "亿kW·h",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U36-P01",
+      "WH-SX-2021-U13-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U36-P01",
+      "WH-SX-2021-U13-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "采用详细章节1036.49亿kW·h；概述另列1036.5亿kW·h，为四舍五入差异。"
+  },
+  {
+    "blind_id": "HBR-022",
+    "qid": "TST-208",
+    "question_type": "T3_multihop",
+    "question": "2020年报告与2021年报告分别记载的库区干流段（江津至大坝）累计淤积泥沙相差多少万m³？",
+    "gold_answer": "4160万m³（2020年为10657万m³，2021年为6497万m³）",
+    "gold_num_val": 4160.0,
+    "gold_unit": "万m³",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U28-P01",
+      "WH-SX-2021-U28-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U28-P01",
+      "WH-SX-2021-U28-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "已裁定：仅比较2020报告与2021报告段落中直接标注2020年/2021年的累计值10657与6497万m³，差值4160万m³；不解释为当年增量。"
+  },
+  {
+    "blind_id": "HBR-023",
+    "qid": "TST-158",
+    "question_type": "T2_static",
+    "question": "太湖局水文局（信息中心）开展太湖及河网代表站水位日常化水位预报时，共涉及几个河网代表站？",
+    "gold_answer": "8个",
+    "gold_num_val": 8.0,
+    "gold_unit": "个",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U22-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U22-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-024",
+    "qid": "TST-054",
+    "question_type": "T1_single_hop",
+    "question": "2024年第13号台风贝碧嘉于9月16日07:30登陆上海市浦东临港新城时的风力是几级？",
+    "gold_answer": "14级",
+    "gold_num_val": 14.0,
+    "gold_unit": "级",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U20-P03"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U20-P03"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "qc_changed_priority",
+    "requires_rerun": false,
+    "qc_changed": true,
+    "qc_note": "将台风登陆记录摘录补为原文完整表行。"
+  },
+  {
+    "blind_id": "HBR-025",
+    "qid": "TST-321",
+    "question_type": "T5_unanswerable",
+    "question": "2018年三峡枢纽因大流量停航导致南线和北线船闸的停航时长分别为多少小时？",
+    "gold_answer": "报告未记载：现有语料仅收录2019年及以后相关停航统计，2019年表52载大流量停航南线、北线均为0小时；未收录2018年大流量停航分线时长，无法回答。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U16-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U16-P01",
+      "WH-SX-2021-U11-P01",
+      "WH-SX-2021-U19-P01",
+      "WH-SX-2020-U12-P01",
+      "WH-SX-2021-U17-P01",
+      "WH-SX-2021-U18-P01"
+    ],
+    "evidence_selection_basis": "benchmark_negative_evidence_plus_retrieval_context",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "保留T5，改为语料未收录年份，避免把0小时误判为不可答。"
+  },
+  {
+    "blind_id": "HBR-026",
+    "qid": "TST-104",
+    "question_type": "T2_static",
+    "question": "根据太湖流域及东南诸河2024年水库蓄水统计，福建省汛初的日期是几月几日？",
+    "gold_answer": "福建省汛初为4月1日。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [
+      "福建省",
+      "汛初"
+    ],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U17-P09",
+      "WH-TH-2023-U16-P01",
+      "WH-TH-2024-U03-P01",
+      "WH-TH-2024-U16-P01",
+      "WH-TH-2024-U17-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U17-P09",
+      "WH-TH-2023-U16-P01",
+      "WH-TH-2024-U03-P01",
+      "WH-TH-2024-U16-P01",
+      "WH-TH-2024-U17-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-027",
+    "qid": "TST-199",
+    "question_type": "T3_multihop",
+    "question": "三峡北线船闸2020年计划性停航检修在2020年年报中预报的工期，与2021年年报记载的完成工期相差多少天？",
+    "gold_answer": "0天（2020年年报预报35天，2021年年报记载完成工期35天）",
+    "gold_num_val": 0.0,
+    "gold_unit": "天",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U19-P01",
+      "WH-SX-2021-U18-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U19-P01",
+      "WH-SX-2021-U18-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-028",
+    "qid": "TST-325",
+    "question_type": "T5_unanswerable",
+    "question": "2022年三峡坝区枫箱沟垃圾填埋场共接收处置生活垃圾多少吨？处理并达标排放垃圾渗沥液多少吨？",
+    "gold_answer": "报告未记载：三峡工程运行报告语料库仅收录2019、2020、2021年数据，未收录2022年枫箱沟垃圾填埋场的运行数据，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U23-P01",
+      "WH-SX-2020-U24-P01",
+      "WH-SX-2021-U30-P01",
+      "WH-SX-2021-U22-P01",
+      "WH-SX-2019-U23-P01",
+      "WH-SX-2019-U22-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-029",
+    "qid": "TST-290",
+    "question_type": "T4_aggregation",
+    "question": "2023年7月和9月西北太平洋和南海台风生成个数之和是多少个？",
+    "gold_answer": "5个（7月3 + 9月2）",
+    "gold_num_val": 5.0,
+    "gold_unit": "个",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2023-U03-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U03-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "8月原文为“6个台风在南海和西北太平洋活动”，不是生成个数，未纳入求和。"
+  },
+  {
+    "blind_id": "HBR-030",
+    "qid": "TST-301",
+    "question_type": "T4_aggregation",
+    "question": "2024年太湖局水文局（信息中心）全年编制并报送的水情月报、汛情快报、台风防御动态三类材料中，期数并列最多的是哪两类，各为多少期？",
+    "gold_answer": "水情月报与汛情快报并列最多，均为12期",
+    "gold_num_val": 12.0,
+    "gold_unit": "期",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "水情月报",
+      "汛情快报"
+    ],
+    "gold_passage_ids": [
+      "WH-TH-2024-U21-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U21-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-031",
+    "qid": "TST-250",
+    "question_type": "T4_aggregation",
+    "question": "在2020、2021两年中，三峡坝区污水处理厂全年无害化转运处置污泥量最大的是哪一年，数值是多少t？",
+    "gold_answer": "2021年最大，为253.62t",
+    "gold_num_val": 253.62,
+    "gold_unit": "t",
+    "required_keywords": [
+      "2021"
+    ],
+    "strict_required_keywords": [
+      "2021年"
+    ],
+    "gold_passage_ids": [
+      "WH-SX-2020-U23-P01",
+      "WH-SX-2021-U22-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U23-P01",
+      "WH-SX-2021-U22-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-032",
+    "qid": "TST-242",
+    "question_type": "T4_aggregation",
+    "question": "2024年九龙江北溪支流雁石溪东兴水位站、西溪郑店水文站、北溪浦南水文站三站的年最高水位中，最高的是哪一站，数值为多少米？",
+    "gold_answer": "雁石溪东兴水位站最高，为321.03米",
+    "gold_num_val": 321.03,
+    "gold_unit": "米",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "2024年",
+      "雁石溪东兴水位站",
+      "年最高水位"
+    ],
+    "gold_passage_ids": [
+      "WH-TH-2024-U11-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U11-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "跨站水位受基面和站点高程影响，不能求和；改为三站最高水位极值。"
+  },
+  {
+    "blind_id": "HBR-033",
+    "qid": "TST-313",
+    "question_type": "T4_aggregation",
+    "question": "在2019、2020、2021三年中，三峡大坝坝基及厂房总渗流量最大值最大的是哪一年，数值是多少L/min？",
+    "gold_answer": "2019年最大，为268.13L/min",
+    "gold_num_val": 268.13,
+    "gold_unit": "L/min",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "2019年"
+    ],
+    "gold_passage_ids": [
+      "WH-SX-2019-U03-P01",
+      "WH-SX-2020-U03-P01",
+      "WH-SX-2021-U03-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U03-P01",
+      "WH-SX-2020-U03-P01",
+      "WH-SX-2021-U03-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-034",
+    "qid": "TST-047",
+    "question_type": "T1_single_hop",
+    "question": "2023年福建芹山水库汛末蓄水量是多少？",
+    "gold_answer": "1.283亿立方米",
+    "gold_num_val": 1.283,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2023-U17-P06"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U17-P06"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-035",
+    "qid": "TST-125",
+    "question_type": "T2_static",
+    "question": "三峡大坝下游宜昌至鄱阳湖口的长江中游河段，沿江两岸汇入的支流主要有哪些？",
+    "gold_answer": "清江、洞庭湖水系、汉江、倒水、举水、巴河、浠水、鄱阳湖水系等。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [
+      "清江",
+      "洞庭湖",
+      "汉江"
+    ],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U29-P01",
+      "WH-SX-2019-U28-P01",
+      "WH-SX-2021-U29-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U29-P01",
+      "WH-SX-2019-U28-P01",
+      "WH-SX-2021-U29-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-036",
+    "qid": "TST-317",
+    "question_type": "T4_aggregation",
+    "question": "在2019、2020、2021三年中，三峡左右岸电站厂房年度内最大渗流量最大的是哪一年或哪些年份，数值是多少L/min？",
+    "gold_answer": "2019年和2020年并列最大，为37.09L/min",
+    "gold_num_val": 37.09,
+    "gold_unit": "L/min",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "2019年",
+      "2020年"
+    ],
+    "gold_passage_ids": [
+      "WH-SX-2019-U04-P01",
+      "WH-SX-2020-U04-P01",
+      "WH-SX-2021-U04-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U04-P01",
+      "WH-SX-2020-U04-P01",
+      "WH-SX-2021-U04-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-037",
+    "qid": "TST-233",
+    "question_type": "T3_multihop",
+    "question": "2020年报告与2021年报告分别记载的重庆主城区河段累计淤积泥沙相差多少万m³？",
+    "gold_answer": "38.4万m³（2020年为192.4万m³，2021年为154万m³）",
+    "gold_num_val": 38.4,
+    "gold_unit": "万m³",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U28-P01",
+      "WH-SX-2021-U28-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U28-P01",
+      "WH-SX-2021-U28-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "已裁定：仅比较2020报告与2021报告段落中直接标注2020年/2021年的累计值192.4与154万m³，差值38.4万m³；不解释为当年增量。"
+  },
+  {
+    "blind_id": "HBR-038",
+    "qid": "TST-285",
+    "question_type": "T4_aggregation",
+    "question": "2020年三峡水库库区淤积量统计表中，2017年朱沱—寸滩、寸滩—清溪场、清溪场—万县、万县—大坝四个互斥分段淤积量之和是多少万吨？",
+    "gold_answer": "3115万ｔ（-172 + 570 + 1960 + 757）",
+    "gold_num_val": 3115.0,
+    "gold_unit": "万ｔ",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U27-P05"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U27-P05"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "修正题面四分段的PDF文本提取乱码；源表列名“朱沱—寸寸滩清”“滩—溪场”按库区标准四分段“朱沱—寸滩”“寸滩—清溪场”解释。金标仍为-172+570+1960+757=3115万t。"
+  },
+  {
+    "blind_id": "HBR-039",
+    "qid": "TST-164",
+    "question_type": "T3_multihop",
+    "question": "2019—2020年度岁修计划与2021—2022年度岁修计划中，三峡电站深孔全面检查和检修数量相差多少个？",
+    "gold_answer": "0个（2019—2020年度岁修计划23个，2021—2022年度岁修计划23个）",
+    "gold_num_val": 0.0,
+    "gold_unit": "个",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U15-P01",
+      "WH-SX-2021-U16-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U15-P01",
+      "WH-SX-2021-U16-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-040",
+    "qid": "TST-330",
+    "question_type": "T5_unanswerable",
+    "question": "2021年三峡水库生态调度试验期间，木洞江段人工鱼巢区域5月3日单日产卵量约为253万粒，对应的峰值流量是多少m³/s？",
+    "gold_answer": "报告未记载：原文记载试验期间共出现2次产卵高峰，4月21日单日产卵量约7000万粒、5月3日约253万粒，但未记载5月3日产卵对应的峰值流量，语料库中无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2021-U09-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U09-P01",
+      "WH-SX-2021-U02-P01",
+      "WH-SX-2020-U09-P01",
+      "WH-SX-2019-U33-P01",
+      "WH-SX-2019-U09-P01"
+    ],
+    "evidence_selection_basis": "benchmark_negative_evidence_plus_retrieval_context",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-041",
+    "qid": "TST-300",
+    "question_type": "T4_aggregation",
+    "question": "2019年与2020年三峡集团长江鲟人工繁殖相关鱼苗合计是多少万尾？",
+    "gold_answer": "20万尾（2019年孵化仔鱼约5万尾 + 2020年孵化鱼苗15万尾）",
+    "gold_num_val": 20.0,
+    "gold_unit": "万尾",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U32-P01",
+      "WH-SX-2020-U33-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U32-P01",
+      "WH-SX-2020-U33-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-042",
+    "qid": "TST-339",
+    "question_type": "T5_unanswerable",
+    "question": "2020年三峡通航建筑物因设备故障单次平均抢修耗时是多少小时？",
+    "gold_answer": "报告未记载：原文仅记载2020年通航建筑物运行良好、未发生重大设备故障碍航事件以及火灾和人员伤亡事故，未记载设备故障单次平均抢修耗时等微观指标，语料库中无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U18-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U18-P01",
+      "WH-SX-2020-U02-P01",
+      "WH-SX-2020-U16-P01",
+      "WH-SX-2020-U12-P01",
+      "WH-SX-2019-U16-P01"
+    ],
+    "evidence_selection_basis": "benchmark_negative_evidence_plus_retrieval_context",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "保留T5，改为未记载微观指标，避免无事故损失的0/不适用歧义。"
+  },
+  {
+    "blind_id": "HBR-043",
+    "qid": "TST-371",
+    "question_type": "T5_unanswerable",
+    "question": "2020年2月三峡水库平均流量为6560 m³/s，该月三峡电站为此付出的员工工资总额是多少万元？",
+    "gold_answer": "报告未记载：本切片仅统计水情降水与来水流量等水文指标，员工工资总额属于微观人事财务指标，水情运行年报绝不记载，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U08-P03",
+      "WH-SX-2020-U08-P01",
+      "WH-SX-2020-U08-P02",
+      "WH-SX-2020-U02-P01",
+      "WH-SX-2019-U02-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-044",
+    "qid": "TST-249",
+    "question_type": "T4_aggregation",
+    "question": "根据表33，2019年汛期三峡水库第一场至第四场防洪调度中，各场次拦蓄洪量最大的是哪一场，数值为多少亿立方米？",
+    "gold_answer": "第三场拦蓄洪量最大，为57.97亿立方米",
+    "gold_num_val": 57.97,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "第三场拦蓄洪量"
+    ],
+    "gold_passage_ids": [
+      "WH-SX-2019-U10-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U10-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "已裁定：题干明确“根据表33”，采用第三场表值57.97亿m³；正文57.98不用于本题。"
+  },
+  {
+    "blind_id": "HBR-045",
+    "qid": "TST-184",
+    "question_type": "T3_multihop",
+    "question": "2020年与2021年三峡入库洪峰流量相差多少m³/s？",
+    "gold_answer": "20000m³/s（2020年为75000m³/s，2021年为55000m³/s）",
+    "gold_num_val": 20000.0,
+    "gold_unit": "m³/s",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U36-P01",
+      "WH-SX-2021-U07-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U36-P01",
+      "WH-SX-2021-U07-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-046",
+    "qid": "TST-191",
+    "question_type": "T3_multihop",
+    "question": "2020年与2021年三峡水库入库沙量相差多少万t？",
+    "gold_answer": "11120万t（2020年为19390万t，2021年为8270万t）",
+    "gold_num_val": 11120.0,
+    "gold_unit": "万t",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U25-P01",
+      "WH-SX-2021-U25-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U25-P01",
+      "WH-SX-2021-U25-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-047",
+    "qid": "TST-214",
+    "question_type": "T3_multihop",
+    "question": "2020—2021年度岁修计划与2021—2022年度岁修计划中，三峡电站深孔全面检查和检修数量相差多少个？",
+    "gold_answer": "0个（2020—2021年度岁修计划23个，2021—2022年度岁修计划23个）",
+    "gold_num_val": 0.0,
+    "gold_unit": "个",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U17-P01",
+      "WH-SX-2021-U16-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U17-P01",
+      "WH-SX-2021-U16-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-048",
+    "qid": "TST-165",
+    "question_type": "T3_multihop",
+    "question": "2020年与2021年三峡水库开展的航运应急调度次数相差多少次？",
+    "gold_answer": "3次（2020年为5次，2021年为2次）",
+    "gold_num_val": 3.0,
+    "gold_unit": "次",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U12-P01",
+      "WH-SX-2021-U11-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U12-P01",
+      "WH-SX-2021-U11-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-049",
+    "qid": "TST-318",
+    "question_type": "T4_aggregation",
+    "question": "2018—2019年度岁修，三峡电站发变电主设备完成的C级检修19台次与D级检修12台次中，检修数量最大的是哪个分项，数值为多少台次？",
+    "gold_answer": "C级检修最大，为19台次",
+    "gold_num_val": 19.0,
+    "gold_unit": "台次",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "C级检修"
+    ],
+    "gold_passage_ids": [
+      "WH-SX-2019-U15-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U15-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-050",
+    "qid": "TST-221",
+    "question_type": "T3_multihop",
+    "question": "2019年与2020年三峡水库排沙比相差多少%？",
+    "gold_answer": "11.8%（2019年为13.7%，2020年为25.5%）",
+    "gold_num_val": 11.8,
+    "gold_unit": "%",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U25-P01",
+      "WH-SX-2020-U26-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U25-P01",
+      "WH-SX-2020-U26-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-051",
+    "qid": "TST-389",
+    "question_type": "T5_unanswerable",
+    "question": "2024年受天文大潮影响，福建省沿海潮位站共出现超警戒高潮位117站次，语料中记载的当年潮位站设备采购合同金额是多少万元？",
+    "gold_answer": "报告未记载：原文仅记载超警戒高潮位117站次及超警幅度0.15～0.72米，超警不等于设备受损；语料库未记载潮位站设备采购合同金额等微观财务指标，无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U12-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U12-P01",
+      "WH-TH-2024-U10-P01",
+      "WH-TH-2024-U11-P01",
+      "WH-TH-2024-U25-P01",
+      "WH-TH-2023-U12-P01",
+      "WH-TH-2024-U09-P01"
+    ],
+    "evidence_selection_basis": "benchmark_negative_evidence_plus_retrieval_context",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "超警站次不能推出设备受损或存在修复采购；问题已去除该错误因果。"
+  },
+  {
+    "blind_id": "HBR-052",
+    "qid": "TST-370",
+    "question_type": "T5_unanswerable",
+    "question": "2021年三峡垂直升船机承船厢及其设备（含水）总重量约15500吨，其单台设备采购合同金额是多少？",
+    "gold_answer": "报告未记载：本切片仅记载升船机承船厢及设备总重量等工程技术参数，未统计任何设备采购合同金额等微观财务指标，水情运行年报不记载此类数据。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U17-P01",
+      "WH-SX-2021-U20-P01",
+      "WH-SX-2021-U05-P01",
+      "WH-SX-2020-U18-P01",
+      "WH-SX-2020-U05-P01",
+      "WH-SX-2019-U05-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-053",
+    "qid": "TST-360",
+    "question_type": "T5_unanswerable",
+    "question": "2025年西北太平洋（含南海）共生成热带气旋多少个，其中登陆或影响太湖流域片的有几个？",
+    "gold_answer": "报告未记载：太湖流域及东南诸河年报语料库仅收录2023与2024年数据，未收录2025年热带气旋生成与登陆统计，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U20-P01",
+      "WH-TH-2024-U03-P01",
+      "WH-TH-2023-U20-P01",
+      "WH-TH-2024-U20-P03",
+      "WH-TH-2023-U02-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-054",
+    "qid": "TST-355",
+    "question_type": "T5_unanswerable",
+    "question": "2020年三峡垂直升船机承船厢及其设备（含水）总重量约15500吨，其单台设备采购合同金额是多少？",
+    "gold_answer": "报告未记载：水利运行报告主要记载工程建筑物运行性态与监测数据，不记载具体设备采购合同金额等微观财务指标。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U18-P01",
+      "WH-SX-2020-U05-P01",
+      "WH-SX-2020-U20-P01",
+      "WH-SX-2021-U17-P01",
+      "WH-SX-2019-U05-P01",
+      "WH-SX-2021-U05-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-055",
+    "qid": "TST-310",
+    "question_type": "T4_aggregation",
+    "question": "在2019、2020、2021三年中，三峡水库排沙比最大的是哪一年，数值是多少？",
+    "gold_answer": "2020年最大，为25.5%",
+    "gold_num_val": 25.5,
+    "gold_unit": "%",
+    "required_keywords": [],
+    "strict_required_keywords": [
+      "2020年"
+    ],
+    "gold_passage_ids": [
+      "WH-SX-2019-U25-P01",
+      "WH-SX-2020-U26-P01",
+      "WH-SX-2021-U26-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U25-P01",
+      "WH-SX-2020-U26-P01",
+      "WH-SX-2021-U26-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-056",
+    "qid": "TST-209",
+    "question_type": "T3_multihop",
+    "question": "2019年与2020年三峡电站22500ＭＷ设计额定出力累计运行时间相差多少ｈ？",
+    "gold_answer": "1348.49ｈ（2019年为108.73ｈ，2020年为1457.22ｈ）",
+    "gold_num_val": 1348.49,
+    "gold_unit": "ｈ",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U13-P01",
+      "WH-SX-2020-U15-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U13-P01",
+      "WH-SX-2020-U15-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-057",
+    "qid": "TST-359",
+    "question_type": "T5_unanswerable",
+    "question": "根据三峡水库运行报告，2023年9月第5场洪水期间，三峡水库的最大入库洪峰流量是多少m³/s？",
+    "gold_answer": "报告未记载：本切片记录的是2021年三峡水库第5场洪水数据，语料库中三峡工程运行报告仅收录2019/2020/2021年，未收录2023年数据，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U10-P01",
+      "WH-SX-2021-U10-P02",
+      "WH-SX-2021-U10-P03",
+      "WH-SX-2020-U10-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-058",
+    "qid": "TST-347",
+    "question_type": "T5_unanswerable",
+    "question": "根据2020年三峡枢纽运行报告，当年泄洪坝段监测仪器设备采购的合同总金额是多少亿元？",
+    "gold_answer": "报告未记载：本切片及水利运行年报仅记录大坝变形、渗流等水情与结构安全监测指标，绝不记载微观财务或设备采购合同金额，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U18-P01",
+      "WH-SX-2020-U17-P01",
+      "WH-SX-2020-U16-P01",
+      "WH-SX-2020-U02-P01",
+      "WH-SX-2021-U20-P01",
+      "WH-SX-2020-U03-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-059",
+    "qid": "TST-385",
+    "question_type": "T5_unanswerable",
+    "question": "2019年三峡水库库区泥沙淤积监测与清淤作业中，用于库区淤积量测算的泥沙采样分析设备的采购合同金额是多少万元？",
+    "gold_answer": "报告未记载：水利运行报告仅记载入库沙量、出库沙量、淤积量及排沙比等水文泥沙指标，不记载设备采购合同金额等微观财务数据。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U26-P06",
+      "WH-SX-2020-U27-P06",
+      "WH-SX-2019-U26-P05",
+      "WH-SX-2019-U25-P01",
+      "WH-SX-2021-U27-P03",
+      "WH-SX-2021-U27-P04"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-060",
+    "qid": "TST-136",
+    "question_type": "T2_static",
+    "question": "2021年三峡库区累计发生各类水华多少次？",
+    "gold_answer": "16次",
+    "gold_num_val": 16.0,
+    "gold_unit": "次",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2021-U21-P01",
+      "WH-SX-2021-U01-P01",
+      "WH-SX-2021-U02-P01",
+      "WH-SX-2021-U09-P01",
+      "WH-SX-2021-U13-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U21-P01",
+      "WH-SX-2021-U01-P01",
+      "WH-SX-2021-U02-P01",
+      "WH-SX-2021-U09-P01",
+      "WH-SX-2021-U13-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-061",
+    "qid": "TST-019",
+    "question_type": "T1_single_hop",
+    "question": "2020年汛期，三峡水库迎来超过35000ｍ3／ｓ的洪水过程共多少次？",
+    "gold_answer": "9次",
+    "gold_num_val": 9.0,
+    "gold_unit": "次",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U02-P01",
+      "WH-SX-2020-U01-P01",
+      "WH-SX-2020-U07-P01",
+      "WH-SX-2020-U08-P01",
+      "WH-SX-2020-U08-P02"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U02-P01",
+      "WH-SX-2020-U01-P01",
+      "WH-SX-2020-U07-P01",
+      "WH-SX-2020-U08-P01",
+      "WH-SX-2020-U08-P02"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-062",
+    "qid": "TST-052",
+    "question_type": "T1_single_hop",
+    "question": "2020年8月，三峡水库平均流量是多少m³/s？",
+    "gold_answer": "38500m³/s",
+    "gold_num_val": 38500.0,
+    "gold_unit": "m³/s",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U08-P02"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U08-P02"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-063",
+    "qid": "TST-042",
+    "question_type": "T1_single_hop",
+    "question": "2021年野猫面滑坡体专业监测工作共开展了多少期？",
+    "gold_answer": "18期",
+    "gold_num_val": 18.0,
+    "gold_unit": "期",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2021-U32-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U32-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-064",
+    "qid": "TST-166",
+    "question_type": "T3_multihop",
+    "question": "2020年与2021年三峡水库来水总量相差多少亿m³？",
+    "gold_answer": "710.48亿m³（2020年为5246.88亿m³，2021年为4536.4亿m³）",
+    "gold_num_val": 710.48,
+    "gold_unit": "亿m³",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U07-P01",
+      "WH-SX-2021-U07-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U07-P01",
+      "WH-SX-2021-U07-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "采用2020年报和2021年报各自直接记载的年度来水总量5246.88与4536.4亿m³，差值710.48亿m³；不混用2021年表格中的2020年同期追溯值。"
+  },
+  {
+    "blind_id": "HBR-065",
+    "qid": "TST-245",
+    "question_type": "T4_aggregation",
+    "question": "在2019、2020、2021三年中，三峡水库整个消落期间累计为下游补水总量三年合计是多少亿m³？",
+    "gold_answer": "682.54亿m³（2019年232.5 + 2020年229.24 + 2021年220.8）",
+    "gold_num_val": 682.54,
+    "gold_unit": "亿m³",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U09-P01",
+      "WH-SX-2020-U09-P01",
+      "WH-SX-2021-U09-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U09-P01",
+      "WH-SX-2020-U09-P01",
+      "WH-SX-2021-U09-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "qc_changed_priority",
+    "requires_rerun": false,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-066",
+    "qid": "TST-036",
+    "question_type": "T1_single_hop",
+    "question": "2024年浙江省汛初（4月15日），滩坑水库的汛初蓄水量是多少亿立方米？",
+    "gold_answer": "28.57亿立方米",
+    "gold_num_val": 28.57,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U17-P06"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U17-P06"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-067",
+    "qid": "TST-137",
+    "question_type": "T2_static",
+    "question": "2023年闽江竹岐站年径流量是多少亿立方米？",
+    "gold_answer": "432.3亿立方米",
+    "gold_num_val": 432.3,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2023-U16-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2023-U16-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-068",
+    "qid": "TST-282",
+    "question_type": "T4_aggregation",
+    "question": "2019年三峡水库9月、10月、11月、12月四个月初设均值数值的纯算术和是多少m³/s（仅作算术和，不代表期间平均流量）？",
+    "gold_answer": "63130m³/s（26600 + 19800 + 10700 + 6030）",
+    "gold_num_val": 63130.0,
+    "gold_unit": "m³/s",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U08-P03"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U08-P03"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "仅为数值求和，不将不同月份初设均值解释为可直接相加的物理水量。"
+  },
+  {
+    "blind_id": "HBR-069",
+    "qid": "TST-368",
+    "question_type": "T5_unanswerable",
+    "question": "2020年三峡电站安全培训累计课时是多少小时？",
+    "gold_answer": "报告未记载：原文仅记载2020年三峡电站安全生产情况及未发生安全事故瞒报、谎报、迟报事件，未记载安全培训累计课时等微观管理指标，语料库中无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2020-U14-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2020-U14-P01",
+      "WH-SX-2020-U16-P01",
+      "WH-SX-2020-U02-P01",
+      "WH-SX-2020-U17-P01",
+      "WH-SX-2019-U12-P01",
+      "WH-SX-2021-U13-P01"
+    ],
+    "evidence_selection_basis": "benchmark_negative_evidence_plus_retrieval_context",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "保留T5，改为未记载微观指标，避免无迟报事件的0/不适用歧义。"
+  },
+  {
+    "blind_id": "HBR-070",
+    "qid": "TST-367",
+    "question_type": "T5_unanswerable",
+    "question": "2021年长潭水库的汛末蓄水量和汛末距平百分比分别是多少？",
+    "gold_answer": "报告未记载：太湖流域及东南诸河语料库仅收录2023-2024年数据，未收录2021年水库蓄水数据，故无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2021-U07-P01",
+      "WH-SX-2021-U10-P03",
+      "WH-SX-2021-U08-P01",
+      "WH-TH-2024-U17-P04",
+      "WH-TH-2023-U17-P02"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-071",
+    "qid": "TST-336",
+    "question_type": "T5_unanswerable",
+    "question": "根据太湖流域及东南诸河2024年水文运行报告，太湖局水文局在2025年共开展太湖及8个河网代表站水位日常化水位预报多少期？",
+    "gold_answer": "报告未记载：太湖流域年报语料库仅收录2023年与2024年数据，未收录2025年数据，该年份超界且绝对无答案。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U22-P01",
+      "WH-TH-2023-U22-P01",
+      "WH-TH-2024-U21-P01",
+      "WH-TH-2024-U23-P01"
+    ],
+    "evidence_selection_basis": "retrieval_context_only_not_proof_of_global_absence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-072",
+    "qid": "TST-211",
+    "question_type": "T3_multihop",
+    "question": "2019年与2020年三峡水库年度入库沙量相差多少万t？",
+    "gold_answer": "12540万t（2019年为6850万t，2020年为19390万t）",
+    "gold_num_val": 12540.0,
+    "gold_unit": "万t",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U24-P01",
+      "WH-SX-2020-U25-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U24-P01",
+      "WH-SX-2020-U25-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-073",
+    "qid": "TST-234",
+    "question_type": "T3_multihop",
+    "question": "2019—2020年度岁修计划与2020—2021年度岁修计划中，三峡电站500kV母线检修条数相差多少条？",
+    "gold_answer": "0条（2019—2020年度岁修计划4条，2020—2021年度岁修计划4条）",
+    "gold_num_val": 0.0,
+    "gold_unit": "条",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U15-P01",
+      "WH-SX-2020-U17-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U15-P01",
+      "WH-SX-2020-U17-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-074",
+    "qid": "TST-178",
+    "question_type": "T3_multihop",
+    "question": "2019年与2020年三峡水库年度出库沙量相差多少万t？",
+    "gold_answer": "4010万t（2019年为0.094亿t即940万t，2020年为0.495亿t即4950万t）",
+    "gold_num_val": 4010.0,
+    "gold_unit": "万t",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U24-P01",
+      "WH-SX-2020-U25-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U24-P01",
+      "WH-SX-2020-U25-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "采用两个年度正文直接记载的黄陵庙水文站年输沙量0.094与0.495亿t，差值0.401亿t=4010万t；不引入未在题设中指定的其他精度口径。"
+  },
+  {
+    "blind_id": "HBR-075",
+    "qid": "TST-009",
+    "question_type": "T1_single_hop",
+    "question": "2024年2次太湖编号洪水期间，太湖局水文局滚动开展水位预报多少期？",
+    "gold_answer": "170期",
+    "gold_num_val": 170.0,
+    "gold_unit": "期",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U23-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U23-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-076",
+    "qid": "TST-138",
+    "question_type": "T2_static",
+    "question": "依据东南诸河水库蓄水统计规定，浙江省汛初和汛末的日期分别是什么？",
+    "gold_answer": "浙江省汛初为4月15日，汛末为10月16日。",
+    "gold_num_val": null,
+    "gold_unit": "",
+    "required_keywords": [
+      "汛初",
+      "汛末",
+      "浙江省"
+    ],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U17-P02",
+      "WH-TH-2023-U16-P01",
+      "WH-TH-2024-U16-P01",
+      "WH-TH-2024-U17-P01",
+      "WH-TH-2024-U17-P03"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U17-P02",
+      "WH-TH-2023-U16-P01",
+      "WH-TH-2024-U16-P01",
+      "WH-TH-2024-U17-P01",
+      "WH-TH-2024-U17-P03"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "seeded_random_fill",
+    "requires_rerun": false,
+    "qc_changed": false,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-077",
+    "qid": "TST-188",
+    "question_type": "T3_multihop",
+    "question": "2019年与2021年三峡水库入库沙量相差多少万t？",
+    "gold_answer": "1420万t（2019年为6850万t，2021年为8270万t）",
+    "gold_num_val": 1420.0,
+    "gold_unit": "万t",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U24-P01",
+      "WH-SX-2021-U25-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U24-P01",
+      "WH-SX-2021-U25-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-078",
+    "qid": "TST-302",
+    "question_type": "T4_aggregation",
+    "question": "根据表33，2019年汛期三峡水库第一场至第四场防洪调度中，四场洪水各场次拦蓄洪量之和是多少亿立方米？",
+    "gold_answer": "93.18亿立方米（7.13 + 10.73 + 57.97 + 17.35）",
+    "gold_num_val": 93.18,
+    "gold_unit": "亿立方米",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U10-P01"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U10-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": "已裁定：题干明确“根据表33”，四场表值7.13+10.73+57.97+17.35=93.18亿m³；正文第三场57.98不用于本题。"
+  },
+  {
+    "blind_id": "HBR-079",
+    "qid": "TST-175",
+    "question_type": "T3_multihop",
+    "question": "2019年与2020年三峡重点监视区记录到Ｍ0级以上地震相差多少次？",
+    "gold_answer": "4次（2019年为250次，2020年为254次）",
+    "gold_num_val": 4.0,
+    "gold_unit": "次",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-SX-2019-U30-P01",
+      "WH-SX-2020-U31-P01"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-SX-2019-U30-P01",
+      "WH-SX-2020-U31-P01"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "semantic_rerun_priority",
+    "requires_rerun": true,
+    "qc_changed": true,
+    "qc_note": null
+  },
+  {
+    "blind_id": "HBR-080",
+    "qid": "TST-063",
+    "question_type": "T1_single_hop",
+    "question": "2024年第21号台风康妮于10月31日14:00登陆台湾省台东县时的风速是多少米/秒？",
+    "gold_answer": "48米/秒",
+    "gold_num_val": 48.0,
+    "gold_unit": "米/秒",
+    "required_keywords": [],
+    "strict_required_keywords": null,
+    "gold_passage_ids": [
+      "WH-TH-2024-U20-P03"
+    ],
+    "evidence_refs": [
+      "E01"
+    ],
+    "public_evidence_passage_ids": [
+      "WH-TH-2024-U20-P03"
+    ],
+    "evidence_selection_basis": "benchmark_gold_evidence",
+    "selection_basis": "qc_changed_priority",
+    "requires_rerun": false,
+    "qc_changed": true,
+    "qc_note": "将台风登陆记录摘录补为原文完整表行。"
+  }
+]

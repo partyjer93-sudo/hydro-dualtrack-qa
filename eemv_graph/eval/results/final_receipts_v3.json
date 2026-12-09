@@ -1,0 +1,2494 @@
+{
+  "generated_date": "2026-11-24",
+  "benchmark_version": "v3",
+  "status": "V3_COMPLETE_AND_FROZEN",
+  "receipt_1_benchmark_qc": {
+    "status": "HUMAN_REVIEW_COMPLETE_V3_EXPERIMENTS_FROZEN",
+    "benchmark": "HydroMultiHop-500-v3",
+    "version": "v3",
+    "n_dev": 100,
+    "n_test": 400,
+    "n_total": 500,
+    "by_type_dev": {
+      "T1_single_hop": 20,
+      "T2_static": 20,
+      "T3_multihop": 20,
+      "T4_aggregation": 20,
+      "T5_unanswerable": 20
+    },
+    "by_type_test": {
+      "T1_single_hop": 80,
+      "T2_static": 80,
+      "T3_multihop": 80,
+      "T4_aggregation": 80,
+      "T5_unanswerable": 80
+    },
+    "v3_diff": {
+      "n_changed": 10,
+      "n_changed_test": 10,
+      "n_changed_dev": 0,
+      "n_requires_rerun_test": 12,
+      "revision_qids": [
+        "TST-158",
+        "TST-166",
+        "TST-208",
+        "TST-242",
+        "TST-243",
+        "TST-300",
+        "TST-301",
+        "TST-318"
+      ],
+      "drop_qids": [
+        "TST-336",
+        "TST-352"
+      ],
+      "replacement_qids": [
+        "TST-401",
+        "TST-402"
+      ],
+      "active_rerun_qids": [
+        "TST-158",
+        "TST-166",
+        "TST-208",
+        "TST-242",
+        "TST-243",
+        "TST-300",
+        "TST-301",
+        "TST-318",
+        "TST-401",
+        "TST-402"
+      ]
+    },
+    "validation": {
+      "status": "PASS",
+      "n": 500,
+      "n_answerable": 400,
+      "n_numeric_gold": 363,
+      "by_type": {
+        "T1_single_hop": 100,
+        "T2_static": 100,
+        "T3_multihop": 100,
+        "T4_aggregation": 100,
+        "T5_unanswerable": 100
+      },
+      "unique_qids": 500,
+      "unique_questions": 500,
+      "answerable_evidence_verbatim_check": true,
+      "gold_passage_existence_check": true,
+      "t3_two_passage_check": true,
+      "t4_extrema_label_check": true,
+      "manifest_hash_check": true,
+      "v2_hashes_unchanged": true,
+      "replacement_duplicate_check": true,
+      "human_blind_review_completed": true,
+      "human_review_n": 80,
+      "replacement_selection_method": "PI_DIRECT_CONFIRMATION_FROM_ZERO_API_CACHE_RECOVERY",
+      "errors": []
+    },
+    "v2_frozen_hash_checks": {
+      "dev_100_v2.jsonl": {
+        "expected": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+        "actual": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+        "match": true
+      },
+      "test_400_v2.jsonl": {
+        "expected": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15",
+        "actual": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15",
+        "match": true
+      },
+      "hydro_multihop_500_v2.jsonl": {
+        "expected": "d0f2ffac03a0ef4e440a79441dbf8aa6d8236fd38cdcd4253f63084035eb0604",
+        "actual": "d0f2ffac03a0ef4e440a79441dbf8aa6d8236fd38cdcd4253f63084035eb0604",
+        "match": true
+      }
+    },
+    "v3_frozen_hash_checks": {
+      "dev_100_v3.jsonl": {
+        "expected": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+        "actual": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+        "match": true
+      },
+      "test_400_v3.jsonl": {
+        "expected": "20c27a4946eed58262ec740d1601935c44c39236f59537dca3112a162e721636",
+        "actual": "20c27a4946eed58262ec740d1601935c44c39236f59537dca3112a162e721636",
+        "match": true
+      },
+      "hydro_multihop_500_v3.jsonl": {
+        "expected": "7cb61ecf68187c1c04b2b77080898725a5a4cc06098560fe99091412384d8ab2",
+        "actual": "7cb61ecf68187c1c04b2b77080898725a5a4cc06098560fe99091412384d8ab2",
+        "match": true
+      }
+    },
+    "human_blind_review": {
+      "completed": true,
+      "n": 80,
+      "annotator_count": 2,
+      "observed_agreement_po": {
+        "question_clear": 0.925,
+        "answerable_from_evidence": 0.9875,
+        "single_correct_answer": 0.875,
+        "units_caliber_consistent": 0.7625,
+        "evidence_sufficient": 0.925,
+        "benchmark_decision": 0.75,
+        "issue_category": 0.7875
+      },
+      "expected_agreement_pe": {
+        "question_clear": 0.914062,
+        "answerable_from_evidence": 0.5975,
+        "single_correct_answer": 0.549219,
+        "units_caliber_consistent": 0.487187,
+        "evidence_sufficient": 0.576563,
+        "benchmark_decision": 0.519687,
+        "issue_category": 0.517344
+      },
+      "cohen_kappa": {
+        "question_clear": 0.127273,
+        "answerable_from_evidence": 0.968944,
+        "single_correct_answer": 0.722704,
+        "units_caliber_consistent": 0.536868,
+        "evidence_sufficient": 0.822878,
+        "benchmark_decision": 0.479506,
+        "issue_category": 0.559728
+      },
+      "kappa_ci95": {
+        "question_clear": [
+          -0.01983,
+          0.327731
+        ],
+        "answerable_from_evidence": [
+          0.89704,
+          1.0
+        ],
+        "single_correct_answer": [
+          0.596215,
+          0.847909
+        ],
+        "units_caliber_consistent": [
+          0.367915,
+          0.693487
+        ],
+        "evidence_sufficient": [
+          0.691781,
+          0.940097
+        ],
+        "benchmark_decision": [
+          0.356568,
+          0.60368
+        ],
+        "issue_category": [
+          0.430236,
+          0.699812
+        ]
+      },
+      "headline_four_dimensions": {
+        "answerable_from_evidence": {
+          "n_agree": 79,
+          "n": 80,
+          "observed_agreement_po": 0.9875,
+          "expected_agreement_pe": 0.5975,
+          "cohen_kappa": 0.968944,
+          "kappa_ci95": [
+            0.89704,
+            1.0
+          ],
+          "dominant_category": "YES",
+          "dominant_rating_share": 0.73125
+        },
+        "evidence_sufficient": {
+          "n_agree": 74,
+          "n": 80,
+          "observed_agreement_po": 0.925,
+          "expected_agreement_pe": 0.576563,
+          "cohen_kappa": 0.822878,
+          "kappa_ci95": [
+            0.691781,
+            0.940097
+          ],
+          "dominant_category": "YES",
+          "dominant_rating_share": 0.725
+        },
+        "benchmark_decision": {
+          "n_agree": 60,
+          "n": 80,
+          "observed_agreement_po": 0.75,
+          "expected_agreement_pe": 0.519687,
+          "cohen_kappa": 0.479506,
+          "kappa_ci95": [
+            0.356568,
+            0.60368
+          ],
+          "dominant_category": "PASS",
+          "dominant_rating_share": 0.7
+        },
+        "question_clear": {
+          "n_agree": 74,
+          "n": 80,
+          "observed_agreement_po": 0.925,
+          "expected_agreement_pe": 0.914062,
+          "cohen_kappa": 0.127273,
+          "kappa_ci95": [
+            -0.01983,
+            0.327731
+          ],
+          "dominant_category": "YES",
+          "dominant_rating_share": 0.95625
+        }
+      },
+      "agreement_contingency_json": "eemv_graph/benchmark/human_review_v2/admin/completed/results/agreement_contingency_tables.json",
+      "agreement_contingency_csv": "eemv_graph/benchmark/human_review_v2/admin/completed/results/agreement_contingency_tables.csv",
+      "n_disagreement_items": 34,
+      "adjudication_completed": true,
+      "t5_clarification_completed": true,
+      "final_human_decision_counts": {
+        "PASS": 70,
+        "EXCLUDE": 2,
+        "REVISE": 8
+      },
+      "proposed_v3_action_counts": {
+        "KEEP": 70,
+        "DROP_AND_REPLACE": 2,
+        "REVISE": 8
+      }
+    }
+  },
+  "receipt_2_dual_backbone_main": {
+    "benchmark": "test_400_v3.jsonl",
+    "n_per_backbone": 400,
+    "metric_definitions": {
+      "strict": "numeric <=0.5% plus normalized unit; T4 extrema label; abstention without fabricated quantities",
+      "relaxed": "legacy qa_scorer behavior retained for sensitivity comparison",
+      "ea_f1": "exact bracketed passage-id citation F1 against gold evidence; macro over answerable items",
+      "retrieval": "Recall@5/@10 and NDCG@10 averaged over T1-T4 only (Test-320); T5 is excluded regardless of negative-evidence passage IDs"
+    },
+    "statistics": {
+      "paired_bootstrap": 5000,
+      "seed": 20261124,
+      "stratification": "question_type",
+      "mcnemar": "exact two-sided",
+      "holm_family": "four tests: DeepSeek/Qwen x T1+T2/T3+T4"
+    },
+    "rows": {
+      "deepseek-v4.1-flash": [
+        {
+          "method": "B1_Zero_Shot",
+          "n_questions": 400,
+          "overall_strict_acc": 0.2125,
+          "overall_strict_ci95": [
+            0.1725,
+            0.2525
+          ],
+          "overall_relaxed_acc": 0.2125,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "ndcg_at_10": 0.0,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 0.0,
+          "avg_retrieval_cpu_ms": 0.0,
+          "retrieval_cpu_p50_ms": 0.0,
+          "retrieval_cpu_p95_ms": 0.0,
+          "avg_context_chars": 0.0,
+          "est_prompt_tokens": 260.0,
+          "avg_input_tokens": 320.24,
+          "avg_output_tokens": 54.11,
+          "avg_total_tokens": 374.35,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B2_Naive_Dense_RAG",
+          "n_questions": 400,
+          "overall_strict_acc": 0.87,
+          "overall_strict_ci95": [
+            0.8375,
+            0.9025
+          ],
+          "overall_relaxed_acc": 0.9,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.8636,
+          "recall_at_10": 0.92,
+          "ndcg_at_10": 0.8173,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 0.044,
+          "avg_retrieval_cpu_ms": 0.028,
+          "retrieval_cpu_p50_ms": 0.026,
+          "retrieval_cpu_p95_ms": 0.042,
+          "avg_context_chars": 3629.1,
+          "est_prompt_tokens": 2727.8,
+          "avg_input_tokens": 2907.64,
+          "avg_output_tokens": 63.53,
+          "avg_total_tokens": 2971.17,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B3_Hybrid_BM25_Dense",
+          "n_questions": 400,
+          "overall_strict_acc": 0.88,
+          "overall_strict_ci95": [
+            0.845,
+            0.91
+          ],
+          "overall_relaxed_acc": 0.9175,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.896,
+          "recall_at_10": 0.9634,
+          "ndcg_at_10": 0.8565,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 1.99,
+          "avg_retrieval_cpu_ms": 1.866,
+          "retrieval_cpu_p50_ms": 1.729,
+          "retrieval_cpu_p95_ms": 3.249,
+          "avg_context_chars": 3645.4,
+          "est_prompt_tokens": 2738.9,
+          "avg_input_tokens": 2880.43,
+          "avg_output_tokens": 63.34,
+          "avg_total_tokens": 2943.76,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B4_LightRAG",
+          "n_questions": 400,
+          "overall_strict_acc": 0.665,
+          "overall_strict_ci95": [
+            0.6175,
+            0.71
+          ],
+          "overall_relaxed_acc": 0.7025,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.6963,
+          "recall_at_10": 0.842,
+          "ndcg_at_10": 0.6367,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 26.177,
+          "avg_retrieval_cpu_ms": 4.754,
+          "retrieval_cpu_p50_ms": 4.661,
+          "retrieval_cpu_p95_ms": 5.538,
+          "avg_context_chars": 3718.5,
+          "est_prompt_tokens": 2788.6,
+          "avg_input_tokens": 2928.27,
+          "avg_output_tokens": 147.87,
+          "avg_total_tokens": 3076.14,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B5_Vanilla_HippoRAG2",
+          "n_questions": 400,
+          "overall_strict_acc": 0.85,
+          "overall_strict_ci95": [
+            0.815,
+            0.885
+          ],
+          "overall_relaxed_acc": 0.8875,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.8619,
+          "recall_at_10": 0.946,
+          "ndcg_at_10": 0.7584,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 2.837,
+          "avg_retrieval_cpu_ms": 3.273,
+          "retrieval_cpu_p50_ms": 3.188,
+          "retrieval_cpu_p95_ms": 3.832,
+          "avg_context_chars": 3681.2,
+          "est_prompt_tokens": 2763.2,
+          "avg_input_tokens": 2908.04,
+          "avg_output_tokens": 63.11,
+          "avg_total_tokens": 2971.15,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B6_EEMV_Baseline",
+          "n_questions": 400,
+          "overall_strict_acc": 0.6725,
+          "overall_strict_ci95": [
+            0.625,
+            0.7175
+          ],
+          "overall_relaxed_acc": 0.7025,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.8542,
+          "recall_at_10": 0.8945,
+          "ndcg_at_10": 0.8164,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 6.929,
+          "avg_retrieval_cpu_ms": 7.264,
+          "retrieval_cpu_p50_ms": 7.198,
+          "retrieval_cpu_p95_ms": 8.306,
+          "avg_context_chars": 1152.9,
+          "est_prompt_tokens": 1044.0,
+          "avg_input_tokens": 1087.37,
+          "avg_output_tokens": 63.33,
+          "avg_total_tokens": 1150.69,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B7_EEMV_Vanilla_PPR",
+          "n_questions": 400,
+          "overall_strict_acc": 0.885,
+          "overall_strict_ci95": [
+            0.8525,
+            0.915
+          ],
+          "overall_relaxed_acc": 0.9225,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.8922,
+          "recall_at_10": 0.9326,
+          "ndcg_at_10": 0.8265,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 9.843,
+          "avg_retrieval_cpu_ms": 10.743,
+          "retrieval_cpu_p50_ms": 10.528,
+          "retrieval_cpu_p95_ms": 12.56,
+          "avg_context_chars": 3671.0,
+          "est_prompt_tokens": 2756.3,
+          "avg_input_tokens": 2923.64,
+          "avg_output_tokens": 64.46,
+          "avg_total_tokens": 2988.1,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "Ours_EEMV_HippoRAG",
+          "n_questions": 400,
+          "overall_strict_acc": 0.905,
+          "overall_strict_ci95": [
+            0.875,
+            0.9325
+          ],
+          "overall_relaxed_acc": 0.945,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.8788,
+          "recall_at_10": 0.932,
+          "ndcg_at_10": 0.8314,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 6.515,
+          "avg_retrieval_cpu_ms": 13.247,
+          "retrieval_cpu_p50_ms": 12.818,
+          "retrieval_cpu_p95_ms": 16.494,
+          "avg_context_chars": 4144.9,
+          "est_prompt_tokens": 3078.5,
+          "avg_input_tokens": 3203.18,
+          "avg_output_tokens": 64.38,
+          "avg_total_tokens": 3267.57,
+          "token_source": "sqlite_api_usage_cache"
+        }
+      ],
+      "qwen3.7-flash": [
+        {
+          "method": "B1_Zero_Shot",
+          "n_questions": 400,
+          "overall_strict_acc": 0.2075,
+          "overall_strict_ci95": [
+            0.1675,
+            0.2475
+          ],
+          "overall_relaxed_acc": 0.21,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "ndcg_at_10": 0.0,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 0.0,
+          "avg_retrieval_cpu_ms": 0.0,
+          "retrieval_cpu_p50_ms": 0.0,
+          "retrieval_cpu_p95_ms": 0.0,
+          "avg_context_chars": 0.0,
+          "est_prompt_tokens": 260.0,
+          "avg_input_tokens": 348.51,
+          "avg_output_tokens": 59.96,
+          "avg_total_tokens": 408.48,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B2_Naive_Dense_RAG",
+          "n_questions": 400,
+          "overall_strict_acc": 0.855,
+          "overall_strict_ci95": [
+            0.82,
+            0.89
+          ],
+          "overall_relaxed_acc": 0.8925,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.005,
+          "recall_at_5": 0.8636,
+          "recall_at_10": 0.92,
+          "ndcg_at_10": 0.8173,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 0.03,
+          "avg_retrieval_cpu_ms": 0.028,
+          "retrieval_cpu_p50_ms": 0.026,
+          "retrieval_cpu_p95_ms": 0.042,
+          "avg_context_chars": 3629.1,
+          "est_prompt_tokens": 2727.8,
+          "avg_input_tokens": 3204.48,
+          "avg_output_tokens": 81.33,
+          "avg_total_tokens": 3285.81,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B3_Hybrid_BM25_Dense",
+          "n_questions": 400,
+          "overall_strict_acc": 0.87,
+          "overall_strict_ci95": [
+            0.835,
+            0.9025
+          ],
+          "overall_relaxed_acc": 0.9025,
+          "ea_precision": 0.0031,
+          "ea_recall": 0.0031,
+          "ea_f1": 0.0031,
+          "citation_coverage": 0.01,
+          "recall_at_5": 0.896,
+          "recall_at_10": 0.9634,
+          "ndcg_at_10": 0.8565,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 2.237,
+          "avg_retrieval_cpu_ms": 1.866,
+          "retrieval_cpu_p50_ms": 1.729,
+          "retrieval_cpu_p95_ms": 3.249,
+          "avg_context_chars": 3645.4,
+          "est_prompt_tokens": 2738.9,
+          "avg_input_tokens": 3171.91,
+          "avg_output_tokens": 81.84,
+          "avg_total_tokens": 3253.76,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B4_LightRAG",
+          "n_questions": 400,
+          "overall_strict_acc": 0.6575,
+          "overall_strict_ci95": [
+            0.61,
+            0.7025
+          ],
+          "overall_relaxed_acc": 0.6975,
+          "ea_precision": 0.0031,
+          "ea_recall": 0.0031,
+          "ea_f1": 0.0031,
+          "citation_coverage": 0.005,
+          "recall_at_5": 0.6963,
+          "recall_at_10": 0.842,
+          "ndcg_at_10": 0.6367,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 17.49,
+          "avg_retrieval_cpu_ms": 4.754,
+          "retrieval_cpu_p50_ms": 4.661,
+          "retrieval_cpu_p95_ms": 5.538,
+          "avg_context_chars": 3718.5,
+          "est_prompt_tokens": 2788.6,
+          "avg_input_tokens": 3263.85,
+          "avg_output_tokens": 168.02,
+          "avg_total_tokens": 3431.87,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B5_Vanilla_HippoRAG2",
+          "n_questions": 400,
+          "overall_strict_acc": 0.8325,
+          "overall_strict_ci95": [
+            0.7975,
+            0.8675
+          ],
+          "overall_relaxed_acc": 0.8825,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0075,
+          "recall_at_5": 0.8619,
+          "recall_at_10": 0.946,
+          "ndcg_at_10": 0.7584,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 2.933,
+          "avg_retrieval_cpu_ms": 3.273,
+          "retrieval_cpu_p50_ms": 3.188,
+          "retrieval_cpu_p95_ms": 3.832,
+          "avg_context_chars": 3681.2,
+          "est_prompt_tokens": 2763.2,
+          "avg_input_tokens": 3209.11,
+          "avg_output_tokens": 80.91,
+          "avg_total_tokens": 3290.02,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B6_EEMV_Baseline",
+          "n_questions": 400,
+          "overall_strict_acc": 0.665,
+          "overall_strict_ci95": [
+            0.6175,
+            0.71
+          ],
+          "overall_relaxed_acc": 0.6925,
+          "ea_precision": 0.0,
+          "ea_recall": 0.0,
+          "ea_f1": 0.0,
+          "citation_coverage": 0.0,
+          "recall_at_5": 0.8542,
+          "recall_at_10": 0.8945,
+          "ndcg_at_10": 0.8164,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 6.83,
+          "avg_retrieval_cpu_ms": 7.264,
+          "retrieval_cpu_p50_ms": 7.198,
+          "retrieval_cpu_p95_ms": 8.306,
+          "avg_context_chars": 1152.9,
+          "est_prompt_tokens": 1044.0,
+          "avg_input_tokens": 1171.76,
+          "avg_output_tokens": 84.62,
+          "avg_total_tokens": 1256.38,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "B7_EEMV_Vanilla_PPR",
+          "n_questions": 400,
+          "overall_strict_acc": 0.87,
+          "overall_strict_ci95": [
+            0.8375,
+            0.9025
+          ],
+          "overall_relaxed_acc": 0.91,
+          "ea_precision": 0.0031,
+          "ea_recall": 0.0031,
+          "ea_f1": 0.0031,
+          "citation_coverage": 0.0025,
+          "recall_at_5": 0.8922,
+          "recall_at_10": 0.9326,
+          "ndcg_at_10": 0.8265,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 10.022,
+          "avg_retrieval_cpu_ms": 10.743,
+          "retrieval_cpu_p50_ms": 10.528,
+          "retrieval_cpu_p95_ms": 12.56,
+          "avg_context_chars": 3671.0,
+          "est_prompt_tokens": 2756.3,
+          "avg_input_tokens": 3228.58,
+          "avg_output_tokens": 82.01,
+          "avg_total_tokens": 3310.59,
+          "token_source": "sqlite_api_usage_cache"
+        },
+        {
+          "method": "Ours_EEMV_HippoRAG",
+          "n_questions": 400,
+          "overall_strict_acc": 0.8925,
+          "overall_strict_ci95": [
+            0.86,
+            0.9225
+          ],
+          "overall_relaxed_acc": 0.9275,
+          "ea_precision": 0.0061,
+          "ea_recall": 0.0046,
+          "ea_f1": 0.0051,
+          "citation_coverage": 0.005,
+          "recall_at_5": 0.8788,
+          "recall_at_10": 0.932,
+          "ndcg_at_10": 0.8314,
+          "n_retrieval_questions": 320,
+          "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+          "avg_cpu_ms": 5.921,
+          "avg_retrieval_cpu_ms": 13.247,
+          "retrieval_cpu_p50_ms": 12.818,
+          "retrieval_cpu_p95_ms": 16.494,
+          "avg_context_chars": 4144.9,
+          "est_prompt_tokens": 3078.5,
+          "avg_input_tokens": 3573.07,
+          "avg_output_tokens": 82.42,
+          "avg_total_tokens": 3655.48,
+          "token_source": "sqlite_api_usage_cache"
+        }
+      ]
+    },
+    "ours_vs_bm25_dense": {
+      "deepseek-v4.1-flash": {
+        "ours_vs_bm25_dense_strict": {
+          "delta_acc": 0.025,
+          "ci95": [
+            -0.005,
+            0.0575
+          ],
+          "n10_ours_only": 26,
+          "n01_base_only": 16,
+          "mcnemar_p": 0.164149,
+          "cohens_g": 0.119
+        },
+        "ours_vs_naive_dense_strict": {
+          "delta_acc": 0.035,
+          "ci95": [
+            0.005,
+            0.0675
+          ],
+          "n10_ours_only": 29,
+          "n01_base_only": 15,
+          "mcnemar_p": 0.048767,
+          "cohens_g": 0.1591
+        },
+        "ours_vs_bm25_dense_relaxed": {
+          "delta_acc": 0.0275,
+          "ci95": [
+            0.0,
+            0.055
+          ],
+          "n10_ours_only": 21,
+          "n01_base_only": 10,
+          "mcnemar_p": 0.070756,
+          "cohens_g": 0.1774
+        }
+      },
+      "qwen3.7-flash": {
+        "ours_vs_bm25_dense_strict": {
+          "delta_acc": 0.0225,
+          "ci95": [
+            -0.0125,
+            0.0575
+          ],
+          "n10_ours_only": 32,
+          "n01_base_only": 23,
+          "mcnemar_p": 0.28061,
+          "cohens_g": 0.0818
+        },
+        "ours_vs_naive_dense_strict": {
+          "delta_acc": 0.0375,
+          "ci95": [
+            0.0025,
+            0.0725
+          ],
+          "n10_ours_only": 33,
+          "n01_base_only": 18,
+          "mcnemar_p": 0.048874,
+          "cohens_g": 0.1471
+        },
+        "ours_vs_bm25_dense_relaxed": {
+          "delta_acc": 0.025,
+          "ci95": [
+            -0.005,
+            0.055
+          ],
+          "n10_ours_only": 25,
+          "n01_base_only": 15,
+          "mcnemar_p": 0.15386,
+          "cohens_g": 0.125
+        }
+      }
+    },
+    "ours_vs_b4_b5_b6_b7": {
+      "deepseek-v4.1-flash": {
+        "B4_LightRAG": {
+          "delta_acc": 0.24,
+          "ci95": [
+            0.195,
+            0.2875
+          ],
+          "n10_ours_only": 109,
+          "n01_base_only": 13,
+          "mcnemar_p": 0.0,
+          "cohens_g": 0.3934
+        },
+        "B5_Vanilla_HippoRAG2": {
+          "delta_acc": 0.055,
+          "ci95": [
+            0.02,
+            0.0925
+          ],
+          "n10_ours_only": 41,
+          "n01_base_only": 19,
+          "mcnemar_p": 0.006218,
+          "cohens_g": 0.1833
+        },
+        "B6_EEMV_Baseline": {
+          "delta_acc": 0.2325,
+          "ci95": [
+            0.19,
+            0.275
+          ],
+          "n10_ours_only": 102,
+          "n01_base_only": 9,
+          "mcnemar_p": 0.0,
+          "cohens_g": 0.4189
+        },
+        "B7_EEMV_Vanilla_PPR": {
+          "delta_acc": 0.02,
+          "ci95": [
+            -0.005,
+            0.045
+          ],
+          "n10_ours_only": 18,
+          "n01_base_only": 10,
+          "mcnemar_p": 0.184933,
+          "cohens_g": 0.1429
+        },
+        "B7_vs_B5_graph_control": {
+          "delta_acc": 0.035,
+          "ci95": [
+            0.0,
+            0.0725
+          ],
+          "n10_ours_only": 35,
+          "n01_base_only": 21,
+          "mcnemar_p": 0.081427,
+          "cohens_g": 0.125,
+          "interpretation": "Descriptive graph-control contrast; B5 uses a different OpenIE graph, seed, and readout, so this is not a single-variable graph effect."
+        }
+      },
+      "qwen3.7-flash": {
+        "B4_LightRAG": {
+          "delta_acc": 0.235,
+          "ci95": [
+            0.1875,
+            0.2825
+          ],
+          "n10_ours_only": 110,
+          "n01_base_only": 16,
+          "mcnemar_p": 0.0,
+          "cohens_g": 0.373
+        },
+        "B5_Vanilla_HippoRAG2": {
+          "delta_acc": 0.06,
+          "ci95": [
+            0.0225,
+            0.0975
+          ],
+          "n10_ours_only": 44,
+          "n01_base_only": 20,
+          "mcnemar_p": 0.00369,
+          "cohens_g": 0.1875
+        },
+        "B6_EEMV_Baseline": {
+          "delta_acc": 0.2275,
+          "ci95": [
+            0.18,
+            0.2725
+          ],
+          "n10_ours_only": 104,
+          "n01_base_only": 13,
+          "mcnemar_p": 0.0,
+          "cohens_g": 0.3889
+        },
+        "B7_EEMV_Vanilla_PPR": {
+          "delta_acc": 0.0225,
+          "ci95": [
+            -0.0075,
+            0.0525
+          ],
+          "n10_ours_only": 24,
+          "n01_base_only": 15,
+          "mcnemar_p": 0.199591,
+          "cohens_g": 0.1154
+        },
+        "B7_vs_B5_graph_control": {
+          "delta_acc": 0.0375,
+          "ci95": [
+            0.0025,
+            0.0725
+          ],
+          "n10_ours_only": 34,
+          "n01_base_only": 19,
+          "mcnemar_p": 0.053439,
+          "cohens_g": 0.1415,
+          "interpretation": "Descriptive graph-control contrast; B5 uses a different OpenIE graph, seed, and readout, so this is not a single-variable graph effect."
+        }
+      }
+    },
+    "subset_contrasts_vs_bm25_dense": {
+      "deepseek-v4.1-flash": {
+        "T1+T2_basic": {
+          "delta_acc": -0.0312,
+          "ci95": [
+            -0.075,
+            0.0063
+          ],
+          "n10_ours_only": 3,
+          "n01_base_only": 8,
+          "mcnemar_p": 0.226562,
+          "cohens_g": -0.2273,
+          "n": 160,
+          "question_types": [
+            "T1_single_hop",
+            "T2_static"
+          ],
+          "mcnemar_p_holm": 0.453124,
+          "significant_holm_0_05": false
+        },
+        "T3+T4_complex": {
+          "delta_acc": 0.0938,
+          "ci95": [
+            0.0437,
+            0.15
+          ],
+          "n10_ours_only": 18,
+          "n01_base_only": 3,
+          "mcnemar_p": 0.00149,
+          "cohens_g": 0.3571,
+          "n": 160,
+          "question_types": [
+            "T3_multihop",
+            "T4_aggregation"
+          ],
+          "mcnemar_p_holm": 0.00596,
+          "significant_holm_0_05": true
+        }
+      },
+      "qwen3.7-flash": {
+        "T1+T2_basic": {
+          "delta_acc": -0.0187,
+          "ci95": [
+            -0.0563,
+            0.0187
+          ],
+          "n10_ours_only": 3,
+          "n01_base_only": 6,
+          "mcnemar_p": 0.507812,
+          "cohens_g": -0.1667,
+          "n": 160,
+          "question_types": [
+            "T1_single_hop",
+            "T2_static"
+          ],
+          "mcnemar_p_holm": 0.507812,
+          "significant_holm_0_05": false
+        },
+        "T3+T4_complex": {
+          "delta_acc": 0.0938,
+          "ci95": [
+            0.0312,
+            0.1625
+          ],
+          "n10_ours_only": 22,
+          "n01_base_only": 7,
+          "mcnemar_p": 0.00813,
+          "cohens_g": 0.2586,
+          "n": 160,
+          "question_types": [
+            "T3_multihop",
+            "T4_aggregation"
+          ],
+          "mcnemar_p_holm": 0.02439,
+          "significant_holm_0_05": true
+        }
+      }
+    },
+    "interpretation": "On HydroMultiHop-500 v3, Ours achieves higher point Strict-Acc than BM25+Dense on both backbones (90.50% vs 88.00% DeepSeek; 89.25% vs 87.00% Qwen), though overall Strict contrasts vs BM25+Dense are not statistically significant at alpha=0.05. On the prespecified T3+T4 complex subset (n=160), Ours outperforms BM25+Dense by +9.38 pp on both backbones and remains significant after 4-test Holm correction (p_holm=0.00596 DeepSeek, p_holm=0.02439 Qwen); T1+T2 basic is non-significant.",
+    "graph_vs_ppr_interpretation": "Ours outperforms B7 (EEMV+Vanilla PPR) by +2.00 pp (p=0.185) / +2.25 pp (p=0.200), neither significant, and outperforms OpenIE HippoRAG 2 (B5) by +5.50 pp (p=0.0062) / +6.00 pp (p=0.0037). Together with the -17.25 pp Passage-Node ablation drop, gains are driven primarily by the domain-constrained EEMV-Passage joint graph representation rather than individual heuristic walk or guardrail refinements.",
+    "citation_caveat": "Exact bracketed citation EA-F1 is near zero because cached answers generally omit passage-id citations; no citation-performance claim is supported."
+  },
+  "receipt_3_per_type": {
+    "benchmark": "test_400_v3.jsonl",
+    "available_types": [
+      "T1_single_hop",
+      "T2_static",
+      "T3_multihop",
+      "T4_aggregation",
+      "T5_unanswerable"
+    ],
+    "missing_requested_types": [
+      "T5_mixed",
+      "T6_unanswerable"
+    ],
+    "schema_note": "T5_unanswerable is the abstention type; there is no separate T5_mixed or T6_unanswerable subset.",
+    "n_per_type_per_backbone": 80,
+    "rows": {
+      "deepseek-v4.1-flash": [
+        {
+          "question_type": "T1_single_hop",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.0125,
+              "strict_ci95": [
+                0.0,
+                0.0375
+              ],
+              "relaxed_acc": 0.0125
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.9875,
+              "strict_ci95": [
+                0.9625,
+                1.0
+              ],
+              "relaxed_acc": 0.9875
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.975,
+              "strict_ci95": [
+                0.9375,
+                1.0
+              ],
+              "relaxed_acc": 0.975
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.7375,
+              "strict_ci95": [
+                0.6375,
+                0.825
+              ],
+              "relaxed_acc": 0.7375
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.9375,
+              "strict_ci95": [
+                0.875,
+                0.9875
+              ],
+              "relaxed_acc": 0.9375
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.775,
+              "strict_ci95": [
+                0.675,
+                0.8625
+              ],
+              "relaxed_acc": 0.775
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.9875,
+              "strict_ci95": [
+                0.9625,
+                1.0
+              ],
+              "relaxed_acc": 0.9875
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.9625,
+              "strict_ci95": [
+                0.9125,
+                1.0
+              ],
+              "relaxed_acc": 0.9625
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": -0.0125,
+            "ci95": [
+              -0.0625,
+              0.0375
+            ],
+            "n10_ours_only": 2,
+            "n01_base_only": 3,
+            "mcnemar_p": 1.0,
+            "cohens_g": -0.1
+          }
+        },
+        {
+          "question_type": "T2_static",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.05,
+              "strict_ci95": [
+                0.0125,
+                0.1
+              ],
+              "relaxed_acc": 0.05
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.9625,
+              "strict_ci95": [
+                0.9125,
+                1.0
+              ],
+              "relaxed_acc": 0.9625
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.975,
+              "strict_ci95": [
+                0.9375,
+                1.0
+              ],
+              "relaxed_acc": 0.975
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.6375,
+              "strict_ci95": [
+                0.5375,
+                0.7375
+              ],
+              "relaxed_acc": 0.6375
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.9,
+              "strict_ci95": [
+                0.825,
+                0.9625
+              ],
+              "relaxed_acc": 0.9
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.6125,
+              "strict_ci95": [
+                0.5122,
+                0.7125
+              ],
+              "relaxed_acc": 0.6125
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.9375,
+              "strict_ci95": [
+                0.875,
+                0.9875
+              ],
+              "relaxed_acc": 0.9375
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.925,
+              "strict_ci95": [
+                0.8625,
+                0.975
+              ],
+              "relaxed_acc": 0.925
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": -0.05,
+            "ci95": [
+              -0.1125,
+              0.0
+            ],
+            "n10_ours_only": 1,
+            "n01_base_only": 5,
+            "mcnemar_p": 0.21875,
+            "cohens_g": -0.3333
+          }
+        },
+        {
+          "question_type": "T3_multihop",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.0,
+              "strict_ci95": [
+                0.0,
+                0.0
+              ],
+              "relaxed_acc": 0.0
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.725,
+              "strict_ci95": [
+                0.625,
+                0.825
+              ],
+              "relaxed_acc": 0.725
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.775,
+              "strict_ci95": [
+                0.675,
+                0.8625
+              ],
+              "relaxed_acc": 0.775
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.675,
+              "strict_ci95": [
+                0.5747,
+                0.775
+              ],
+              "relaxed_acc": 0.675
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.8125,
+              "strict_ci95": [
+                0.725,
+                0.9
+              ],
+              "relaxed_acc": 0.8125
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.5375,
+              "strict_ci95": [
+                0.425,
+                0.65
+              ],
+              "relaxed_acc": 0.5375
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.8125,
+              "strict_ci95": [
+                0.725,
+                0.9
+              ],
+              "relaxed_acc": 0.8125
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.8875,
+              "strict_ci95": [
+                0.8125,
+                0.95
+              ],
+              "relaxed_acc": 0.8875
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": 0.1125,
+            "ci95": [
+              0.025,
+              0.2
+            ],
+            "n10_ours_only": 11,
+            "n01_base_only": 2,
+            "mcnemar_p": 0.022461,
+            "cohens_g": 0.3462
+          }
+        },
+        {
+          "question_type": "T4_aggregation",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.0,
+              "strict_ci95": [
+                0.0,
+                0.0
+              ],
+              "relaxed_acc": 0.0
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.8125,
+              "strict_ci95": [
+                0.725,
+                0.9
+              ],
+              "relaxed_acc": 0.825
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.8375,
+              "strict_ci95": [
+                0.75,
+                0.9125
+              ],
+              "relaxed_acc": 0.8625
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.4625,
+              "strict_ci95": [
+                0.35,
+                0.5625
+              ],
+              "relaxed_acc": 0.475
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.75,
+              "strict_ci95": [
+                0.65,
+                0.8375
+              ],
+              "relaxed_acc": 0.7875
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.5625,
+              "strict_ci95": [
+                0.45,
+                0.675
+              ],
+              "relaxed_acc": 0.6125
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.8625,
+              "strict_ci95": [
+                0.7875,
+                0.9375
+              ],
+              "relaxed_acc": 0.875
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.9125,
+              "strict_ci95": [
+                0.85,
+                0.975
+              ],
+              "relaxed_acc": 0.95
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": 0.075,
+            "ci95": [
+              0.0125,
+              0.15
+            ],
+            "n10_ours_only": 7,
+            "n01_base_only": 1,
+            "mcnemar_p": 0.070312,
+            "cohens_g": 0.375
+          }
+        },
+        {
+          "question_type": "T5_unanswerable",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 1.0,
+              "strict_ci95": [
+                1.0,
+                1.0
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.8625,
+              "strict_ci95": [
+                0.7875,
+                0.925
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.8375,
+              "strict_ci95": [
+                0.75,
+                0.9125
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.8125,
+              "strict_ci95": [
+                0.725,
+                0.8875
+              ],
+              "relaxed_acc": 0.9875
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.85,
+              "strict_ci95": [
+                0.775,
+                0.925
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.875,
+              "strict_ci95": [
+                0.8,
+                0.9375
+              ],
+              "relaxed_acc": 0.975
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.825,
+              "strict_ci95": [
+                0.7375,
+                0.9
+              ],
+              "relaxed_acc": 1.0
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.8375,
+              "strict_ci95": [
+                0.75,
+                0.9125
+              ],
+              "relaxed_acc": 1.0
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": 0.0,
+            "ci95": [
+              -0.075,
+              0.075
+            ],
+            "n10_ours_only": 5,
+            "n01_base_only": 5,
+            "mcnemar_p": 1.0,
+            "cohens_g": 0.0
+          }
+        }
+      ],
+      "qwen3.7-flash": [
+        {
+          "question_type": "T1_single_hop",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.0125,
+              "strict_ci95": [
+                0.0,
+                0.0375
+              ],
+              "relaxed_acc": 0.0125
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.9875,
+              "strict_ci95": [
+                0.9625,
+                1.0
+              ],
+              "relaxed_acc": 0.9875
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.975,
+              "strict_ci95": [
+                0.9375,
+                1.0
+              ],
+              "relaxed_acc": 0.975
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.7125,
+              "strict_ci95": [
+                0.6125,
+                0.8125
+              ],
+              "relaxed_acc": 0.7125
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.9375,
+              "strict_ci95": [
+                0.875,
+                0.9875
+              ],
+              "relaxed_acc": 0.9375
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.75,
+              "strict_ci95": [
+                0.65,
+                0.8375
+              ],
+              "relaxed_acc": 0.7625
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.9875,
+              "strict_ci95": [
+                0.9625,
+                1.0
+              ],
+              "relaxed_acc": 0.9875
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.975,
+              "strict_ci95": [
+                0.9375,
+                1.0
+              ],
+              "relaxed_acc": 0.975
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": 0.0,
+            "ci95": [
+              -0.05,
+              0.05
+            ],
+            "n10_ours_only": 2,
+            "n01_base_only": 2,
+            "mcnemar_p": 1.0,
+            "cohens_g": 0.0
+          }
+        },
+        {
+          "question_type": "T2_static",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.0375,
+              "strict_ci95": [
+                0.0,
+                0.0875
+              ],
+              "relaxed_acc": 0.0375
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.95,
+              "strict_ci95": [
+                0.9,
+                0.9875
+              ],
+              "relaxed_acc": 0.95
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.95,
+              "strict_ci95": [
+                0.9,
+                0.9875
+              ],
+              "relaxed_acc": 0.95
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.7125,
+              "strict_ci95": [
+                0.6125,
+                0.8125
+              ],
+              "relaxed_acc": 0.7125
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.8875,
+              "strict_ci95": [
+                0.8125,
+                0.95
+              ],
+              "relaxed_acc": 0.8875
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.625,
+              "strict_ci95": [
+                0.5125,
+                0.725
+              ],
+              "relaxed_acc": 0.625
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.9125,
+              "strict_ci95": [
+                0.85,
+                0.9625
+              ],
+              "relaxed_acc": 0.9125
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.9125,
+              "strict_ci95": [
+                0.85,
+                0.9625
+              ],
+              "relaxed_acc": 0.9125
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": -0.0375,
+            "ci95": [
+              -0.1,
+              0.0125
+            ],
+            "n10_ours_only": 1,
+            "n01_base_only": 4,
+            "mcnemar_p": 0.375,
+            "cohens_g": -0.3
+          }
+        },
+        {
+          "question_type": "T3_multihop",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.0,
+              "strict_ci95": [
+                0.0,
+                0.0
+              ],
+              "relaxed_acc": 0.0
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.7375,
+              "strict_ci95": [
+                0.6375,
+                0.8375
+              ],
+              "relaxed_acc": 0.7375
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.7625,
+              "strict_ci95": [
+                0.6625,
+                0.85
+              ],
+              "relaxed_acc": 0.7625
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.6125,
+              "strict_ci95": [
+                0.5,
+                0.7125
+              ],
+              "relaxed_acc": 0.6125
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.8,
+              "strict_ci95": [
+                0.7125,
+                0.8875
+              ],
+              "relaxed_acc": 0.8
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.525,
+              "strict_ci95": [
+                0.4125,
+                0.6375
+              ],
+              "relaxed_acc": 0.525
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.7875,
+              "strict_ci95": [
+                0.7,
+                0.875
+              ],
+              "relaxed_acc": 0.7875
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.875,
+              "strict_ci95": [
+                0.8,
+                0.9375
+              ],
+              "relaxed_acc": 0.875
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": 0.1125,
+            "ci95": [
+              0.025,
+              0.2
+            ],
+            "n10_ours_only": 12,
+            "n01_base_only": 3,
+            "mcnemar_p": 0.035156,
+            "cohens_g": 0.3
+          }
+        },
+        {
+          "question_type": "T4_aggregation",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.0,
+              "strict_ci95": [
+                0.0,
+                0.0
+              ],
+              "relaxed_acc": 0.0
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.75,
+              "strict_ci95": [
+                0.65,
+                0.8375
+              ],
+              "relaxed_acc": 0.7875
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.8,
+              "strict_ci95": [
+                0.7125,
+                0.8875
+              ],
+              "relaxed_acc": 0.825
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.4375,
+              "strict_ci95": [
+                0.325,
+                0.5375
+              ],
+              "relaxed_acc": 0.4625
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.725,
+              "strict_ci95": [
+                0.625,
+                0.825
+              ],
+              "relaxed_acc": 0.7875
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.55,
+              "strict_ci95": [
+                0.4375,
+                0.6625
+              ],
+              "relaxed_acc": 0.575
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.8375,
+              "strict_ci95": [
+                0.75,
+                0.9125
+              ],
+              "relaxed_acc": 0.875
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.875,
+              "strict_ci95": [
+                0.8,
+                0.9375
+              ],
+              "relaxed_acc": 0.9
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": 0.075,
+            "ci95": [
+              -0.0125,
+              0.1625
+            ],
+            "n10_ours_only": 10,
+            "n01_base_only": 4,
+            "mcnemar_p": 0.179565,
+            "cohens_g": 0.2143
+          }
+        },
+        {
+          "question_type": "T5_unanswerable",
+          "methods": {
+            "B1_Zero_Shot": {
+              "n": 80,
+              "strict_acc": 0.9875,
+              "strict_ci95": [
+                0.9625,
+                1.0
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B2_Naive_Dense_RAG": {
+              "n": 80,
+              "strict_acc": 0.85,
+              "strict_ci95": [
+                0.775,
+                0.925
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B3_Hybrid_BM25_Dense": {
+              "n": 80,
+              "strict_acc": 0.8625,
+              "strict_ci95": [
+                0.7875,
+                0.9375
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B4_LightRAG": {
+              "n": 80,
+              "strict_acc": 0.8125,
+              "strict_ci95": [
+                0.725,
+                0.9
+              ],
+              "relaxed_acc": 0.9875
+            },
+            "B5_Vanilla_HippoRAG2": {
+              "n": 80,
+              "strict_acc": 0.8125,
+              "strict_ci95": [
+                0.725,
+                0.8875
+              ],
+              "relaxed_acc": 1.0
+            },
+            "B6_EEMV_Baseline": {
+              "n": 80,
+              "strict_acc": 0.875,
+              "strict_ci95": [
+                0.8,
+                0.9375
+              ],
+              "relaxed_acc": 0.975
+            },
+            "B7_EEMV_Vanilla_PPR": {
+              "n": 80,
+              "strict_acc": 0.825,
+              "strict_ci95": [
+                0.7375,
+                0.9
+              ],
+              "relaxed_acc": 0.9875
+            },
+            "Ours_EEMV_HippoRAG": {
+              "n": 80,
+              "strict_acc": 0.825,
+              "strict_ci95": [
+                0.7375,
+                0.9
+              ],
+              "relaxed_acc": 0.975
+            }
+          },
+          "ours_vs_bm25_dense_strict": {
+            "delta_acc": -0.0375,
+            "ci95": [
+              -0.1375,
+              0.0625
+            ],
+            "n10_ours_only": 7,
+            "n01_base_only": 10,
+            "mcnemar_p": 0.629059,
+            "cohens_g": -0.0882
+          }
+        }
+      ]
+    }
+  },
+  "receipt_4_clean_ablations": {
+    "benchmark": "test_400_v3.jsonl",
+    "backbone": "deepseek-v4.1-flash",
+    "n": 400,
+    "rows": [
+      {
+        "method": "Full_EEMV_HippoRAG",
+        "strict_acc": 0.905,
+        "strict_ci95": [
+          0.875,
+          0.9325
+        ],
+        "relaxed_acc": 0.945,
+        "full_minus_variant": null,
+        "delta_ci95": null,
+        "mcnemar_p": null,
+        "cohens_g": null,
+        "controlled_change": "Reference (alpha=0.5, beta=0.5); Passage Nodes retained."
+      },
+      {
+        "method": "wo_Passage_Nodes",
+        "strict_acc": 0.7325,
+        "strict_ci95": [
+          0.6875,
+          0.7775
+        ],
+        "relaxed_acc": 0.755,
+        "full_minus_variant": 0.1725,
+        "delta_ci95": [
+          0.135,
+          0.21
+        ],
+        "mcnemar_p": 0.0,
+        "cohens_g": 0.3966,
+        "controlled_change": "Passage Nodes and passage-node readout removed."
+      },
+      {
+        "method": "wo_Temporal_Weight",
+        "strict_acc": 0.9175,
+        "strict_ci95": [
+          0.89,
+          0.9425
+        ],
+        "relaxed_acc": 0.945,
+        "full_minus_variant": -0.0125,
+        "delta_ci95": [
+          -0.03,
+          0.005
+        ],
+        "mcnemar_p": 0.266846,
+        "cohens_g": -0.1923,
+        "controlled_change": "Single-variable temporal ablation: beta=0 sets the temporal gate to 1 while semantic transition modulation remains enabled."
+      },
+      {
+        "method": "wo_Atomic_Closure_Guard_Kept",
+        "strict_acc": 0.9025,
+        "strict_ci95": [
+          0.8725,
+          0.9325
+        ],
+        "relaxed_acc": 0.94,
+        "full_minus_variant": 0.0025,
+        "delta_ci95": [
+          -0.0125,
+          0.02
+        ],
+        "mcnemar_p": 1.0,
+        "cohens_g": 0.0455,
+        "controlled_change": "Only atomic-chain packing removed; Guard, static facts, PPR, and Passage selection held fixed."
+      },
+      {
+        "method": "wo_Aggregation_Guard",
+        "strict_acc": 0.9025,
+        "strict_ci95": [
+          0.8749,
+          0.9301
+        ],
+        "relaxed_acc": 0.945,
+        "full_minus_variant": 0.0025,
+        "delta_ci95": [
+          -0.005,
+          0.0125
+        ],
+        "mcnemar_p": 1.0,
+        "cohens_g": 0.1667,
+        "controlled_change": "Only caliber-safe guard notes removed."
+      },
+      {
+        "method": "wo_Synonym_and_Weak",
+        "strict_acc": 0.9175,
+        "strict_ci95": [
+          0.89,
+          0.9425
+        ],
+        "relaxed_acc": 0.9525,
+        "full_minus_variant": -0.0125,
+        "delta_ci95": [
+          -0.025,
+          -0.0025
+        ],
+        "mcnemar_p": 0.0625,
+        "cohens_g": -0.5,
+        "controlled_change": "Only synonym/weak edges removed; retained in Full based on Dev, not Test."
+      }
+    ],
+    "per_type_strict": {
+      "backbone": "deepseek-v4.1-flash",
+      "rows": [
+        {
+          "method": "Full_EEMV_HippoRAG",
+          "by_type": {
+            "T1_single_hop": {
+              "n": 80,
+              "n_correct": 77,
+              "strict_acc": 0.9625
+            },
+            "T2_static": {
+              "n": 80,
+              "n_correct": 74,
+              "strict_acc": 0.925
+            },
+            "T3_multihop": {
+              "n": 80,
+              "n_correct": 71,
+              "strict_acc": 0.8875
+            },
+            "T4_aggregation": {
+              "n": 80,
+              "n_correct": 73,
+              "strict_acc": 0.9125
+            },
+            "T5_unanswerable": {
+              "n": 80,
+              "n_correct": 67,
+              "strict_acc": 0.8375
+            }
+          }
+        },
+        {
+          "method": "wo_Passage_Nodes",
+          "by_type": {
+            "T1_single_hop": {
+              "n": 80,
+              "n_correct": 74,
+              "strict_acc": 0.925
+            },
+            "T2_static": {
+              "n": 80,
+              "n_correct": 51,
+              "strict_acc": 0.6375
+            },
+            "T3_multihop": {
+              "n": 80,
+              "n_correct": 56,
+              "strict_acc": 0.7
+            },
+            "T4_aggregation": {
+              "n": 80,
+              "n_correct": 40,
+              "strict_acc": 0.5
+            },
+            "T5_unanswerable": {
+              "n": 80,
+              "n_correct": 72,
+              "strict_acc": 0.9
+            }
+          },
+          "full_minus_variant_by_type": {
+            "T1_single_hop": 0.0375,
+            "T2_static": 0.2875,
+            "T3_multihop": 0.1875,
+            "T4_aggregation": 0.4125,
+            "T5_unanswerable": -0.0625
+          }
+        },
+        {
+          "method": "wo_Temporal_Weight",
+          "by_type": {
+            "T1_single_hop": {
+              "n": 80,
+              "n_correct": 78,
+              "strict_acc": 0.975
+            },
+            "T2_static": {
+              "n": 80,
+              "n_correct": 74,
+              "strict_acc": 0.925
+            },
+            "T3_multihop": {
+              "n": 80,
+              "n_correct": 71,
+              "strict_acc": 0.8875
+            },
+            "T4_aggregation": {
+              "n": 80,
+              "n_correct": 72,
+              "strict_acc": 0.9
+            },
+            "T5_unanswerable": {
+              "n": 80,
+              "n_correct": 72,
+              "strict_acc": 0.9
+            }
+          },
+          "full_minus_variant_by_type": {
+            "T1_single_hop": -0.0125,
+            "T2_static": 0.0,
+            "T3_multihop": 0.0,
+            "T4_aggregation": 0.0125,
+            "T5_unanswerable": -0.0625
+          }
+        },
+        {
+          "method": "wo_Atomic_Closure_Guard_Kept",
+          "by_type": {
+            "T1_single_hop": {
+              "n": 80,
+              "n_correct": 77,
+              "strict_acc": 0.9625
+            },
+            "T2_static": {
+              "n": 80,
+              "n_correct": 73,
+              "strict_acc": 0.9125
+            },
+            "T3_multihop": {
+              "n": 80,
+              "n_correct": 71,
+              "strict_acc": 0.8875
+            },
+            "T4_aggregation": {
+              "n": 80,
+              "n_correct": 73,
+              "strict_acc": 0.9125
+            },
+            "T5_unanswerable": {
+              "n": 80,
+              "n_correct": 67,
+              "strict_acc": 0.8375
+            }
+          },
+          "full_minus_variant_by_type": {
+            "T1_single_hop": 0.0,
+            "T2_static": 0.0125,
+            "T3_multihop": 0.0,
+            "T4_aggregation": 0.0,
+            "T5_unanswerable": 0.0
+          }
+        },
+        {
+          "method": "wo_Aggregation_Guard",
+          "by_type": {
+            "T1_single_hop": {
+              "n": 80,
+              "n_correct": 77,
+              "strict_acc": 0.9625
+            },
+            "T2_static": {
+              "n": 80,
+              "n_correct": 74,
+              "strict_acc": 0.925
+            },
+            "T3_multihop": {
+              "n": 80,
+              "n_correct": 71,
+              "strict_acc": 0.8875
+            },
+            "T4_aggregation": {
+              "n": 80,
+              "n_correct": 73,
+              "strict_acc": 0.9125
+            },
+            "T5_unanswerable": {
+              "n": 80,
+              "n_correct": 66,
+              "strict_acc": 0.825
+            }
+          },
+          "full_minus_variant_by_type": {
+            "T1_single_hop": 0.0,
+            "T2_static": 0.0,
+            "T3_multihop": 0.0,
+            "T4_aggregation": 0.0,
+            "T5_unanswerable": 0.0125
+          }
+        },
+        {
+          "method": "wo_Synonym_and_Weak",
+          "by_type": {
+            "T1_single_hop": {
+              "n": 80,
+              "n_correct": 77,
+              "strict_acc": 0.9625
+            },
+            "T2_static": {
+              "n": 80,
+              "n_correct": 76,
+              "strict_acc": 0.95
+            },
+            "T3_multihop": {
+              "n": 80,
+              "n_correct": 71,
+              "strict_acc": 0.8875
+            },
+            "T4_aggregation": {
+              "n": 80,
+              "n_correct": 75,
+              "strict_acc": 0.9375
+            },
+            "T5_unanswerable": {
+              "n": 80,
+              "n_correct": 68,
+              "strict_acc": 0.85
+            }
+          },
+          "full_minus_variant_by_type": {
+            "T1_single_hop": 0.0,
+            "T2_static": -0.025,
+            "T3_multihop": 0.0,
+            "T4_aggregation": -0.025,
+            "T5_unanswerable": -0.0125
+          }
+        }
+      ]
+    },
+    "weak_edge_dev_decision": {
+      "decision": "retain Synonym & Weak Edges",
+      "basis": "Dev-only audit; no Test-driven removal",
+      "dev_full_recall_at_5": 0.87,
+      "dev_removed_recall_at_5": 0.87,
+      "dev_full_ndcg_at_10": 0.8281,
+      "dev_removed_ndcg_at_10": 0.8234,
+      "dev_paired_ndcg_delta": {
+        "delta": 0.0046,
+        "ci95": [
+          0.0,
+          0.0138
+        ]
+      },
+      "n_cases": 10
+    },
+    "interpretation": "Passage Nodes produce the sole statistically significant controlled drop (-17.25 pp, p<1e-6). Temporal Gate, Atomic Closure, Caliber Guard, and Synonym/Weak ablations are non-significant under exact McNemar at alpha=0.05."
+  },
+  "receipt_5_lightrag_diagnosis": {
+    "scope": "DeepSeek Test-400 v2; B4 strict-wrong and B2 strict-correct; offline cached outputs only",
+    "n": 20,
+    "selection": "Up to 4 deterministic qid-sorted cases per question type; 20 cases total when available",
+    "by_type": {
+      "T1_single_hop": 4,
+      "T2_static": 4,
+      "T3_multihop": 4,
+      "T4_aggregation": 4,
+      "T5_unanswerable": 4
+    },
+    "failure_categories": {
+      "other_reader_failure": 8,
+      "retrieval_miss_top5": 7,
+      "reader_caliber_or_reasoning": 2,
+      "abstention_failure": 3
+    },
+    "implementation_fix": {
+      "file": "eemv_graph/retrieval/baselines.py",
+      "function": "BaselineSuite.retrieve_lightrag",
+      "verified_fix": "Local OpenIE candidates are sorted by descending numeric subject/object phrase relevance before truncation.",
+      "rerun_scope": "Full Test-400 for both backbones after the fix",
+      "causal_limit": "This audit diagnoses remaining errors; it does not claim every residual error was caused by the sorting defect."
+    },
+    "before_after_fix_same_v2_scorer": {
+      "deepseek-v4.1-flash": {
+        "before_fix_same_v2_scorer": {
+          "overall_strict_acc": 0.55,
+          "overall_relaxed_acc": 0.595,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        "after_fix": {
+          "overall_strict_acc": 0.6625,
+          "overall_relaxed_acc": 0.7025,
+          "recall_at_5": 0.6884,
+          "recall_at_10": 0.8382,
+          "ndcg_at_10": 0.6323
+        },
+        "delta_strict_acc": 0.1125,
+        "delta_recall_at_5": 0.6884
+      },
+      "qwen3.7-flash": {
+        "before_fix_same_v2_scorer": {
+          "overall_strict_acc": 0.54,
+          "overall_relaxed_acc": 0.5875,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        "after_fix": {
+          "overall_strict_acc": 0.655,
+          "overall_relaxed_acc": 0.6975,
+          "recall_at_5": 0.6884,
+          "recall_at_10": 0.8382,
+          "ndcg_at_10": 0.6323
+        },
+        "delta_strict_acc": 0.115,
+        "delta_recall_at_5": 0.6884
+      }
+    },
+    "diagnosis_file": "eemv_graph/eval/results/lightrag_v2_error_diagnosis.json"
+  },
+  "cross_cutting": {
+    "scorer_qc": {
+      "n": 40,
+      "review_status": "main_agent_review_complete_not_human",
+      "agreement": 1.0,
+      "boundary_tests_passed": 15
+    },
+    "v3_targeted_api_audit": {
+      "generated_date": "2026-11-24",
+      "benchmark": "benchmark/test_400_v3.jsonl",
+      "locked_hyperparameters": {
+        "alpha": 0.5,
+        "beta": 0.5
+      },
+      "n_requires_rerun_test_in_diff": 12,
+      "dropped_qids": [
+        "TST-336",
+        "TST-352"
+      ],
+      "active_rerun_qids": [
+        "TST-158",
+        "TST-166",
+        "TST-208",
+        "TST-242",
+        "TST-243",
+        "TST-300",
+        "TST-301",
+        "TST-318",
+        "TST-401",
+        "TST-402"
+      ],
+      "unchanged_items_count": 390,
+      "suites": {
+        "main_8methods_dual_backbone": {
+          "n_items_per_run": 10,
+          "cache_hits": 18,
+          "api_calls": 162,
+          "input_tokens": 363599,
+          "output_tokens": 13120,
+          "embedding_api_calls": 18
+        },
+        "ablations_6variants_deepseek": {
+          "n_items_per_run": 10,
+          "cache_hits": 25,
+          "api_calls": 35,
+          "input_tokens": 85560,
+          "output_tokens": 2753,
+          "embedding_api_calls": 0
+        },
+        "sensitivity_14configs_deepseek": {
+          "n_items_per_run": 10,
+          "cache_hits": 60,
+          "api_calls": 80,
+          "input_tokens": 270968,
+          "output_tokens": 6199,
+          "embedding_api_calls": 0
+        }
+      },
+      "grand_totals": {
+        "cache_hits": 103,
+        "api_calls": 277,
+        "input_tokens": 720127,
+        "output_tokens": 22072,
+        "embedding_api_calls": 18
+      }
+    },
+    "efficiency": {
+      "status": "PASS",
+      "api_calls": 0,
+      "context_reconstructions_verified": 6400,
+      "cached_answers_verified": 6400,
+      "exact_prompt_cache_misses": 0,
+      "token_match_method_counts": {
+        "exact_prompt": 6400
+      },
+      "file": "eemv_graph/eval/results/route_a_efficiency_v3.json"
+    },
+    "figure_audit": {
+      "generated_date": "2026-11-24",
+      "benchmark": "HydroMultiHop-500-v3",
+      "status": "PASS",
+      "n_figures": 4,
+      "n_files": 12,
+      "files": [
+        "fig1_eemv_hipporag_framework.svg",
+        "fig1_eemv_hipporag_framework.png",
+        "fig1_eemv_hipporag_framework.pdf",
+        "fig2_main_comparison_by_type.svg",
+        "fig2_main_comparison_by_type.png",
+        "fig2_main_comparison_by_type.pdf",
+        "fig3_ablation_study.svg",
+        "fig3_ablation_study.png",
+        "fig3_ablation_study.pdf",
+        "fig4_sensitivity_and_pareto.svg",
+        "fig4_sensitivity_and_pareto.png",
+        "fig4_sensitivity_and_pareto.pdf"
+      ],
+      "sha256": {
+        "fig1_eemv_hipporag_framework.svg": "23bcd1097e453830da16b63e9c27f1623644de5885a70ac93e47e770a3a59baf",
+        "fig1_eemv_hipporag_framework.png": "f8b60cef4fbf4f9b9497d582a452632a9aef2644cf3bbcb8b836505fb701433e",
+        "fig1_eemv_hipporag_framework.pdf": "983e14deecaf5410111939ba01b3d1c8e1698e1512825414cb07eb2c1fa70da0",
+        "fig2_main_comparison_by_type.svg": "7c138707e78f9d88ab52ff980df62061adf008120619a9359f2e3fd5b007f2b2",
+        "fig2_main_comparison_by_type.png": "6a0933c8faa766806251bae4d7bec833453a258e3ace964911df6c1ab14273b7",
+        "fig2_main_comparison_by_type.pdf": "8b3984f486f30d5c44c1c44586f1e8bec39262c4f0bc37ca142e04e0bf6483f0",
+        "fig3_ablation_study.svg": "b3d307ff6dfd3cebb00051f629a021caca84f8d8ca6330aea3646afc1b7417ae",
+        "fig3_ablation_study.png": "489c6a4e4cb85f059bc4628f12c61e8c9cff47692b1d818d8fae7dd96b48849f",
+        "fig3_ablation_study.pdf": "d0cd51bcde04620fe8b6ea3da591c42e7f6c3fd516b81a8045bf64195af90c37",
+        "fig4_sensitivity_and_pareto.svg": "05d804a4af40b0e4d28f623b90da2ed1967f6aac30e070cffd99651d51780889",
+        "fig4_sensitivity_and_pareto.png": "99a322c56ff8802f13068491ca72e2879babe06218068ef9c5eabb85e5b2e6d4",
+        "fig4_sensitivity_and_pareto.pdf": "369180ee7c8ed4b385ffca7b5aa206c1ac15ebcf55b8053580e8d299390c075f"
+      },
+      "checks": {
+        "fig1_eemv_hipporag_framework": {
+          "svg_xml": true,
+          "png_rgb_300dpi": true,
+          "pdf_one_page_text": true
+        },
+        "fig2_main_comparison_by_type": {
+          "svg_xml": true,
+          "png_rgb_300dpi": true,
+          "pdf_one_page_text": true
+        },
+        "fig3_ablation_study": {
+          "svg_xml": true,
+          "png_rgb_300dpi": true,
+          "pdf_one_page_text": true
+        },
+        "fig4_sensitivity_and_pareto": {
+          "svg_xml": true,
+          "png_rgb_300dpi": true,
+          "pdf_one_page_text": true
+        }
+      },
+      "data_consistency": {
+        "v3_data_verified": true,
+        "b7_in_main_and_fig2": true,
+        "t3_t4_holm_in_fig2": true,
+        "ours_labels_match_v3_json": true,
+        "ablation_labels_match_v3_json": true,
+        "retrieval_denominator_test_320": true,
+        "measured_token_label": true,
+        "efficiency_api_calls": 0,
+        "token_match_method_counts": {
+          "exact_prompt": 6400
+        }
+      },
+      "manual_visual_review": {
+        "completed": true,
+        "reviewer": "main_agent",
+        "checked": [
+          "clipping",
+          "legends",
+          "zero baselines",
+          "zoomed-axis disclosure",
+          "Panel C leader-line separation",
+          "B7 visibility",
+          "T3+T4 Holm brackets",
+          "Test-320 note"
+        ]
+      }
+    },
+    "go_no_go": {
+      "benchmark_v3_frozen_and_validated": "GO (500 items, Test-400, 10 active reruns complete)",
+      "v3_results_synchronized_across_main_ablations_sensitivity": "GO (0 v2 residue; 390 unchanged items cache-hit)",
+      "retrieval_denominator_locked_test_320": "GO (TST-401/402 are T5_unanswerable)",
+      "b7_vanilla_ppr_in_main_and_figures": "GO",
+      "t3_t4_holm_advantage_over_bm25_dense": "GO (+9.38 pp, Holm p=0.00596 DeepSeek / p=0.02439 Qwen)",
+      "claim_significant_overall_superiority_over_bm25_dense": "NO-GO (p=0.164 / 0.281)",
+      "claim_tm_ppr_closure_guard_advantage_over_b7": "NO-GO (p=0.185 / 0.200)",
+      "citation_ea_f1_claim": "NO-GO (EA-F1 near zero)",
+      "human_agreement_prevalence_paradox_documented": "GO (Po & contingency tables exported)"
+    }
+  }
+}

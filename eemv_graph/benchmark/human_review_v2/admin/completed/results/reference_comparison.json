@@ -1,0 +1,6 @@
+{
+  "n": 80,
+  "A_exact_label_agreement": 0.9875,
+  "B_exact_label_agreement": 0.975,
+  "caveat": "UNCERTAIN counts as disagreement. T5 evidence packets may contain retrieval context only; disagreement flags a review candidate, not a proven benchmark error."
+}

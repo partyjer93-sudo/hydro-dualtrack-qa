@@ -1,0 +1,8 @@
+﻿field,n,observed_agreement,expected_agreement,cohen_kappa,ci95_low,ci95_high,bootstrap_valid_replicates
+question_clear,80,0.925,0.914062,0.127273,-0.01983,0.327731,4990
+answerable_from_evidence,80,0.9875,0.5975,0.968944,0.89704,1.0,5000
+single_correct_answer,80,0.875,0.549219,0.722704,0.596215,0.847909,5000
+units_caliber_consistent,80,0.7625,0.487187,0.536868,0.367915,0.693487,5000
+evidence_sufficient,80,0.925,0.576563,0.822878,0.691781,0.940097,5000
+benchmark_decision,80,0.75,0.519687,0.479506,0.356568,0.60368,5000
+issue_category,80,0.7875,0.517344,0.559728,0.430236,0.699812,5000

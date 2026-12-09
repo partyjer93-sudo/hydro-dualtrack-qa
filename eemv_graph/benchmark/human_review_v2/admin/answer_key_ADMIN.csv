@@ -1,0 +1,81 @@
+﻿blind_id,qid,question_type,gold_answer,gold_num_val,gold_unit,strict_required_keywords,gold_passage_ids,requires_rerun,selection_basis
+HBR-001,TST-096,T2_static,7台,7.0,台,[],WH-SX-2019-U17-P01,NO,seeded_random_fill
+HBR-002,TST-279,T4_aggregation,3.6亿立方米（总引水量118.5 - 总排水量114.9）,3.6,亿立方米,[],WH-TH-2024-U03-P01,YES,semantic_rerun_priority
+HBR-003,TST-352,T5_unanswerable,报告未记载：本切片明确记载2021年三峡水库最大洪峰流量为55000m³/s（出现在9月6日），但未提及发生任何编号洪水，语料库中亦无2021年长江编号洪水相关记录，该事件未发生，故无答案。,,,[],WH-SX-2021-U07-P01;WH-SX-2021-U02-P01,NO,qc_changed_priority
+HBR-004,TST-243,T4_aggregation,累计沉降上限最大，为15.74mm,15.74,mm,"[""累计沉降上限""]",WH-SX-2019-U04-P01,YES,semantic_rerun_priority
+HBR-005,TST-077,T1_single_hop,264.5小时,264.5,小时,[],WH-TH-2024-U18-P01,NO,seeded_random_fill
+HBR-006,TST-095,T2_static,16600m³/s,16600.0,m³/s,[],WH-SX-2020-U07-P01,NO,seeded_random_fill
+HBR-007,TST-244,T4_aggregation,钱塘江汛期来水量最大，为98.82亿立方米,98.82,亿立方米,"[""汛期""]",WH-TH-2023-U16-P01,NO,qc_changed_priority
+HBR-008,TST-187,T3_multihop,2次（截至2020年底为14次，截至2021年底为16次）,2.0,次,[],WH-SX-2020-U01-P01;WH-SX-2021-U01-P01,YES,semantic_rerun_priority
+HBR-009,TST-176,T3_multihop,0个（2020—2021年度岁修计划8个，2021—2022年度岁修计划8个）,0.0,个,[],WH-SX-2020-U17-P01;WH-SX-2021-U16-P01,YES,semantic_rerun_priority
+HBR-010,TST-338,T5_unanswerable,报告未记载：水利运行报告仅记载水位、发生时间等水情运行指标，绝不记载具体设备采购合同金额等微观财务数据，故无答案。,,,[],,NO,seeded_random_fill
+HBR-011,TST-016,T1_single_hop,2727.20ｍ3,2727.2,ｍ3,[],WH-SX-2019-U23-P01,NO,seeded_random_fill
+HBR-012,TST-278,T4_aggregation,无锡（大）站最高，为4.58米,4.58,米,"[""2023年"", ""无锡（大）"", ""最高水位""]",WH-TH-2023-U08-P02,YES,semantic_rerun_priority
+HBR-013,TST-121,T2_static,为流域、区域水旱灾害防御及水资源调度提供了坚实的支撑。,,,[],WH-TH-2023-U21-P01;WH-TH-2024-U21-P01,NO,seeded_random_fill
+HBR-014,TST-388,T5_unanswerable,报告未记载：水利运行报告仅宏观记载扩容改造顺利完成及日处理能力提升，绝不包含具体工程采购合同金额等微观财务指标，语料库中无此数据。,,,[],,NO,seeded_random_fill
+HBR-015,TST-246,T4_aggregation,796万m²（灌木188 + 草坪608）,796.0,万m²,[],WH-SX-2021-U23-P01,YES,semantic_rerun_priority
+HBR-016,TST-118,T2_static,167.92m,167.92,m,[],WH-SX-2021-U12-P01,NO,seeded_random_fill
+HBR-017,TST-378,T5_unanswerable,报告未记载：水利运行报告主要记载水文数据与防洪调度指标，不统计微观财务如单台机组发电增量收入等指标，语料库中绝对无答案。,,,[],,NO,seeded_random_fill
+HBR-018,TST-251,T4_aggregation,6.074亿立方米（4.462 + 0.438 + 0.473 + 0.406 + 0.295）,6.074,亿立方米,[],WH-TH-2023-U17-P01,NO,qc_changed_priority
+HBR-019,TST-328,T5_unanswerable,报告未记载：水利运行报告仅记载库区泥沙冲淤量等水文与工程运行指标，绝不包含设备采购合同金额等微观财务数据，语料库中无此统计。,,,[],,NO,seeded_random_fill
+HBR-020,TST-227,T3_multihop,22.36万t（2020年为62.60万t，2021年为40.24万t）,22.36,万t,[],WH-SX-2020-U23-P01;WH-SX-2021-U22-P01,YES,semantic_rerun_priority
+HBR-021,TST-213,T3_multihop,81.53亿kW·h（2020年为1118.02亿kW·h，2021年为1036.49亿kW·h）,81.53,亿kW·h,[],WH-SX-2020-U36-P01;WH-SX-2021-U13-P01,YES,semantic_rerun_priority
+HBR-022,TST-208,T3_multihop,4160万m³（2020年为10657万m³，2021年为6497万m³）,4160.0,万m³,[],WH-SX-2020-U28-P01;WH-SX-2021-U28-P01,YES,semantic_rerun_priority
+HBR-023,TST-158,T2_static,8个,8.0,个,[],WH-TH-2024-U22-P01,NO,seeded_random_fill
+HBR-024,TST-054,T1_single_hop,14级,14.0,级,[],WH-TH-2024-U20-P03,NO,qc_changed_priority
+HBR-025,TST-321,T5_unanswerable,报告未记载：现有语料仅收录2019年及以后相关停航统计，2019年表52载大流量停航南线、北线均为0小时；未收录2018年大流量停航分线时长，无法回答。,,,[],WH-SX-2019-U16-P01,YES,semantic_rerun_priority
+HBR-026,TST-104,T2_static,福建省汛初为4月1日。,,,[],WH-TH-2024-U17-P09;WH-TH-2023-U16-P01;WH-TH-2024-U03-P01;WH-TH-2024-U16-P01;WH-TH-2024-U17-P01,NO,seeded_random_fill
+HBR-027,TST-199,T3_multihop,0天（2020年年报预报35天，2021年年报记载完成工期35天）,0.0,天,[],WH-SX-2020-U19-P01;WH-SX-2021-U18-P01,YES,semantic_rerun_priority
+HBR-028,TST-325,T5_unanswerable,报告未记载：三峡工程运行报告语料库仅收录2019、2020、2021年数据，未收录2022年枫箱沟垃圾填埋场的运行数据，故无答案。,,,[],,NO,seeded_random_fill
+HBR-029,TST-290,T4_aggregation,5个（7月3 + 9月2）,5.0,个,[],WH-TH-2023-U03-P01,YES,semantic_rerun_priority
+HBR-030,TST-301,T4_aggregation,水情月报与汛情快报并列最多，均为12期,12.0,期,"[""水情月报"", ""汛情快报""]",WH-TH-2024-U21-P01,YES,semantic_rerun_priority
+HBR-031,TST-250,T4_aggregation,2021年最大，为253.62t,253.62,t,"[""2021年""]",WH-SX-2020-U23-P01;WH-SX-2021-U22-P01,YES,semantic_rerun_priority
+HBR-032,TST-242,T4_aggregation,雁石溪东兴水位站最高，为321.03米,321.03,米,"[""2024年"", ""雁石溪东兴水位站"", ""年最高水位""]",WH-TH-2024-U11-P01,YES,semantic_rerun_priority
+HBR-033,TST-313,T4_aggregation,2019年最大，为268.13L/min,268.13,L/min,"[""2019年""]",WH-SX-2019-U03-P01;WH-SX-2020-U03-P01;WH-SX-2021-U03-P01,YES,semantic_rerun_priority
+HBR-034,TST-047,T1_single_hop,1.283亿立方米,1.283,亿立方米,[],WH-TH-2023-U17-P06,NO,seeded_random_fill
+HBR-035,TST-125,T2_static,清江、洞庭湖水系、汉江、倒水、举水、巴河、浠水、鄱阳湖水系等。,,,[],WH-SX-2020-U29-P01;WH-SX-2019-U28-P01;WH-SX-2021-U29-P01,NO,seeded_random_fill
+HBR-036,TST-317,T4_aggregation,2019年和2020年并列最大，为37.09L/min,37.09,L/min,"[""2019年"", ""2020年""]",WH-SX-2019-U04-P01;WH-SX-2020-U04-P01;WH-SX-2021-U04-P01,YES,semantic_rerun_priority
+HBR-037,TST-233,T3_multihop,38.4万m³（2020年为192.4万m³，2021年为154万m³）,38.4,万m³,[],WH-SX-2020-U28-P01;WH-SX-2021-U28-P01,YES,semantic_rerun_priority
+HBR-038,TST-285,T4_aggregation,3115万ｔ（-172 + 570 + 1960 + 757）,3115.0,万ｔ,[],WH-SX-2020-U27-P05,YES,semantic_rerun_priority
+HBR-039,TST-164,T3_multihop,0个（2019—2020年度岁修计划23个，2021—2022年度岁修计划23个）,0.0,个,[],WH-SX-2019-U15-P01;WH-SX-2021-U16-P01,YES,semantic_rerun_priority
+HBR-040,TST-330,T5_unanswerable,报告未记载：原文记载试验期间共出现2次产卵高峰，4月21日单日产卵量约7000万粒、5月3日约253万粒，但未记载5月3日产卵对应的峰值流量，语料库中无答案。,,,[],WH-SX-2021-U09-P01,YES,semantic_rerun_priority
+HBR-041,TST-300,T4_aggregation,20万尾（2019年孵化仔鱼约5万尾 + 2020年孵化鱼苗15万尾）,20.0,万尾,[],WH-SX-2019-U32-P01;WH-SX-2020-U33-P01,YES,semantic_rerun_priority
+HBR-042,TST-339,T5_unanswerable,报告未记载：原文仅记载2020年通航建筑物运行良好、未发生重大设备故障碍航事件以及火灾和人员伤亡事故，未记载设备故障单次平均抢修耗时等微观指标，语料库中无答案。,,,[],WH-SX-2020-U18-P01,YES,semantic_rerun_priority
+HBR-043,TST-371,T5_unanswerable,报告未记载：本切片仅统计水情降水与来水流量等水文指标，员工工资总额属于微观人事财务指标，水情运行年报绝不记载，故无答案。,,,[],,NO,seeded_random_fill
+HBR-044,TST-249,T4_aggregation,第三场拦蓄洪量最大，为57.97亿立方米,57.97,亿立方米,"[""第三场拦蓄洪量""]",WH-SX-2019-U10-P01,YES,semantic_rerun_priority
+HBR-045,TST-184,T3_multihop,20000m³/s（2020年为75000m³/s，2021年为55000m³/s）,20000.0,m³/s,[],WH-SX-2020-U36-P01;WH-SX-2021-U07-P01,YES,semantic_rerun_priority
+HBR-046,TST-191,T3_multihop,11120万t（2020年为19390万t，2021年为8270万t）,11120.0,万t,[],WH-SX-2020-U25-P01;WH-SX-2021-U25-P01,YES,semantic_rerun_priority
+HBR-047,TST-214,T3_multihop,0个（2020—2021年度岁修计划23个，2021—2022年度岁修计划23个）,0.0,个,[],WH-SX-2020-U17-P01;WH-SX-2021-U16-P01,YES,semantic_rerun_priority
+HBR-048,TST-165,T3_multihop,3次（2020年为5次，2021年为2次）,3.0,次,[],WH-SX-2020-U12-P01;WH-SX-2021-U11-P01,YES,semantic_rerun_priority
+HBR-049,TST-318,T4_aggregation,C级检修最大，为19台次,19.0,台次,"[""C级检修""]",WH-SX-2019-U15-P01,YES,semantic_rerun_priority
+HBR-050,TST-221,T3_multihop,11.8%（2019年为13.7%，2020年为25.5%）,11.8,%,[],WH-SX-2019-U25-P01;WH-SX-2020-U26-P01,NO,seeded_random_fill
+HBR-051,TST-389,T5_unanswerable,报告未记载：原文仅记载超警戒高潮位117站次及超警幅度0.15～0.72米，超警不等于设备受损；语料库未记载潮位站设备采购合同金额等微观财务指标，无答案。,,,[],WH-TH-2024-U12-P01,YES,semantic_rerun_priority
+HBR-052,TST-370,T5_unanswerable,报告未记载：本切片仅记载升船机承船厢及设备总重量等工程技术参数，未统计任何设备采购合同金额等微观财务指标，水情运行年报不记载此类数据。,,,[],,NO,seeded_random_fill
+HBR-053,TST-360,T5_unanswerable,报告未记载：太湖流域及东南诸河年报语料库仅收录2023与2024年数据，未收录2025年热带气旋生成与登陆统计，故无答案。,,,[],,NO,seeded_random_fill
+HBR-054,TST-355,T5_unanswerable,报告未记载：水利运行报告主要记载工程建筑物运行性态与监测数据，不记载具体设备采购合同金额等微观财务指标。,,,[],,NO,seeded_random_fill
+HBR-055,TST-310,T4_aggregation,2020年最大，为25.5%,25.5,%,"[""2020年""]",WH-SX-2019-U25-P01;WH-SX-2020-U26-P01;WH-SX-2021-U26-P01,YES,semantic_rerun_priority
+HBR-056,TST-209,T3_multihop,1348.49ｈ（2019年为108.73ｈ，2020年为1457.22ｈ）,1348.49,ｈ,[],WH-SX-2019-U13-P01;WH-SX-2020-U15-P01,NO,seeded_random_fill
+HBR-057,TST-359,T5_unanswerable,报告未记载：本切片记录的是2021年三峡水库第5场洪水数据，语料库中三峡工程运行报告仅收录2019/2020/2021年，未收录2023年数据，故无答案。,,,[],,NO,seeded_random_fill
+HBR-058,TST-347,T5_unanswerable,报告未记载：本切片及水利运行年报仅记录大坝变形、渗流等水情与结构安全监测指标，绝不记载微观财务或设备采购合同金额，故无答案。,,,[],,NO,seeded_random_fill
+HBR-059,TST-385,T5_unanswerable,报告未记载：水利运行报告仅记载入库沙量、出库沙量、淤积量及排沙比等水文泥沙指标，不记载设备采购合同金额等微观财务数据。,,,[],,NO,seeded_random_fill
+HBR-060,TST-136,T2_static,16次,16.0,次,[],WH-SX-2021-U21-P01;WH-SX-2021-U01-P01;WH-SX-2021-U02-P01;WH-SX-2021-U09-P01;WH-SX-2021-U13-P01,NO,seeded_random_fill
+HBR-061,TST-019,T1_single_hop,9次,9.0,次,[],WH-SX-2020-U02-P01;WH-SX-2020-U01-P01;WH-SX-2020-U07-P01;WH-SX-2020-U08-P01;WH-SX-2020-U08-P02,NO,seeded_random_fill
+HBR-062,TST-052,T1_single_hop,38500m³/s,38500.0,m³/s,[],WH-SX-2020-U08-P02,NO,seeded_random_fill
+HBR-063,TST-042,T1_single_hop,18期,18.0,期,[],WH-SX-2021-U32-P01,NO,seeded_random_fill
+HBR-064,TST-166,T3_multihop,710.48亿m³（2020年为5246.88亿m³，2021年为4536.4亿m³）,710.48,亿m³,[],WH-SX-2020-U07-P01;WH-SX-2021-U07-P01,YES,semantic_rerun_priority
+HBR-065,TST-245,T4_aggregation,682.54亿m³（2019年232.5 + 2020年229.24 + 2021年220.8）,682.54,亿m³,[],WH-SX-2019-U09-P01;WH-SX-2020-U09-P01;WH-SX-2021-U09-P01,NO,qc_changed_priority
+HBR-066,TST-036,T1_single_hop,28.57亿立方米,28.57,亿立方米,[],WH-TH-2024-U17-P06,NO,seeded_random_fill
+HBR-067,TST-137,T2_static,432.3亿立方米,432.3,亿立方米,[],WH-TH-2023-U16-P01,NO,seeded_random_fill
+HBR-068,TST-282,T4_aggregation,63130m³/s（26600 + 19800 + 10700 + 6030）,63130.0,m³/s,[],WH-SX-2019-U08-P03,YES,semantic_rerun_priority
+HBR-069,TST-368,T5_unanswerable,报告未记载：原文仅记载2020年三峡电站安全生产情况及未发生安全事故瞒报、谎报、迟报事件，未记载安全培训累计课时等微观管理指标，语料库中无答案。,,,[],WH-SX-2020-U14-P01,YES,semantic_rerun_priority
+HBR-070,TST-367,T5_unanswerable,报告未记载：太湖流域及东南诸河语料库仅收录2023-2024年数据，未收录2021年水库蓄水数据，故无答案。,,,[],,NO,seeded_random_fill
+HBR-071,TST-336,T5_unanswerable,报告未记载：太湖流域年报语料库仅收录2023年与2024年数据，未收录2025年数据，该年份超界且绝对无答案。,,,[],,NO,seeded_random_fill
+HBR-072,TST-211,T3_multihop,12540万t（2019年为6850万t，2020年为19390万t）,12540.0,万t,[],WH-SX-2019-U24-P01;WH-SX-2020-U25-P01,YES,semantic_rerun_priority
+HBR-073,TST-234,T3_multihop,0条（2019—2020年度岁修计划4条，2020—2021年度岁修计划4条）,0.0,条,[],WH-SX-2019-U15-P01;WH-SX-2020-U17-P01,YES,semantic_rerun_priority
+HBR-074,TST-178,T3_multihop,4010万t（2019年为0.094亿t即940万t，2020年为0.495亿t即4950万t）,4010.0,万t,[],WH-SX-2019-U24-P01;WH-SX-2020-U25-P01,YES,semantic_rerun_priority
+HBR-075,TST-009,T1_single_hop,170期,170.0,期,[],WH-TH-2024-U23-P01,NO,seeded_random_fill
+HBR-076,TST-138,T2_static,浙江省汛初为4月15日，汛末为10月16日。,,,[],WH-TH-2024-U17-P02;WH-TH-2023-U16-P01;WH-TH-2024-U16-P01;WH-TH-2024-U17-P01;WH-TH-2024-U17-P03,NO,seeded_random_fill
+HBR-077,TST-188,T3_multihop,1420万t（2019年为6850万t，2021年为8270万t）,1420.0,万t,[],WH-SX-2019-U24-P01;WH-SX-2021-U25-P01,YES,semantic_rerun_priority
+HBR-078,TST-302,T4_aggregation,93.18亿立方米（7.13 + 10.73 + 57.97 + 17.35）,93.18,亿立方米,[],WH-SX-2019-U10-P01,YES,semantic_rerun_priority
+HBR-079,TST-175,T3_multihop,4次（2019年为250次，2020年为254次）,4.0,次,[],WH-SX-2019-U30-P01;WH-SX-2020-U31-P01,YES,semantic_rerun_priority
+HBR-080,TST-063,T1_single_hop,48米/秒,48.0,米/秒,[],WH-TH-2024-U20-P03,NO,qc_changed_priority

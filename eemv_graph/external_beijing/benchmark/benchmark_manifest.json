@@ -1,0 +1,46 @@
+{
+  "benchmark_name": "HydroExt-Beijing-100",
+  "version": "1.1-audited",
+  "author_model": "glm-5.2",
+  "source_isolation": "Built strictly from external_beijing/corpus/passages.jsonl; zero access to EEMV graph/facts/OpenIE",
+  "total_count": 100,
+  "by_type": {
+    "T1_single_hop": 15,
+    "T2_static": 15,
+    "T3_multihop": 30,
+    "T4_aggregation": 30,
+    "T5_unanswerable": 10
+  },
+  "t3_breakdown": {
+    "prose": 14,
+    "table21": 4,
+    "table31": 12
+  },
+  "t4_breakdown": {
+    "cross_tbl_max": 3,
+    "cross_tbl_min": 4,
+    "cross_tbl_sum": 6,
+    "twoyr_sum": 7,
+    "single_max": 4,
+    "single_min": 3,
+    "single_sum": 3
+  },
+  "t4_multipassage_count": 20,
+  "t4_extrema_with_label_count": 14,
+  "t5_breakdown": {
+    "A_out_of_year_2019": 1,
+    "A_out_of_year_2020": 2,
+    "A_out_of_year_2021": 1,
+    "A_out_of_year_2025": 2,
+    "C_unrecorded_metric": 4
+  },
+  "raw_verified_pools": {
+    "T1": 44,
+    "T2": 19,
+    "T3": 42,
+    "T4": 35,
+    "T5": 27
+  },
+  "oracle_strict_v2_pass_rate": 1.0,
+  "sha256": "36d4aab8c29f55db418a9658fbd2670509bbe4c4a48247205b0a0087427bea8f"
+}

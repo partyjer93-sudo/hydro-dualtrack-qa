@@ -1,0 +1,98 @@
+{
+  "status": "COMPLETE_PI_CONFIRMED_SELECTION_READY",
+  "n_candidates": 4,
+  "source_A": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\t5_replacement_annotator_A\\annotator_A\\response_replacement_A.csv",
+  "source_A_sha256": "7e2d9e0c40ce78c43c47c3c8a3d15f7cace11710cb97ac7bf9a877985495c262",
+  "source_B": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\packages\\response_replacement_B_已标注.csv",
+  "source_B_sha256": "98a50745ca27df584da4f80fd5b7a46e26be3d1ab334c274de28fe43889663fb",
+  "raw_A_sha256": "7e2d9e0c40ce78c43c47c3c8a3d15f7cace11710cb97ac7bf9a877985495c262",
+  "raw_B_sha256": "98a50745ca27df584da4f80fd5b7a46e26be3d1ab334c274de28fe43889663fb",
+  "reviewer_A": "AI_ANNOTATOR_A",
+  "reviewer_B": "annotator_B",
+  "A_ai_label_present": true,
+  "B_ai_label_present": false,
+  "A_is_ai": false,
+  "B_is_ai": false,
+  "A_human_identity_confirmed_by_user": true,
+  "human_reviewer_count": 2,
+  "selected_qids_A": [
+    "TST-337",
+    "TST-342"
+  ],
+  "selected_qids_B": [
+    "TST-324",
+    "TST-329"
+  ],
+  "selection_overlap": [],
+  "valid_keep_qids_both": [
+    "TST-324",
+    "TST-329",
+    "TST-337",
+    "TST-342"
+  ],
+  "final_selected_qids": [
+    "TST-324",
+    "TST-329"
+  ],
+  "resolution": {
+    "method": "PI_CONFIRMED_B_SELECTION",
+    "confirmed_date": "2026-11-24",
+    "selected_qids": [
+      "TST-324",
+      "TST-329"
+    ],
+    "selection_disagreement_resolved": true,
+    "A_human_identity_confirmed_by_user": true,
+    "note": "The PI explicitly confirmed B's two selections; no two-reviewer consensus is claimed."
+  },
+  "raw_agreement": {
+    "question_clear": {
+      "n_agree": 4,
+      "n": 4,
+      "observed_agreement": 1.0
+    },
+    "answerable_from_evidence": {
+      "n_agree": 4,
+      "n": 4,
+      "observed_agreement": 1.0
+    },
+    "single_correct_answer": {
+      "n_agree": 0,
+      "n": 4,
+      "observed_agreement": 0.0
+    },
+    "units_caliber_consistent": {
+      "n_agree": 1,
+      "n": 4,
+      "observed_agreement": 0.25
+    },
+    "evidence_sufficient_for_abstention": {
+      "n_agree": 4,
+      "n": 4,
+      "observed_agreement": 1.0
+    },
+    "valid_unanswerable_test": {
+      "n_agree": 4,
+      "n": 4,
+      "observed_agreement": 1.0
+    },
+    "replacement_decision": {
+      "n_agree": 4,
+      "n": 4,
+      "observed_agreement": 1.0
+    },
+    "replacement_selection": {
+      "n_agree": 0,
+      "n": 4,
+      "observed_agreement": 0.0
+    },
+    "issue_category": {
+      "n_agree": 4,
+      "n": 4,
+      "observed_agreement": 1.0
+    }
+  },
+  "blockers": [],
+  "interpretation": "Both reviewers are human per the user's explicit identity confirmation. All four candidates are valid; the PI explicitly confirmed B's two selections to resolve the disagreement.",
+  "v3_applied": false
+}

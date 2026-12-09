@@ -1,0 +1,39 @@
+HydroMultiHop-500-v2 人工双盲复核材料（标注者版）
+
+一、独立性与盲法
+1. 仅使用本包中的 TASKS、EVIDENCE、CODEBOOK 和 instructions_ANNOTATOR.txt。
+2. 不要查看 ADMIN 目录、原题号、原题型、标准答案、QC 差异或其他标注者的结果。
+3. 两名标注者独立完成，不讨论单题判断；完成后分别提交 response CSV。
+4. 盲号 HBR-xxx 是两人对齐标记，不包含原始题号或题型信息。
+
+二、复核范围
+- 共 80 题。题目顺序已随机打乱。
+- 证据按 E01、E02 等编号，完整文本在 EVIDENCE 表。
+- 可答题提供 Benchmark 的黄金证据；拒答题提供负向证据与检索上下文。
+- 检索上下文不能证明整个语料中绝对不存在答案。若无法判断，请选择 UNCERTAIN/NO，并在 notes 说明。
+- 本样本为风险加强样本，不是按比例随机样本；不能据此直接估计全库错误率。
+
+三、逐题字段
+question_clear: YES/NO/UNCERTAIN。问题是否唯一、时间/对象/地点/指标清楚。
+answerable_from_evidence: YES/NO/UNCERTAIN。仅依据所给证据能否回答。
+single_correct_answer: YES/NO/UNCERTAIN。是否存在唯一正确答案，而非多个互斥口径。
+units_caliber_consistent: YES/NO/NA/UNCERTAIN。单位、量纲、时间口径、累计/增量、分段是否互斥且兼容；非数值题可填 NA。
+evidence_sufficient: YES/PARTIAL/NO。证据是否足以支持答案或支持“无法确定”的结论。
+proposed_answer: 若可答，写出完整答案；若不可答或不确定，写“无法确定”。
+proposed_unit: 数值答案必填；不可答或非数值题可留空。
+extremum_label: 若问最大/最小/最多/最少，写出获胜对象、年份、月份、时段、区域或分段；否则留空。
+evidence_passage_ids: 用分号分隔你实际依据的 passage_id；不可答时也可填写支持“无法确定”的上下文。
+benchmark_decision: PASS/REVISE/EXCLUDE。PASS=可直接使用；REVISE=可修正后使用；EXCLUDE=存在根本性问题。
+issue_category: 选一个最主要的问题；无问题填 NONE，次要问题写入 notes。
+notes: 写明计算、口径判断、冲突或不确定原因。所有计算题请保留关键算式。
+
+四、最值题示例
+问“哪个水库年初蓄水量最大”，答案不能只写数值和“蓄水量”，还应写获胜水库名称。
+问“新安江水库哪个时段蓄水量最大”，应写“汛末”等时段本身，而不是把“新安江水库汛末蓄水量”整体当标签。
+并列最值应列出全部并列对象。
+
+五、提交方式
+推荐直接填写 XLSX 的 TASKS 表，完成后将该表另存为 CSV UTF-8。
+也可以填写 response_template.csv。不要改动 blind_id、question、evidence_refs 三列。
+CSV 必须包含全部 80 行和完整列名。答案列不要以 = 开头。
+提交前检查：80 行均有 question_clear、answerable_from_evidence、single_correct_answer、units_caliber_consistent、evidence_sufficient、benchmark_decision、issue_category。

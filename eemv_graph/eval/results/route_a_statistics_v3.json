@@ -1,0 +1,431 @@
+{
+  "generated_date": "2026-11-24",
+  "benchmark": "test_400_v3.jsonl",
+  "metric": "Strict-Acc",
+  "paired_bootstrap": 5000,
+  "bootstrap_seed": 20261124,
+  "bootstrap_stratification": "question_type",
+  "mcnemar": "exact two-sided binomial on discordant pairs",
+  "overall_contrasts": {
+    "deepseek-v4.1-flash": {
+      "B4_LightRAG": {
+        "delta_acc": 0.24,
+        "ci95": [
+          0.195,
+          0.2875
+        ],
+        "n10_ours_only": 109,
+        "n01_base_only": 13,
+        "mcnemar_p": 0.0,
+        "cohens_g": 0.3934
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "delta_acc": 0.055,
+        "ci95": [
+          0.02,
+          0.0925
+        ],
+        "n10_ours_only": 41,
+        "n01_base_only": 19,
+        "mcnemar_p": 0.006218,
+        "cohens_g": 0.1833
+      },
+      "B6_EEMV_Baseline": {
+        "delta_acc": 0.2325,
+        "ci95": [
+          0.19,
+          0.275
+        ],
+        "n10_ours_only": 102,
+        "n01_base_only": 9,
+        "mcnemar_p": 0.0,
+        "cohens_g": 0.4189
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "delta_acc": 0.02,
+        "ci95": [
+          -0.005,
+          0.045
+        ],
+        "n10_ours_only": 18,
+        "n01_base_only": 10,
+        "mcnemar_p": 0.184933,
+        "cohens_g": 0.1429
+      },
+      "B7_vs_B5_graph_control": {
+        "delta_acc": 0.035,
+        "ci95": [
+          0.0,
+          0.0725
+        ],
+        "n10_ours_only": 35,
+        "n01_base_only": 21,
+        "mcnemar_p": 0.081427,
+        "cohens_g": 0.125,
+        "interpretation": "Descriptive graph-control contrast; B5 uses a different OpenIE graph, seed, and readout, so this is not a single-variable graph effect."
+      }
+    },
+    "qwen3.7-flash": {
+      "B4_LightRAG": {
+        "delta_acc": 0.235,
+        "ci95": [
+          0.1875,
+          0.2825
+        ],
+        "n10_ours_only": 110,
+        "n01_base_only": 16,
+        "mcnemar_p": 0.0,
+        "cohens_g": 0.373
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "delta_acc": 0.06,
+        "ci95": [
+          0.0225,
+          0.0975
+        ],
+        "n10_ours_only": 44,
+        "n01_base_only": 20,
+        "mcnemar_p": 0.00369,
+        "cohens_g": 0.1875
+      },
+      "B6_EEMV_Baseline": {
+        "delta_acc": 0.2275,
+        "ci95": [
+          0.18,
+          0.2725
+        ],
+        "n10_ours_only": 104,
+        "n01_base_only": 13,
+        "mcnemar_p": 0.0,
+        "cohens_g": 0.3889
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "delta_acc": 0.0225,
+        "ci95": [
+          -0.0075,
+          0.0525
+        ],
+        "n10_ours_only": 24,
+        "n01_base_only": 15,
+        "mcnemar_p": 0.199591,
+        "cohens_g": 0.1154
+      },
+      "B7_vs_B5_graph_control": {
+        "delta_acc": 0.0375,
+        "ci95": [
+          0.0025,
+          0.0725
+        ],
+        "n10_ours_only": 34,
+        "n01_base_only": 19,
+        "mcnemar_p": 0.053439,
+        "cohens_g": 0.1415,
+        "interpretation": "Descriptive graph-control contrast; B5 uses a different OpenIE graph, seed, and readout, so this is not a single-variable graph effect."
+      }
+    }
+  },
+  "subset_contrasts_vs_bm25_dense": {
+    "deepseek-v4.1-flash": {
+      "T1+T2_basic": {
+        "delta_acc": -0.0312,
+        "ci95": [
+          -0.075,
+          0.0063
+        ],
+        "n10_ours_only": 3,
+        "n01_base_only": 8,
+        "mcnemar_p": 0.226562,
+        "cohens_g": -0.2273,
+        "n": 160,
+        "question_types": [
+          "T1_single_hop",
+          "T2_static"
+        ],
+        "mcnemar_p_holm": 0.453124,
+        "significant_holm_0_05": false
+      },
+      "T3+T4_complex": {
+        "delta_acc": 0.0938,
+        "ci95": [
+          0.0437,
+          0.15
+        ],
+        "n10_ours_only": 18,
+        "n01_base_only": 3,
+        "mcnemar_p": 0.00149,
+        "cohens_g": 0.3571,
+        "n": 160,
+        "question_types": [
+          "T3_multihop",
+          "T4_aggregation"
+        ],
+        "mcnemar_p_holm": 0.00596,
+        "significant_holm_0_05": true
+      }
+    },
+    "qwen3.7-flash": {
+      "T1+T2_basic": {
+        "delta_acc": -0.0187,
+        "ci95": [
+          -0.0563,
+          0.0187
+        ],
+        "n10_ours_only": 3,
+        "n01_base_only": 6,
+        "mcnemar_p": 0.507812,
+        "cohens_g": -0.1667,
+        "n": 160,
+        "question_types": [
+          "T1_single_hop",
+          "T2_static"
+        ],
+        "mcnemar_p_holm": 0.507812,
+        "significant_holm_0_05": false
+      },
+      "T3+T4_complex": {
+        "delta_acc": 0.0938,
+        "ci95": [
+          0.0312,
+          0.1625
+        ],
+        "n10_ours_only": 22,
+        "n01_base_only": 7,
+        "mcnemar_p": 0.00813,
+        "cohens_g": 0.2586,
+        "n": 160,
+        "question_types": [
+          "T3_multihop",
+          "T4_aggregation"
+        ],
+        "mcnemar_p_holm": 0.02439,
+        "significant_holm_0_05": true
+      }
+    }
+  },
+  "holm_family": "four tests: DeepSeek/Qwen x T1+T2/T3+T4",
+  "per_type_ablations": {
+    "backbone": "deepseek-v4.1-flash",
+    "rows": [
+      {
+        "method": "Full_EEMV_HippoRAG",
+        "by_type": {
+          "T1_single_hop": {
+            "n": 80,
+            "n_correct": 77,
+            "strict_acc": 0.9625
+          },
+          "T2_static": {
+            "n": 80,
+            "n_correct": 74,
+            "strict_acc": 0.925
+          },
+          "T3_multihop": {
+            "n": 80,
+            "n_correct": 71,
+            "strict_acc": 0.8875
+          },
+          "T4_aggregation": {
+            "n": 80,
+            "n_correct": 73,
+            "strict_acc": 0.9125
+          },
+          "T5_unanswerable": {
+            "n": 80,
+            "n_correct": 67,
+            "strict_acc": 0.8375
+          }
+        }
+      },
+      {
+        "method": "wo_Passage_Nodes",
+        "by_type": {
+          "T1_single_hop": {
+            "n": 80,
+            "n_correct": 74,
+            "strict_acc": 0.925
+          },
+          "T2_static": {
+            "n": 80,
+            "n_correct": 51,
+            "strict_acc": 0.6375
+          },
+          "T3_multihop": {
+            "n": 80,
+            "n_correct": 56,
+            "strict_acc": 0.7
+          },
+          "T4_aggregation": {
+            "n": 80,
+            "n_correct": 40,
+            "strict_acc": 0.5
+          },
+          "T5_unanswerable": {
+            "n": 80,
+            "n_correct": 72,
+            "strict_acc": 0.9
+          }
+        },
+        "full_minus_variant_by_type": {
+          "T1_single_hop": 0.0375,
+          "T2_static": 0.2875,
+          "T3_multihop": 0.1875,
+          "T4_aggregation": 0.4125,
+          "T5_unanswerable": -0.0625
+        }
+      },
+      {
+        "method": "wo_Temporal_Weight",
+        "by_type": {
+          "T1_single_hop": {
+            "n": 80,
+            "n_correct": 78,
+            "strict_acc": 0.975
+          },
+          "T2_static": {
+            "n": 80,
+            "n_correct": 74,
+            "strict_acc": 0.925
+          },
+          "T3_multihop": {
+            "n": 80,
+            "n_correct": 71,
+            "strict_acc": 0.8875
+          },
+          "T4_aggregation": {
+            "n": 80,
+            "n_correct": 72,
+            "strict_acc": 0.9
+          },
+          "T5_unanswerable": {
+            "n": 80,
+            "n_correct": 72,
+            "strict_acc": 0.9
+          }
+        },
+        "full_minus_variant_by_type": {
+          "T1_single_hop": -0.0125,
+          "T2_static": 0.0,
+          "T3_multihop": 0.0,
+          "T4_aggregation": 0.0125,
+          "T5_unanswerable": -0.0625
+        }
+      },
+      {
+        "method": "wo_Atomic_Closure_Guard_Kept",
+        "by_type": {
+          "T1_single_hop": {
+            "n": 80,
+            "n_correct": 77,
+            "strict_acc": 0.9625
+          },
+          "T2_static": {
+            "n": 80,
+            "n_correct": 73,
+            "strict_acc": 0.9125
+          },
+          "T3_multihop": {
+            "n": 80,
+            "n_correct": 71,
+            "strict_acc": 0.8875
+          },
+          "T4_aggregation": {
+            "n": 80,
+            "n_correct": 73,
+            "strict_acc": 0.9125
+          },
+          "T5_unanswerable": {
+            "n": 80,
+            "n_correct": 67,
+            "strict_acc": 0.8375
+          }
+        },
+        "full_minus_variant_by_type": {
+          "T1_single_hop": 0.0,
+          "T2_static": 0.0125,
+          "T3_multihop": 0.0,
+          "T4_aggregation": 0.0,
+          "T5_unanswerable": 0.0
+        }
+      },
+      {
+        "method": "wo_Aggregation_Guard",
+        "by_type": {
+          "T1_single_hop": {
+            "n": 80,
+            "n_correct": 77,
+            "strict_acc": 0.9625
+          },
+          "T2_static": {
+            "n": 80,
+            "n_correct": 74,
+            "strict_acc": 0.925
+          },
+          "T3_multihop": {
+            "n": 80,
+            "n_correct": 71,
+            "strict_acc": 0.8875
+          },
+          "T4_aggregation": {
+            "n": 80,
+            "n_correct": 73,
+            "strict_acc": 0.9125
+          },
+          "T5_unanswerable": {
+            "n": 80,
+            "n_correct": 66,
+            "strict_acc": 0.825
+          }
+        },
+        "full_minus_variant_by_type": {
+          "T1_single_hop": 0.0,
+          "T2_static": 0.0,
+          "T3_multihop": 0.0,
+          "T4_aggregation": 0.0,
+          "T5_unanswerable": 0.0125
+        }
+      },
+      {
+        "method": "wo_Synonym_and_Weak",
+        "by_type": {
+          "T1_single_hop": {
+            "n": 80,
+            "n_correct": 77,
+            "strict_acc": 0.9625
+          },
+          "T2_static": {
+            "n": 80,
+            "n_correct": 76,
+            "strict_acc": 0.95
+          },
+          "T3_multihop": {
+            "n": 80,
+            "n_correct": 71,
+            "strict_acc": 0.8875
+          },
+          "T4_aggregation": {
+            "n": 80,
+            "n_correct": 75,
+            "strict_acc": 0.9375
+          },
+          "T5_unanswerable": {
+            "n": 80,
+            "n_correct": 68,
+            "strict_acc": 0.85
+          }
+        },
+        "full_minus_variant_by_type": {
+          "T1_single_hop": 0.0,
+          "T2_static": -0.025,
+          "T3_multihop": 0.0,
+          "T4_aggregation": -0.025,
+          "T5_unanswerable": -0.0125
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Overall B4/B5/B6/B7 contrasts are unadjusted for multiplicity.",
+    "Subset analyses are prespecified by task family, but Holm correction covers only the four stated B3 subset tests.",
+    "Bootstrap questions are the resampling unit; no document-level clustering adjustment is applied."
+  ]
+}

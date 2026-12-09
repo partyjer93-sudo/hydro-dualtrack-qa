@@ -1,0 +1,537 @@
+{
+  "generated_date": "2026-11-24",
+  "status": "HUMAN_REVIEW_COMPLETE_V3_FROZEN",
+  "human_blind_review_completed": true,
+  "adjudication_completed": true,
+  "annotator_count": 2,
+  "n_items": 80,
+  "sample_design": "risk_enriched_not_prevalence_sample",
+  "structural_validation": {
+    "status": "PASS",
+    "expected_n": 80,
+    "annotator_A": {
+      "label": "annotator_A",
+      "status": "PASS",
+      "n_rows": 80,
+      "missing_columns": [],
+      "duplicate_blind_ids": [],
+      "missing_blind_ids": [],
+      "extra_blind_ids": [],
+      "missing_values": {
+        "question_clear": [],
+        "answerable_from_evidence": [],
+        "single_correct_answer": [],
+        "units_caliber_consistent": [],
+        "evidence_sufficient": [],
+        "benchmark_decision": [],
+        "issue_category": [],
+        "proposed_answer": [],
+        "evidence_passage_ids": []
+      },
+      "invalid_values": {},
+      "warnings": []
+    },
+    "annotator_B": {
+      "label": "annotator_B",
+      "status": "PASS",
+      "n_rows": 80,
+      "missing_columns": [],
+      "duplicate_blind_ids": [],
+      "missing_blind_ids": [],
+      "extra_blind_ids": [],
+      "missing_values": {
+        "question_clear": [],
+        "answerable_from_evidence": [],
+        "single_correct_answer": [],
+        "units_caliber_consistent": [],
+        "evidence_sufficient": [],
+        "benchmark_decision": [],
+        "issue_category": [],
+        "proposed_answer": [],
+        "evidence_passage_ids": []
+      },
+      "invalid_values": {},
+      "warnings": []
+    },
+    "note": "PASS means structural completeness only; it is not a human-validity or agreement threshold."
+  },
+  "normalization": {
+    "status": "PASS",
+    "normalization": [
+      {
+        "file": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\packages\\response_annotator_A_已标注.csv",
+        "sha256": "27588961a7192d282a82b69b96164a1e0939ef6acef9ef2341fdfa2c5da672af",
+        "change": "empty first header -> blind_id",
+        "data_rows_changed": 0
+      }
+    ],
+    "B_copy": {
+      "file": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\annotator_B\\response_annotator_B.csv",
+      "sha256": "6cf4c15e6f8c97396ba8cac6358bb8ff056fef25ab0be7e2ac2affd4f15de44b",
+      "change": "none"
+    }
+  },
+  "kappa": {
+    "bootstrap": 5000,
+    "seed": 20261124,
+    "fields": [
+      {
+        "field": "question_clear",
+        "n": 80,
+        "observed_agreement": 0.925,
+        "expected_agreement": 0.914062,
+        "cohen_kappa": 0.127273,
+        "ci95": [
+          -0.01983,
+          0.327731
+        ],
+        "annotator_a_counts": {
+          "NO": 0,
+          "UNCERTAIN": 2,
+          "YES": 78
+        },
+        "annotator_b_counts": {
+          "NO": 5,
+          "UNCERTAIN": 0,
+          "YES": 75
+        }
+      },
+      {
+        "field": "answerable_from_evidence",
+        "n": 80,
+        "observed_agreement": 0.9875,
+        "expected_agreement": 0.5975,
+        "cohen_kappa": 0.968944,
+        "ci95": [
+          0.89704,
+          1.0
+        ],
+        "annotator_a_counts": {
+          "NO": 20,
+          "UNCERTAIN": 1,
+          "YES": 59
+        },
+        "annotator_b_counts": {
+          "NO": 20,
+          "UNCERTAIN": 2,
+          "YES": 58
+        }
+      },
+      {
+        "field": "single_correct_answer",
+        "n": 80,
+        "observed_agreement": 0.875,
+        "expected_agreement": 0.549219,
+        "cohen_kappa": 0.722704,
+        "ci95": [
+          0.596215,
+          0.847909
+        ],
+        "annotator_a_counts": {
+          "NO": 6,
+          "UNCERTAIN": 17,
+          "YES": 57
+        },
+        "annotator_b_counts": {
+          "NO": 15,
+          "UNCERTAIN": 7,
+          "YES": 58
+        }
+      },
+      {
+        "field": "units_caliber_consistent",
+        "n": 80,
+        "observed_agreement": 0.7625,
+        "expected_agreement": 0.487187,
+        "cohen_kappa": 0.536868,
+        "ci95": [
+          0.367915,
+          0.693487
+        ],
+        "annotator_a_counts": {
+          "NA": 13,
+          "NO": 1,
+          "UNCERTAIN": 18,
+          "YES": 48
+        },
+        "annotator_b_counts": {
+          "NA": 4,
+          "NO": 6,
+          "UNCERTAIN": 10,
+          "YES": 60
+        }
+      },
+      {
+        "field": "evidence_sufficient",
+        "n": 80,
+        "observed_agreement": 0.925,
+        "expected_agreement": 0.576563,
+        "cohen_kappa": 0.822878,
+        "ci95": [
+          0.691781,
+          0.940097
+        ],
+        "annotator_a_counts": {
+          "NO": 20,
+          "PARTIAL": 1,
+          "YES": 59
+        },
+        "annotator_b_counts": {
+          "NO": 16,
+          "PARTIAL": 7,
+          "YES": 57
+        }
+      },
+      {
+        "field": "benchmark_decision",
+        "n": 80,
+        "observed_agreement": 0.75,
+        "expected_agreement": 0.519687,
+        "cohen_kappa": 0.479506,
+        "ci95": [
+          0.356568,
+          0.60368
+        ],
+        "annotator_a_counts": {
+          "EXCLUDE": 5,
+          "PASS": 56,
+          "REVISE": 19
+        },
+        "annotator_b_counts": {
+          "EXCLUDE": 19,
+          "PASS": 56,
+          "REVISE": 5
+        }
+      },
+      {
+        "field": "issue_category",
+        "n": 80,
+        "observed_agreement": 0.7875,
+        "expected_agreement": 0.517344,
+        "cohen_kappa": 0.559728,
+        "ci95": [
+          0.430236,
+          0.699812
+        ],
+        "annotator_a_counts": {
+          "AMBIGUOUS_QUESTION": 1,
+          "MISSING_EVIDENCE": 13,
+          "NONE": 56,
+          "SOURCE_CONFLICT": 1,
+          "UNANSWERABLE_MISLABELED": 0,
+          "UNIT_CALIBER": 2,
+          "WRONG_ANSWER": 7
+        },
+        "annotator_b_counts": {
+          "AMBIGUOUS_QUESTION": 2,
+          "MISSING_EVIDENCE": 13,
+          "NONE": 56,
+          "SOURCE_CONFLICT": 2,
+          "UNANSWERABLE_MISLABELED": 6,
+          "UNIT_CALIBER": 1,
+          "WRONG_ANSWER": 0
+        }
+      }
+    ]
+  },
+  "n_disagreement_items": 34,
+  "n_high_priority_disagreements": 22,
+  "decision_counts": {
+    "annotator_A": {
+      "PASS": 56,
+      "EXCLUDE": 5,
+      "REVISE": 19
+    },
+    "annotator_B": {
+      "PASS": 56,
+      "REVISE": 5,
+      "EXCLUDE": 19
+    },
+    "pairs": {
+      "EXCLUDE|EXCLUDE": 4,
+      "EXCLUDE|REVISE": 1,
+      "PASS|PASS": 54,
+      "PASS|REVISE": 2,
+      "REVISE|EXCLUDE": 15,
+      "REVISE|PASS": 2,
+      "REVISE|REVISE": 2
+    }
+  },
+  "answerability_reference_comparison": {
+    "n": 80,
+    "A_exact_label_agreement": 0.9875,
+    "B_exact_label_agreement": 0.975,
+    "caveat": "UNCERTAIN counts as disagreement. T5 evidence packets may contain retrieval context only; disagreement flags a review candidate, not a proven benchmark error."
+  },
+  "answerability_reference_mismatches": [
+    {
+      "blind_id": "HBR-041",
+      "qid": "TST-300",
+      "question_type": "T4_aggregation",
+      "benchmark_expected_answerable": "YES",
+      "A_answerable": "UNCERTAIN",
+      "B_answerable": "UNCERTAIN",
+      "A_matches_benchmark_label": "0",
+      "B_matches_benchmark_label": "0"
+    },
+    {
+      "blind_id": "HBR-064",
+      "qid": "TST-166",
+      "question_type": "T3_multihop",
+      "benchmark_expected_answerable": "YES",
+      "A_answerable": "YES",
+      "B_answerable": "UNCERTAIN",
+      "A_matches_benchmark_label": "1",
+      "B_matches_benchmark_label": "0"
+    }
+  ],
+  "interpretation": "Answerability and evidence sufficiency show high agreement. Question-clarity kappa is low in a highly prevalent YES category, and benchmark-use decisions show only moderate agreement; 34 items require independent adjudication before human certification.",
+  "limitations": [
+    "Risk-enriched sample; agreement statistics do not estimate full-Test-400 error prevalence.",
+    "Cohen kappa is inter-annotator agreement, not benchmark accuracy or model performance.",
+    "No post-hoc consensus labels have been substituted for the independent annotations.",
+    "Two date questions triggered an initial numeric-unit warning; the validator was corrected to exclude Chinese calendar dates and the final report has no warnings."
+  ],
+  "go_no_go": {
+    "report_human_kappa_adjudication_and_t5_clarification": "GO",
+    "certify_current_benchmark_v2": "NO-GO; superseded by frozen v3",
+    "apply_v3_patches": "DONE",
+    "freeze_benchmark_v3": "GO; frozen and validated",
+    "rerun_affected_experiments": "GO; 12 affected Test records require rerun"
+  },
+  "files": {
+    "kappa_by_field": "admin/completed/results/kappa_by_field.json",
+    "completion_report": "admin/completed/results/completion_report.json",
+    "disagreements": "admin/completed/results/disagreements.csv",
+    "adjudication_blind": "admin/adjudication/adjudication_blind.csv",
+    "adjudication_admin_comparison": "admin/adjudication/adjudication_admin_comparison.csv",
+    "human_adjudicated_final": "admin/completed/results/human_adjudicated_final.csv",
+    "three_way_comparison": "admin/completed/results/adjudication_three_way_comparison.csv",
+    "benchmark_v3_candidate_actions": "admin/completed/results/benchmark_v3_candidate_actions.csv",
+    "t5_clarification_blind": "admin/t5_clarification/t5_clarification_blind.csv",
+    "t5_clarification_admin_comparison": "admin/t5_clarification/t5_clarification_ADMIN_comparison.csv",
+    "benchmark_v3_patch_candidates": "admin/completed/results/benchmark_v3_patch_candidates.json",
+    "benchmark_v3_replacement_shortlist": "admin/completed/results/benchmark_v3_replacement_shortlist.json",
+    "t5_replacement_blind": "admin/t5_replacements/t5_replacement_blind.csv",
+    "t5_replacement_admin_mapping": "admin/t5_replacements/t5_replacement_mapping_ADMIN.csv",
+    "t5_replacement_comparison": "admin/t5_replacements/completed/replacement_comparison.csv",
+    "t5_replacement_review_audit": "admin/t5_replacements/completed/replacement_review_audit.json",
+    "benchmark_v3_manifest": "benchmark/benchmark_manifest_v3.json",
+    "benchmark_v3_validation": "benchmark/benchmark_validation_v3.json",
+    "benchmark_v3_diff": "benchmark/benchmark_qc_diff_v3.json",
+    "benchmark_v3_replacement_selection": "benchmark/benchmark_v3_replacement_selection.json"
+  },
+  "adjudicator_id": [
+    "ADJ-01"
+  ],
+  "adjudication_n": 34,
+  "adjudication_date": [
+    "2026-11-24"
+  ],
+  "adjudication_raw_taxonomy": {
+    "decisions": [
+      "DROP",
+      "KEEP",
+      "REVISE"
+    ],
+    "issues": [
+      "AMBIGUOUS_CALIBER",
+      "CALIBER_MISMATCH",
+      "EXTREMUM_TIE_LEAKAGE",
+      "FALSE_PREMISE",
+      "MISSING_YEAR_SCOPE",
+      "NONE",
+      "OUT_OF_CORPUS_YEAR",
+      "PROMPT_ANSWER_LEAKAGE",
+      "SOURCE_VALUE_CONFLICT",
+      "UNANSWERABLE_MISSING_INFO",
+      "YEAR_TYPO_SELF_CONTRADICTION"
+    ]
+  },
+  "adjudication_normalization": {
+    "decisions": {
+      "KEEP": "PASS",
+      "REVISE": "REVISE",
+      "DROP": "EXCLUDE"
+    },
+    "issues": {
+      "NONE": "NONE",
+      "FALSE_PREMISE": "WRONG_ANSWER",
+      "UNANSWERABLE_MISSING_INFO": "MISSING_EVIDENCE",
+      "OUT_OF_CORPUS_YEAR": "MISSING_EVIDENCE",
+      "CALIBER_MISMATCH": "UNIT_CALIBER",
+      "AMBIGUOUS_CALIBER": "UNIT_CALIBER",
+      "MISSING_YEAR_SCOPE": "AMBIGUOUS_QUESTION",
+      "EXTREMUM_TIE_LEAKAGE": "OTHER",
+      "PROMPT_ANSWER_LEAKAGE": "OTHER",
+      "SOURCE_VALUE_CONFLICT": "SOURCE_CONFLICT",
+      "YEAR_TYPO_SELF_CONTRADICTION": "AMBIGUOUS_QUESTION"
+    }
+  },
+  "adjudication_agreement_on_disagreement_set": {
+    "question_clear": {
+      "adjudicator_vs_A": 0.8529,
+      "adjudicator_vs_B": 0.7941,
+      "unanimous_three": 0.7353
+    },
+    "answerable_from_evidence": {
+      "adjudicator_vs_A": 0.9706,
+      "adjudicator_vs_B": 0.9412,
+      "unanimous_three": 0.9412
+    },
+    "single_correct_answer": {
+      "adjudicator_vs_A": 0.5,
+      "adjudicator_vs_B": 0.7647,
+      "unanimous_three": 0.5
+    },
+    "units_caliber_consistent": {
+      "adjudicator_vs_A": 0.5,
+      "adjudicator_vs_B": 0.6471,
+      "unanimous_three": 0.3529
+    },
+    "evidence_sufficient": {
+      "adjudicator_vs_A": 0.9706,
+      "adjudicator_vs_B": 0.7941,
+      "unanimous_three": 0.7941
+    },
+    "benchmark_decision": {
+      "adjudicator_vs_A": 0.4706,
+      "adjudicator_vs_B": 0.7647,
+      "unanimous_three": 0.3235
+    },
+    "issue_category": {
+      "adjudicator_vs_A": 0.6765,
+      "adjudicator_vs_B": 0.5588,
+      "unanimous_three": 0.3824
+    }
+  },
+  "final_human_decision_counts": {
+    "PASS": 70,
+    "EXCLUDE": 2,
+    "REVISE": 8
+  },
+  "proposed_v3_action_counts": {
+    "KEEP": 70,
+    "DROP_AND_REPLACE": 2,
+    "REVISE": 8
+  },
+  "answerability_conflicts_n": 0,
+  "answerability_conflicts": [],
+  "t5_clarification_completed": true,
+  "t5_clarification_n": 20,
+  "t5_raw_adjudication_pattern": {
+    "decisions": {
+      "EXCLUDE": 19,
+      "REVISE": 1
+    },
+    "issues": {
+      "WRONG_ANSWER": 1,
+      "MISSING_EVIDENCE": 18,
+      "AMBIGUOUS_QUESTION": 1
+    },
+    "interpretation": "All sampled T5 items were marked DROP/REVISE, mostly because the requested information is absent. That is expected for an unanswerable class and cannot justify deletion without a clarified rubric."
+  },
+  "non_t5_final_decisions": {
+    "PASS": 52,
+    "REVISE": 8
+  },
+  "proposed_v3_action_counts_provisional": null,
+  "t5_clarification_decisions": {
+    "DROP": 2,
+    "KEEP": 18
+  },
+  "t5_replacement_review": {
+    "status": "COMPLETE_RECOVERED_CACHE_SELECTION_READY",
+    "n_candidates": 4,
+    "n_required": 2,
+    "annotator_count_required": 2,
+    "blind_packet": "admin/t5_replacements/t5_replacement_packet.html",
+    "response_A": "admin/t5_replacements/response_replacement_A.csv",
+    "response_B": "admin/t5_replacements/response_replacement_B.csv",
+    "admin_mapping": "admin/t5_replacements/t5_replacement_mapping_ADMIN.csv",
+    "material_audit": "admin/t5_replacements/material_audit.json",
+    "completed": true,
+    "submitted_A": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\t5_replacement_annotator_A\\annotator_A\\response_replacement_A.csv",
+    "submitted_B": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\packages\\response_replacement_B_已标注.csv",
+    "reviewer_A": "AI_ANNOTATOR_A",
+    "reviewer_B": "annotator_B",
+    "human_reviewer_count": 2,
+    "selected_qids_A": [
+      "TST-337",
+      "TST-342"
+    ],
+    "selected_qids_B": [
+      "TST-324",
+      "TST-329"
+    ],
+    "selection_overlap": [],
+    "valid_keep_qids_both": [
+      "TST-324",
+      "TST-329",
+      "TST-337",
+      "TST-342"
+    ],
+    "final_selected_qids": [
+      "TST-401",
+      "TST-402"
+    ],
+    "blockers": [],
+    "comparison": "admin/t5_replacements/completed/replacement_comparison.csv",
+    "audit": "admin/t5_replacements/completed/replacement_review_audit.json",
+    "required_next_action": "Rerun the 12 affected Test records after v3 semantic freeze.",
+    "A_human_identity_confirmed_by_user": true,
+    "resolution": {
+      "method": "PI_CONFIRMED_B_SELECTION",
+      "confirmed_date": "2026-11-24",
+      "selected_qids": [
+        "TST-324",
+        "TST-329"
+      ],
+      "selection_disagreement_resolved": true,
+      "A_human_identity_confirmed_by_user": true,
+      "note": "The PI explicitly confirmed B's two selections; no two-reviewer consensus is claimed."
+    },
+    "selection_method": "PI_DIRECT_CONFIRMATION_FROM_ZERO_API_CACHE_RECOVERY",
+    "previous_shortlist_superseded": true,
+    "previous_shortlist_reason": "TST-324 and TST-329 already existed in Test-400 v2."
+  },
+  "benchmark_v3": {
+    "frozen": true,
+    "manifest": "benchmark/benchmark_manifest_v3.json",
+    "validation": "benchmark/benchmark_validation_v3.json",
+    "diff": "benchmark/benchmark_qc_diff_v3.json",
+    "replacement_selection": "benchmark/benchmark_v3_replacement_selection.json",
+    "revision_qids": [
+      "TST-158",
+      "TST-166",
+      "TST-208",
+      "TST-242",
+      "TST-243",
+      "TST-300",
+      "TST-301",
+      "TST-318"
+    ],
+    "removed_qids": [
+      "TST-336",
+      "TST-352"
+    ],
+    "replacement_qids": [
+      "TST-401",
+      "TST-402"
+    ],
+    "affected_qids": [
+      "TST-158",
+      "TST-166",
+      "TST-208",
+      "TST-242",
+      "TST-243",
+      "TST-300",
+      "TST-301",
+      "TST-318",
+      "TST-336",
+      "TST-352",
+      "TST-401",
+      "TST-402"
+    ]
+  }
+}

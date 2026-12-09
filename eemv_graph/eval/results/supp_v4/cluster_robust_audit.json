@@ -1,0 +1,543 @@
+{
+  "human_200": {
+    "n_facts": 200,
+    "n_passages": 10,
+    "is_table_row_count": 0,
+    "facts_per_passage": {
+      "WH-SX-2019-U30-P01": 10,
+      "WH-SX-2019-U26-P02": 13,
+      "WH-SX-2020-U18-P01": 20,
+      "WH-SX-2020-U02-P01": 13,
+      "WH-SX-2021-U09-P01": 17,
+      "WH-SX-2021-U23-P01": 12,
+      "WH-TH-2023-U08-P01": 21,
+      "WH-TH-2023-U05-P01": 42,
+      "WH-TH-2024-U07-P01": 23,
+      "WH-TH-2024-U14-P01": 29
+    },
+    "dims": {
+      "entity": {
+        "n_items": 200,
+        "n_clusters": 10,
+        "delta": -0.005,
+        "cluster_ci95": [
+          -0.1903,
+          0.2557
+        ],
+        "share_boot_le_0": 0.5078,
+        "item_ci95": [
+          -0.07,
+          0.065
+        ],
+        "per_passage_delta": {
+          "WH-SX-2019-U26-P02": 1.0,
+          "WH-SX-2019-U30-P01": 0.0,
+          "WH-SX-2020-U02-P01": 0.3846,
+          "WH-SX-2020-U18-P01": -0.1,
+          "WH-SX-2021-U09-P01": 0.1176,
+          "WH-SX-2021-U23-P01": -0.0833,
+          "WH-TH-2023-U05-P01": -0.4048,
+          "WH-TH-2023-U08-P01": 0.0952,
+          "WH-TH-2024-U07-P01": -0.1304,
+          "WH-TH-2024-U14-P01": 0.0
+        },
+        "passage_sign_test": {
+          "pos": 4,
+          "neg": 4,
+          "ties": 2,
+          "p": 1.0
+        },
+        "leave_one_passage_out_range": [
+          -0.0749,
+          0.1013
+        ]
+      },
+      "time": {
+        "n_items": 200,
+        "n_clusters": 10,
+        "delta": 0.335,
+        "cluster_ci95": [
+          0.0677,
+          0.5764
+        ],
+        "share_boot_le_0": 0.0084,
+        "item_ci95": [
+          0.25,
+          0.42
+        ],
+        "per_passage_delta": {
+          "WH-SX-2019-U26-P02": 0.0,
+          "WH-SX-2019-U30-P01": 1.0,
+          "WH-SX-2020-U02-P01": 1.0,
+          "WH-SX-2020-U18-P01": 0.4,
+          "WH-SX-2021-U09-P01": 0.7647,
+          "WH-SX-2021-U23-P01": -0.8333,
+          "WH-TH-2023-U05-P01": 0.619,
+          "WH-TH-2023-U08-P01": 0.0476,
+          "WH-TH-2024-U07-P01": 0.2609,
+          "WH-TH-2024-U14-P01": 0.0
+        },
+        "passage_sign_test": {
+          "pos": 7,
+          "neg": 1,
+          "ties": 2,
+          "p": 0.070312
+        },
+        "leave_one_passage_out_range": [
+          0.2595,
+          0.4096
+        ]
+      },
+      "caliber": {
+        "n_items": 200,
+        "n_clusters": 10,
+        "delta": -0.14,
+        "cluster_ci95": [
+          -0.2976,
+          0.026
+        ],
+        "share_boot_le_0": 0.9464,
+        "item_ci95": [
+          -0.205,
+          -0.08
+        ],
+        "per_passage_delta": {
+          "WH-SX-2019-U26-P02": 0.0,
+          "WH-SX-2019-U30-P01": 0.0,
+          "WH-SX-2020-U02-P01": 0.1538,
+          "WH-SX-2020-U18-P01": -0.1,
+          "WH-SX-2021-U09-P01": 0.2353,
+          "WH-SX-2021-U23-P01": -0.8333,
+          "WH-TH-2023-U05-P01": -0.4048,
+          "WH-TH-2023-U08-P01": 0.0,
+          "WH-TH-2024-U07-P01": -0.2174,
+          "WH-TH-2024-U14-P01": 0.0
+        },
+        "passage_sign_test": {
+          "pos": 2,
+          "neg": 4,
+          "ties": 4,
+          "p": 0.6875
+        },
+        "leave_one_passage_out_range": [
+          -0.1749,
+          -0.0696
+        ]
+      },
+      "val_unit": {
+        "n_items": 200,
+        "n_clusters": 10,
+        "delta": -0.145,
+        "cluster_ci95": [
+          -0.2949,
+          0.0123
+        ],
+        "share_boot_le_0": 0.9634,
+        "item_ci95": [
+          -0.205,
+          -0.085
+        ],
+        "per_passage_delta": {
+          "WH-SX-2019-U26-P02": 0.0,
+          "WH-SX-2019-U30-P01": 0.0,
+          "WH-SX-2020-U02-P01": 0.1538,
+          "WH-SX-2020-U18-P01": -0.1,
+          "WH-SX-2021-U09-P01": 0.1765,
+          "WH-SX-2021-U23-P01": -0.8333,
+          "WH-TH-2023-U05-P01": -0.381,
+          "WH-TH-2023-U08-P01": 0.0,
+          "WH-TH-2024-U07-P01": -0.2609,
+          "WH-TH-2024-U14-P01": 0.0
+        },
+        "passage_sign_test": {
+          "pos": 2,
+          "neg": 4,
+          "ties": 4,
+          "p": 0.6875
+        },
+        "leave_one_passage_out_range": [
+          -0.1749,
+          -0.0823
+        ]
+      },
+      "complete": {
+        "n_items": 200,
+        "n_clusters": 10,
+        "delta": 0.46,
+        "cluster_ci95": [
+          0.2486,
+          0.6824
+        ],
+        "share_boot_le_0": 0.0,
+        "item_ci95": [
+          0.385,
+          0.535
+        ],
+        "per_passage_delta": {
+          "WH-SX-2019-U26-P02": 1.0,
+          "WH-SX-2019-U30-P01": 1.0,
+          "WH-SX-2020-U02-P01": 1.0,
+          "WH-SX-2020-U18-P01": 0.4,
+          "WH-SX-2021-U09-P01": 0.7647,
+          "WH-SX-2021-U23-P01": -0.0833,
+          "WH-TH-2023-U05-P01": 0.5952,
+          "WH-TH-2023-U08-P01": 0.0952,
+          "WH-TH-2024-U07-P01": 0.3913,
+          "WH-TH-2024-U14-P01": 0.0
+        },
+        "passage_sign_test": {
+          "pos": 8,
+          "neg": 1,
+          "ties": 1,
+          "p": 0.039062
+        },
+        "leave_one_passage_out_range": [
+          0.4225,
+          0.538
+        ]
+      }
+    }
+  },
+  "test400_passage_cluster": {
+    "deepseek-v4.1-flash": {
+      "Ours_EEMV_HippoRAG__vs__B3_Hybrid_BM25_Dense__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.0938,
+        "cluster_ci95": [
+          0.0345,
+          0.1572
+        ],
+        "share_boot_le_0": 0.0014,
+        "item_ci95": [
+          0.0375,
+          0.15
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__B3_Hybrid_BM25_Dense__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0312,
+        "cluster_ci95": [
+          -0.0034,
+          0.069
+        ],
+        "share_boot_le_0": 0.0554,
+        "item_ci95": [
+          -0.0031,
+          0.0656
+        ]
+      },
+      "B8_Flat_BM25_Dense_EEMV__vs__B3_Hybrid_BM25_Dense__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.1062,
+        "cluster_ci95": [
+          0.042,
+          0.1722
+        ],
+        "share_boot_le_0": 0.0006,
+        "item_ci95": [
+          0.0437,
+          0.1625
+        ]
+      },
+      "B8_Flat_BM25_Dense_EEMV__vs__B3_Hybrid_BM25_Dense__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0563,
+        "cluster_ci95": [
+          0.0199,
+          0.0942
+        ],
+        "share_boot_le_0": 0.001,
+        "item_ci95": [
+          0.0219,
+          0.0906
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__B8_Flat_BM25_Dense_EEMV__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": -0.0125,
+        "cluster_ci95": [
+          -0.0482,
+          0.0229
+        ],
+        "share_boot_le_0": 0.8136,
+        "item_ci95": [
+          -0.05,
+          0.0187
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__B8_Flat_BM25_Dense_EEMV__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": -0.025,
+        "cluster_ci95": [
+          -0.0499,
+          -0.0028
+        ],
+        "share_boot_le_0": 0.9874,
+        "item_ci95": [
+          -0.05,
+          0.0
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__F2x2_C_TMPPR_PassagesOnly__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.0625,
+        "cluster_ci95": [
+          0.0179,
+          0.1111
+        ],
+        "share_boot_le_0": 0.0024,
+        "item_ci95": [
+          0.0187,
+          0.1125
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__F2x2_C_TMPPR_PassagesOnly__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0187,
+        "cluster_ci95": [
+          -0.0065,
+          0.0457
+        ],
+        "share_boot_le_0": 0.101,
+        "item_ci95": [
+          -0.0094,
+          0.0469
+        ]
+      },
+      "F2x2_B_VanillaPPR_Inject__vs__B7_EEMV_Vanilla_PPR__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.025,
+        "cluster_ci95": [
+          -0.0307,
+          0.0795
+        ],
+        "share_boot_le_0": 0.2258,
+        "item_ci95": [
+          -0.0312,
+          0.0752
+        ]
+      },
+      "F2x2_B_VanillaPPR_Inject__vs__B7_EEMV_Vanilla_PPR__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": -0.0031,
+        "cluster_ci95": [
+          -0.034,
+          0.0288
+        ],
+        "share_boot_le_0": 0.6084,
+        "item_ci95": [
+          -0.0375,
+          0.0312
+        ]
+      },
+      "Router_3Branch_AutoBeta0__vs__B3_Hybrid_BM25_Dense__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.0938,
+        "cluster_ci95": [
+          0.0345,
+          0.1572
+        ],
+        "share_boot_le_0": 0.0014,
+        "item_ci95": [
+          0.0375,
+          0.15
+        ]
+      },
+      "Router_3Branch_AutoBeta0__vs__B3_Hybrid_BM25_Dense__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0469,
+        "cluster_ci95": [
+          0.0152,
+          0.082
+        ],
+        "share_boot_le_0": 0.0018,
+        "item_ci95": [
+          0.0187,
+          0.0781
+        ]
+      }
+    },
+    "qwen3.7-flash": {
+      "Ours_EEMV_HippoRAG__vs__B3_Hybrid_BM25_Dense__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.0938,
+        "cluster_ci95": [
+          0.0282,
+          0.1646
+        ],
+        "share_boot_le_0": 0.0028,
+        "item_ci95": [
+          0.0312,
+          0.1625
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__B3_Hybrid_BM25_Dense__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0375,
+        "cluster_ci95": [
+          -0.003,
+          0.0769
+        ],
+        "share_boot_le_0": 0.0378,
+        "item_ci95": [
+          0.0,
+          0.075
+        ]
+      },
+      "B8_Flat_BM25_Dense_EEMV__vs__B3_Hybrid_BM25_Dense__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.05,
+        "cluster_ci95": [
+          -0.0061,
+          0.1071
+        ],
+        "share_boot_le_0": 0.0498,
+        "item_ci95": [
+          -0.0063,
+          0.1062
+        ]
+      },
+      "B8_Flat_BM25_Dense_EEMV__vs__B3_Hybrid_BM25_Dense__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0281,
+        "cluster_ci95": [
+          -0.0033,
+          0.0613
+        ],
+        "share_boot_le_0": 0.0514,
+        "item_ci95": [
+          -0.0031,
+          0.0594
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__B8_Flat_BM25_Dense_EEMV__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.0437,
+        "cluster_ci95": [
+          -0.006,
+          0.0962
+        ],
+        "share_boot_le_0": 0.0482,
+        "item_ci95": [
+          -0.0063,
+          0.0938
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__B8_Flat_BM25_Dense_EEMV__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0094,
+        "cluster_ci95": [
+          -0.0182,
+          0.0388
+        ],
+        "share_boot_le_0": 0.294,
+        "item_ci95": [
+          -0.0187,
+          0.0375
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__F2x2_C_TMPPR_PassagesOnly__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.0688,
+        "cluster_ci95": [
+          0.0135,
+          0.1242
+        ],
+        "share_boot_le_0": 0.0088,
+        "item_ci95": [
+          0.0187,
+          0.125
+        ]
+      },
+      "Ours_EEMV_HippoRAG__vs__F2x2_C_TMPPR_PassagesOnly__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0312,
+        "cluster_ci95": [
+          0.003,
+          0.0621
+        ],
+        "share_boot_le_0": 0.0232,
+        "item_ci95": [
+          0.0031,
+          0.0625
+        ]
+      },
+      "F2x2_B_VanillaPPR_Inject__vs__B7_EEMV_Vanilla_PPR__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.0625,
+        "cluster_ci95": [
+          0.0137,
+          0.1097
+        ],
+        "share_boot_le_0": 0.0064,
+        "item_ci95": [
+          0.0063,
+          0.1187
+        ]
+      },
+      "F2x2_B_VanillaPPR_Inject__vs__B7_EEMV_Vanilla_PPR__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0219,
+        "cluster_ci95": [
+          -0.0033,
+          0.0481
+        ],
+        "share_boot_le_0": 0.0582,
+        "item_ci95": [
+          -0.0063,
+          0.05
+        ]
+      },
+      "Router_3Branch_AutoBeta0__vs__B3_Hybrid_BM25_Dense__T3T4": {
+        "n_items": 160,
+        "n_clusters": 89,
+        "delta": 0.1062,
+        "cluster_ci95": [
+          0.0403,
+          0.1772
+        ],
+        "share_boot_le_0": 0.001,
+        "item_ci95": [
+          0.0437,
+          0.1688
+        ]
+      },
+      "Router_3Branch_AutoBeta0__vs__B3_Hybrid_BM25_Dense__T1toT4": {
+        "n_items": 320,
+        "n_clusters": 144,
+        "delta": 0.0531,
+        "cluster_ci95": [
+          0.0194,
+          0.0886
+        ],
+        "share_boot_le_0": 0.0008,
+        "item_ci95": [
+          0.0219,
+          0.0875
+        ]
+      }
+    }
+  }
+}

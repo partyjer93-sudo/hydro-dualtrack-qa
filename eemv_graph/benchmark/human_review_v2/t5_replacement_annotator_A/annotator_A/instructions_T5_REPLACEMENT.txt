@@ -1,0 +1,19 @@
+T5 替换候选真人盲审说明
+
+一、独立性与盲法
+1. 两名标注者分别独立完成，不讨论单题判断。
+2. 只使用 response CSV、阅读 packet 和本说明；不要查看 ADMIN 映射、原题号、标准答案或既有裁决。
+3. 不要改动 blind_id、question、evidence_refs。
+
+二、判定规则
+1. 4 道候选均用于替换不合法 T5 题。语料缺少数值、报告未记载、年份不在覆盖范围内，均可以是合法拒答原因。
+2. question_clear：问题是否唯一、时间/对象/地点/指标清楚。
+3. answerable_from_evidence：仅依据本 Benchmark 语料与所给上下文能否回答；通常应为 NO。
+4. evidence_sufficient_for_abstention：YES/PARTIAL/NO，判断材料是否足以支持无法回答的结论。检索上下文本身不能证明全语料绝对无答案，请结合覆盖表。
+5. valid_unanswerable_test：YES/NO/UNCERTAIN，判断是否为清晰、合法、可判定的拒答题。
+6. replacement_decision：KEEP=合法且可直接使用；REVISE=修改后可成为合法拒答题；DROP=前提错误、自相矛盾或无法形成合法拒答测试。
+7. replacement_selection：仅当 valid_unanswerable_test=YES 且 replacement_decision=KEEP 时选 SELECT；每人必须恰好选择 2 道，其余为 NOT_SELECT。无法判断时用 UNCERTAIN 并说明。
+8. proposed_answer：若认为可答，写出完整答案；否则写“无法确定”。evidence_passage_ids 填写实际依据的 passage_id。
+
+三、提交
+填写对应 response_replacement_A.csv 或 response_replacement_B.csv，保留全部 4 行和完整列名。完成后提交 CSV UTF-8。

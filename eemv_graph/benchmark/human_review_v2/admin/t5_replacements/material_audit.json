@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "n_candidates": 4,
+  "n_required": 2,
+  "seed": 20261124,
+  "blind_packet_leakage_scan": "PASS",
+  "leakage_hits": {},
+  "corpus_report_count": 5,
+  "corpus_passage_count": 198,
+  "v3_applied": false,
+  "sha256": {
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\t5_replacement_blind.csv": "cdf6ae7d05592ef200cb0ddc23d01729ae20c59eb28da3e776b0f4c9c8ee073b",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\t5_replacement_packet.html": "4c929acfaa2ea2ea91bbb734077b14edde5f1e709bfa0cf553f4284cf82bbd82",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\corpus_inventory.csv": "71fa83bf3d0dcff07801d01a3ec08843ddfb6dbf783a292c57c3c972f0e6d413",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\instructions_T5_REPLACEMENT.txt": "c2f72245b1068a6a27c819d7da519c0f95d2fc2d94de03733708a840242d8b36",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\packages\\t5_replacement_annotator_A.zip": "abda5a1b80d0585a89d98f73af4585062c6db79bc660ae300bec15d276c79cb1",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\packages\\t5_replacement_annotator_B.zip": "f27f2396ddd653dee4b4ab1d519fd8d603cde4d2c633ebf059166c0c71d21d26",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\packages\\t5_replacement_ADMIN_only.zip": "19f9f5d3ffa9ede6f570007ce1e7254bbaf1b4f663ca6a9b819187c9fae88606"
+  }
+}

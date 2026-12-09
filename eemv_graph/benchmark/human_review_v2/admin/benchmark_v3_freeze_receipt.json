@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "frozen_date": "2026-11-24",
+  "version": "v3",
+  "n_dev": 100,
+  "n_test": 400,
+  "n_total": 500,
+  "n_revisions": 8,
+  "n_replacements": 2,
+  "n_affected_test_records": 12,
+  "affected_qids": [
+    "TST-158",
+    "TST-166",
+    "TST-208",
+    "TST-242",
+    "TST-243",
+    "TST-300",
+    "TST-301",
+    "TST-318",
+    "TST-336",
+    "TST-352",
+    "TST-401",
+    "TST-402"
+  ],
+  "v2_hashes_unchanged": true,
+  "v2_hash_checks": {
+    "dev_100_v2.jsonl": {
+      "expected": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+      "actual": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+      "match": true
+    },
+    "test_400_v2.jsonl": {
+      "expected": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15",
+      "actual": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15",
+      "match": true
+    },
+    "hydro_multihop_500_v2.jsonl": {
+      "expected": "d0f2ffac03a0ef4e440a79441dbf8aa6d8236fd38cdcd4253f63084035eb0604",
+      "actual": "d0f2ffac03a0ef4e440a79441dbf8aa6d8236fd38cdcd4253f63084035eb0604",
+      "match": true
+    }
+  },
+  "v3_sha256": {
+    "dev_100_v3.jsonl": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+    "test_400_v3.jsonl": "20c27a4946eed58262ec740d1601935c44c39236f59537dca3112a162e721636",
+    "hydro_multihop_500_v3.jsonl": "7cb61ecf68187c1c04b2b77080898725a5a4cc06098560fe99091412384d8ab2"
+  },
+  "validation": {
+    "status": "PASS",
+    "n": 500,
+    "n_answerable": 400,
+    "n_numeric_gold": 363,
+    "by_type": {
+      "T1_single_hop": 100,
+      "T2_static": 100,
+      "T3_multihop": 100,
+      "T4_aggregation": 100,
+      "T5_unanswerable": 100
+    },
+    "unique_qids": 500,
+    "unique_questions": 500,
+    "answerable_evidence_verbatim_check": true,
+    "gold_passage_existence_check": true,
+    "t3_two_passage_check": true,
+    "t4_extrema_label_check": true,
+    "manifest_hash_check": true,
+    "v2_hashes_unchanged": true,
+    "replacement_duplicate_check": true,
+    "human_blind_review_completed": true,
+    "human_review_n": 80,
+    "replacement_selection_method": "PI_DIRECT_CONFIRMATION_FROM_ZERO_API_CACHE_RECOVERY",
+    "errors": []
+  },
+  "api_calls": 0
+}

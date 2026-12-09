@@ -1,0 +1,55 @@
+{
+  "seed": 20261124,
+  "design": "risk_enriched_not_prevalence_sample",
+  "strata": {
+    "T1_single_hop": {
+      "quota": 10,
+      "pool_n": 80,
+      "semantic_rerun_priority": 0,
+      "qc_changed_priority": 2,
+      "seeded_random_fill": 8
+    },
+    "T2_static": {
+      "quota": 10,
+      "pool_n": 80,
+      "semantic_rerun_priority": 0,
+      "qc_changed_priority": 0,
+      "seeded_random_fill": 10
+    },
+    "T3_multihop": {
+      "quota": 20,
+      "pool_n": 80,
+      "semantic_rerun_priority": 18,
+      "qc_changed_priority": 0,
+      "seeded_random_fill": 2
+    },
+    "T4_aggregation": {
+      "quota": 20,
+      "pool_n": 80,
+      "semantic_rerun_priority": 17,
+      "qc_changed_priority": 3,
+      "seeded_random_fill": 0
+    },
+    "T5_unanswerable": {
+      "quota": 20,
+      "pool_n": 80,
+      "semantic_rerun_priority": 5,
+      "qc_changed_priority": 1,
+      "seeded_random_fill": 14
+    }
+  },
+  "n": 80,
+  "n_per_type": {
+    "T2_static": 10,
+    "T4_aggregation": 20,
+    "T5_unanswerable": 20,
+    "T1_single_hop": 10,
+    "T3_multihop": 20
+  },
+  "n_semantic_rerun": 40,
+  "n_qc_changed": 46,
+  "n_evidence_rows": 214,
+  "max_evidence_chars_per_item": 7172,
+  "benchmark_file": "benchmark/test_400_v2.jsonl",
+  "benchmark_sha256": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15"
+}

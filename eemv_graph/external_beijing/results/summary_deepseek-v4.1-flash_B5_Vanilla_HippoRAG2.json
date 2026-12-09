@@ -1,0 +1,96 @@
+{
+  "n_questions": 100,
+  "n_retrieval_questions": 90,
+  "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+  "overall_strict_acc": 0.78,
+  "overall_strict_ci95": [
+    0.7,
+    0.86
+  ],
+  "overall_relaxed_acc": 0.81,
+  "overall_token_f1": 0.7608,
+  "ea_precision": 0.0,
+  "ea_recall": 0.0,
+  "ea_f1": 0.0,
+  "citation_coverage": 0.0,
+  "recall_at_5": 0.8046,
+  "recall_at_10": 0.95,
+  "ndcg_at_10": 0.7743,
+  "avg_cpu_ms": 0.496,
+  "avg_context_chars": 4024.0,
+  "by_type": {
+    "T1_single_hop": {
+      "n": 15,
+      "strict_acc": 0.8667,
+      "strict_ci95": [
+        0.6667,
+        1.0
+      ],
+      "relaxed_acc": 0.8667,
+      "token_f1": 0.7517
+    },
+    "T2_static": {
+      "n": 15,
+      "strict_acc": 0.7333,
+      "strict_ci95": [
+        0.4667,
+        0.9333
+      ],
+      "relaxed_acc": 0.7333,
+      "token_f1": 0.6668
+    },
+    "T3_multihop": {
+      "n": 30,
+      "strict_acc": 0.9333,
+      "strict_ci95": [
+        0.8333,
+        1.0
+      ],
+      "relaxed_acc": 0.9667,
+      "token_f1": 0.8309
+    },
+    "T4_aggregation": {
+      "n": 30,
+      "strict_acc": 0.6,
+      "strict_ci95": [
+        0.4333,
+        0.7667
+      ],
+      "relaxed_acc": 0.6,
+      "token_f1": 0.6625
+    },
+    "T5_unanswerable": {
+      "n": 10,
+      "strict_acc": 0.8,
+      "strict_ci95": [
+        0.5,
+        1.0
+      ],
+      "relaxed_acc": 1.0,
+      "token_f1": 1.0
+    }
+  },
+  "strict_reason_counts": {
+    "numeric_match": 54,
+    "abstained": 14,
+    "descriptive_keywords": 7,
+    "descriptive_mismatch": 2,
+    "wrong_number_or_unit": 4,
+    "numeric_label_match": 9,
+    "valid_abstention": 8,
+    "fabricated_quantity": 2
+  },
+  "est_prompt_tokens": 2996.3,
+  "method": "B5_Vanilla_HippoRAG2",
+  "model": "deepseek-v4.1-flash",
+  "wall_sec": 8.37,
+  "run_llm_delta": {
+    "cache_hits": 5,
+    "api_calls": 95,
+    "input_tokens": 286485,
+    "output_tokens": 6617
+  },
+  "avg_input_tokens": 3015.04,
+  "avg_output_tokens": 69.43,
+  "avg_total_tokens": 3084.47
+}

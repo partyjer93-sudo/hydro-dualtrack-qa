@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "n_candidates": 4,
+  "n_required": 2,
+  "blind_packet_leakage_scan": "PASS",
+  "response_templates_blank": true,
+  "browser_structural_snapshot": "PASS",
+  "browser_visible_screenshot": "UNAVAILABLE_IN_APP_VIEWPORT",
+  "submission_status": "COMPLETE_RECOVERED_CACHE_SELECTION_READY",
+  "human_reviewer_count": 1,
+  "selected_qids_A": [
+    "TST-337",
+    "TST-342"
+  ],
+  "selected_qids_B": [
+    "TST-324",
+    "TST-329"
+  ],
+  "selection_overlap": [],
+  "final_selected_qids": [
+    "TST-401",
+    "TST-402"
+  ],
+  "active_replacement_qids": [
+    "TST-401",
+    "TST-402"
+  ],
+  "superseded_shortlist": [
+    "TST-324",
+    "TST-329"
+  ],
+  "blockers": [],
+  "v3_applied": true,
+  "errors": [],
+  "sha256": {
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\material_audit.json": "979c0c9621f2ce911016f9f2af0b943e4d088a251fab6e974c52da067ffe54af",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\completed\\response_replacement_A_raw.csv": "7e2d9e0c40ce78c43c47c3c8a3d15f7cace11710cb97ac7bf9a877985495c262",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\completed\\response_replacement_B_raw.csv": "98a50745ca27df584da4f80fd5b7a46e26be3d1ab334c274de28fe43889663fb",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\completed\\replacement_comparison.csv": "3d5585fbb7e7e5e1fe5eaed4faad92c1432a76c06bb43fc7f3d56d4dd4865bd2",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\completed\\replacement_review_audit.json": "847c1b13e5cce516c75204c7f24cab13a16d9bb93e0f697853c0c348364170c2",
+    "<LOCAL_WORKSPACE>/gz\\eemv_graph\\benchmark\\human_review_v2\\admin\\t5_replacements\\review_packet_snapshot.txt": "3565bb585fb555d88990706a55f0adcd5cb2a27b8397914ff3cd549b161f3c3f"
+  }
+}

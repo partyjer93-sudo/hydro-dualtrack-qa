@@ -1,0 +1,104 @@
+{
+  "n_questions": 400,
+  "n_retrieval_questions": 320,
+  "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+  "overall_strict_acc": 0.9025,
+  "overall_strict_ci95": [
+    0.8725,
+    0.93
+  ],
+  "overall_relaxed_acc": 0.9375,
+  "overall_token_f1": 0.8341,
+  "ea_precision": 0.0031,
+  "ea_recall": 0.0015,
+  "ea_f1": 0.002,
+  "citation_coverage": 0.005,
+  "recall_at_5": 0.8788,
+  "recall_at_10": 0.932,
+  "ndcg_at_10": 0.8314,
+  "avg_cpu_ms": 13.789,
+  "avg_context_chars": 3923.1,
+  "by_type": {
+    "T1_single_hop": {
+      "n": 80,
+      "strict_acc": 0.9875,
+      "strict_ci95": [
+        0.9625,
+        1.0
+      ],
+      "relaxed_acc": 0.9875,
+      "token_f1": 0.8408
+    },
+    "T2_static": {
+      "n": 80,
+      "strict_acc": 0.9125,
+      "strict_ci95": [
+        0.85,
+        0.9625
+      ],
+      "relaxed_acc": 0.9125,
+      "token_f1": 0.7334
+    },
+    "T3_multihop": {
+      "n": 80,
+      "strict_acc": 0.875,
+      "strict_ci95": [
+        0.8,
+        0.9375
+      ],
+      "relaxed_acc": 0.875,
+      "token_f1": 0.7892
+    },
+    "T4_aggregation": {
+      "n": 80,
+      "strict_acc": 0.8875,
+      "strict_ci95": [
+        0.8125,
+        0.95
+      ],
+      "relaxed_acc": 0.925,
+      "token_f1": 0.8196
+    },
+    "T5_unanswerable": {
+      "n": 80,
+      "strict_acc": 0.85,
+      "strict_ci95": [
+        0.775,
+        0.925
+      ],
+      "relaxed_acc": 0.9875,
+      "token_f1": 0.9875
+    }
+  },
+  "strict_reason_counts": {
+    "numeric_match": 231,
+    "abstained": 16,
+    "wrong_number_or_unit": 2,
+    "descriptive_keywords": 24,
+    "descriptive_mismatch": 6,
+    "numeric_label_match": 38,
+    "missing_extrema_label:第三场拦蓄洪量": 1,
+    "missing_extrema_label:库区总": 1,
+    "missing_extrema_label:重力坝各相邻坝段沉降差上限": 1,
+    "fabricated_quantity": 11,
+    "valid_abstention": 68,
+    "failed_to_abstain": 1
+  },
+  "est_prompt_tokens": 2927.7,
+  "method": "Clean_Guard_Only",
+  "model": "qwen3.7-flash",
+  "wall_sec": 38.72,
+  "run_llm_delta": {
+    "cache_hits": 0,
+    "api_calls": 400,
+    "input_tokens": 1364054,
+    "output_tokens": 33067
+  },
+  "avg_input_tokens": 3410.14,
+  "avg_output_tokens": 82.67,
+  "avg_total_tokens": 3492.8,
+  "token_source": "sqlite_api_usage_cache_exact_prompt",
+  "avg_retrieval_cpu_ms": 13.55,
+  "retrieval_cpu_p50_ms": 12.986,
+  "retrieval_cpu_p95_ms": 16.738
+}

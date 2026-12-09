@@ -1,0 +1,214 @@
+{
+  "status": "COMPLETE",
+  "n_items": 80,
+  "bootstrap": 5000,
+  "seed": 20261124,
+  "sample_design": "risk_enriched_not_prevalence_sample",
+  "interpretation": "Cohen kappa measures inter-annotator agreement, not benchmark accuracy or model performance.",
+  "fields": [
+    {
+      "field": "question_clear",
+      "n": 80,
+      "observed_agreement": 0.925,
+      "expected_agreement": 0.914062,
+      "cohen_kappa": 0.127273,
+      "ci95": [
+        -0.01983,
+        0.327731
+      ],
+      "bootstrap_valid_replicates": 4990,
+      "categories": [
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "annotator_a_counts": {
+        "NO": 0,
+        "UNCERTAIN": 2,
+        "YES": 78
+      },
+      "annotator_b_counts": {
+        "NO": 5,
+        "UNCERTAIN": 0,
+        "YES": 75
+      }
+    },
+    {
+      "field": "answerable_from_evidence",
+      "n": 80,
+      "observed_agreement": 0.9875,
+      "expected_agreement": 0.5975,
+      "cohen_kappa": 0.968944,
+      "ci95": [
+        0.89704,
+        1.0
+      ],
+      "bootstrap_valid_replicates": 5000,
+      "categories": [
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "annotator_a_counts": {
+        "NO": 20,
+        "UNCERTAIN": 1,
+        "YES": 59
+      },
+      "annotator_b_counts": {
+        "NO": 20,
+        "UNCERTAIN": 2,
+        "YES": 58
+      }
+    },
+    {
+      "field": "single_correct_answer",
+      "n": 80,
+      "observed_agreement": 0.875,
+      "expected_agreement": 0.549219,
+      "cohen_kappa": 0.722704,
+      "ci95": [
+        0.596215,
+        0.847909
+      ],
+      "bootstrap_valid_replicates": 5000,
+      "categories": [
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "annotator_a_counts": {
+        "NO": 6,
+        "UNCERTAIN": 17,
+        "YES": 57
+      },
+      "annotator_b_counts": {
+        "NO": 15,
+        "UNCERTAIN": 7,
+        "YES": 58
+      }
+    },
+    {
+      "field": "units_caliber_consistent",
+      "n": 80,
+      "observed_agreement": 0.7625,
+      "expected_agreement": 0.487187,
+      "cohen_kappa": 0.536868,
+      "ci95": [
+        0.367915,
+        0.693487
+      ],
+      "bootstrap_valid_replicates": 5000,
+      "categories": [
+        "NA",
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "annotator_a_counts": {
+        "NA": 13,
+        "NO": 1,
+        "UNCERTAIN": 18,
+        "YES": 48
+      },
+      "annotator_b_counts": {
+        "NA": 4,
+        "NO": 6,
+        "UNCERTAIN": 10,
+        "YES": 60
+      }
+    },
+    {
+      "field": "evidence_sufficient",
+      "n": 80,
+      "observed_agreement": 0.925,
+      "expected_agreement": 0.576563,
+      "cohen_kappa": 0.822878,
+      "ci95": [
+        0.691781,
+        0.940097
+      ],
+      "bootstrap_valid_replicates": 5000,
+      "categories": [
+        "NO",
+        "PARTIAL",
+        "YES"
+      ],
+      "annotator_a_counts": {
+        "NO": 20,
+        "PARTIAL": 1,
+        "YES": 59
+      },
+      "annotator_b_counts": {
+        "NO": 16,
+        "PARTIAL": 7,
+        "YES": 57
+      }
+    },
+    {
+      "field": "benchmark_decision",
+      "n": 80,
+      "observed_agreement": 0.75,
+      "expected_agreement": 0.519687,
+      "cohen_kappa": 0.479506,
+      "ci95": [
+        0.356568,
+        0.60368
+      ],
+      "bootstrap_valid_replicates": 5000,
+      "categories": [
+        "EXCLUDE",
+        "PASS",
+        "REVISE"
+      ],
+      "annotator_a_counts": {
+        "EXCLUDE": 5,
+        "PASS": 56,
+        "REVISE": 19
+      },
+      "annotator_b_counts": {
+        "EXCLUDE": 19,
+        "PASS": 56,
+        "REVISE": 5
+      }
+    },
+    {
+      "field": "issue_category",
+      "n": 80,
+      "observed_agreement": 0.7875,
+      "expected_agreement": 0.517344,
+      "cohen_kappa": 0.559728,
+      "ci95": [
+        0.430236,
+        0.699812
+      ],
+      "bootstrap_valid_replicates": 5000,
+      "categories": [
+        "AMBIGUOUS_QUESTION",
+        "MISSING_EVIDENCE",
+        "NONE",
+        "SOURCE_CONFLICT",
+        "UNANSWERABLE_MISLABELED",
+        "UNIT_CALIBER",
+        "WRONG_ANSWER"
+      ],
+      "annotator_a_counts": {
+        "AMBIGUOUS_QUESTION": 1,
+        "MISSING_EVIDENCE": 13,
+        "NONE": 56,
+        "SOURCE_CONFLICT": 1,
+        "UNANSWERABLE_MISLABELED": 0,
+        "UNIT_CALIBER": 2,
+        "WRONG_ANSWER": 7
+      },
+      "annotator_b_counts": {
+        "AMBIGUOUS_QUESTION": 2,
+        "MISSING_EVIDENCE": 13,
+        "NONE": 56,
+        "SOURCE_CONFLICT": 2,
+        "UNANSWERABLE_MISLABELED": 6,
+        "UNIT_CALIBER": 1,
+        "WRONG_ANSWER": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "main_layer3a": {
+    "B1_Raw": {
+      "label": "B1_SinglePass_Raw",
+      "total_all_tracks": 5367,
+      "quant_facts": 5180,
+      "events": 4919,
+      "static_numeric": 261,
+      "static_rel": 187,
+      "event_time_interval_rate": 0.949,
+      "quant_num_unit_rate": 0.8764
+    },
+    "B2_SP_L1": {
+      "label": "B2_SinglePass_L1Filter",
+      "total_all_tracks": 5313,
+      "quant_facts": 5135,
+      "events": 4906,
+      "static_numeric": 229,
+      "static_rel": 178,
+      "event_time_interval_rate": 0.9649,
+      "quant_num_unit_rate": 0.882
+    },
+    "D_Full": {
+      "label": "D_Full_EEMV",
+      "total_all_tracks": 4988,
+      "quant_facts": 4825,
+      "events": 4610,
+      "static_numeric": 215,
+      "static_rel": 163,
+      "event_time_interval_rate": 0.9646,
+      "quant_num_unit_rate": 0.8846
+    }
+  },
+  "main_layer3b": {
+    "OpenIE": {
+      "n": 322,
+      "matched": 0.9689,
+      "entity": 0.9689,
+      "time": 0.5745,
+      "caliber": 0.7267,
+      "val_unit": 0.9503,
+      "complete": 0.4161
+    },
+    "B1_Raw": {
+      "n": 322,
+      "matched": 0.9193,
+      "entity": 0.9193,
+      "time": 0.8758,
+      "caliber": 0.8944,
+      "val_unit": 0.913,
+      "complete": 0.8509
+    },
+    "B2_SP_L1": {
+      "n": 322,
+      "matched": 0.9193,
+      "entity": 0.9193,
+      "time": 0.8882,
+      "caliber": 0.8944,
+      "val_unit": 0.913,
+      "complete": 0.8634
+    },
+    "D_Full": {
+      "n": 322,
+      "matched": 0.8882,
+      "entity": 0.8882,
+      "time": 0.8571,
+      "caliber": 0.8665,
+      "val_unit": 0.882,
+      "complete": 0.8354
+    }
+  },
+  "main_layer3b_contrasts": {
+    "B1_vs_OpenIE_complete": {
+      "n": 322,
+      "a": 0.8509,
+      "b": 0.4161,
+      "delta_pp": 43.48,
+      "ci95_pp": [
+        37.58,
+        49.38
+      ],
+      "n10": 150,
+      "n01": 10,
+      "mcnemar_p": 0.0
+    },
+    "B2_vs_OpenIE_complete": {
+      "n": 322,
+      "a": 0.8634,
+      "b": 0.4161,
+      "delta_pp": 44.72,
+      "ci95_pp": [
+        38.82,
+        50.62
+      ],
+      "n10": 153,
+      "n01": 9,
+      "mcnemar_p": 0.0
+    },
+    "D_vs_B2_complete": {
+      "n": 322,
+      "a": 0.8354,
+      "b": 0.8634,
+      "delta_pp": -2.8,
+      "ci95_pp": [
+        -4.66,
+        -1.24
+      ],
+      "n10": 0,
+      "n01": 9,
+      "mcnemar_p": 0.003906
+    }
+  },
+  "human200_alignment_and_auto": {
+    "n": 200,
+    "identical_candidate_B1_vs_Full_D": 176,
+    "identical_candidate_B2_vs_Full_D": 179,
+    "changed_B2_vs_Full_D": [
+      [
+        "REP-036",
+        "WH-SX-2020-U18-P01",
+        "2318厢次",
+        "[MISSED]",
+        "(EVENT) 三峡升船机 | 累计运行厢次 | 2020年 | 2318厢次",
+        0,
+        1
+      ],
+      [
+        "REP-074",
+        "WH-SX-2021-U23-P01",
+        "835万m²",
+        "[MISSED]",
+        "(STATIC_NUMERIC) 三峡大坝 | 绿地面积[约] | None | 835万m²",
+        0,
+        1
+      ],
+      [
+        "REP-076",
+        "WH-SX-2021-U23-P01",
+        "6.5万株",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 全年累计修剪乔木量[全年累计] | 2021年 | 6.5万株",
+        0,
+        1
+      ],
+      [
+        "REP-077",
+        "WH-SX-2021-U23-P01",
+        "188万m²",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 全年累计修剪灌木面积[全年累计] | 2021年 | 188万m²",
+        0,
+        1
+      ],
+      [
+        "REP-078",
+        "WH-SX-2021-U23-P01",
+        "608万m²",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 全年累计修剪草坪面积[全年累计] | 2021年 | 608万m²",
+        0,
+        1
+      ],
+      [
+        "REP-079",
+        "WH-SX-2021-U23-P01",
+        "5.6万株",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 补植灌木量 | 2021年 | 5.6万株",
+        0,
+        0
+      ],
+      [
+        "REP-080",
+        "WH-SX-2021-U23-P01",
+        "2万m²",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 补植草坪面积[约] | 2021年 | 2万m²",
+        0,
+        1
+      ],
+      [
+        "REP-081",
+        "WH-SX-2021-U23-P01",
+        "6万m²",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 补植草花面积 | 2021年 | 6万m²",
+        0,
+        0
+      ],
+      [
+        "REP-082",
+        "WH-SX-2021-U23-P01",
+        "1776万m²",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 清除杂草面积 | 2021年 | 1776万m²",
+        0,
+        0
+      ],
+      [
+        "REP-083",
+        "WH-SX-2021-U23-P01",
+        "1000m³",
+        "[MISSED]",
+        "(EVENT) 三峡大坝 | 土方回填量[约] | 汛期 | 1000m³",
+        0,
+        1
+      ],
+      [
+        "REP-087",
+        "WH-TH-2023-U08-P01",
+        "3.30 米",
+        "(STATIC_NUMERIC) 嘉兴 | 警戒水位[2023年] | 2023年 | 3.30米",
+        "(STATIC_NUMERIC) 嘉兴站 | 警戒水位[警戒水位] | 2023年 | 3.30米",
+        1,
+        1
+      ],
+      [
+        "REP-088",
+        "WH-TH-2023-U08-P01",
+        "3.70 米",
+        "(STATIC_NUMERIC) 嘉兴 | 保证水位[2023年] | 2023年 | 3.70米",
+        "(STATIC_NUMERIC) 嘉兴站 | 保证水位[保证水位] | 2023年 | 3.70米",
+        1,
+        1
+      ],
+      [
+        "REP-089",
+        "WH-TH-2023-U08-P01",
+        "3.40 米",
+        "(STATIC_NUMERIC) 乌镇 | 警戒水位[2023年] | 2023年 | 3.40米",
+        "(STATIC_NUMERIC) 乌镇站 | 警戒水位[警戒水位] | 2023年 | 3.40米",
+        1,
+        1
+      ],
+      [
+        "REP-090",
+        "WH-TH-2023-U08-P01",
+        "3.80 米",
+        "(STATIC_NUMERIC) 乌镇 | 保证水位[2023年] | 2023年 | 3.80米",
+        "(STATIC_NUMERIC) 乌镇站 | 保证水位[保证水位] | 2023年 | 3.80米",
+        1,
+        1
+      ],
+      [
+        "REP-153",
+        "WH-TH-2024-U07-P01",
+        "0.11 米",
+        "(EVENT) 太湖 | 年平均水位较常年平均偏高值[较常年平均（3.25米）] | 2024年 | 0.11米",
+        "(EVENT) 太湖 | 年平均水位较常年平均偏高[较常年平均（3.25米）] | 2024年 | 0.11米",
+        1,
+        1
+      ],
+      [
+        "REP-157",
+        "WH-TH-2024-U07-P01",
+        "0.24 米",
+        "(EVENT) 太湖 | 年最高水位超警戒水位值[超过警戒水位（3.80米）] | 2024年 | 0.24米",
+        "(EVENT) 太湖 | 年最高水位超警戒水位[超警戒水位（3.80米）] | 2024年 | 0.24米",
+        1,
+        1
+      ],
+      [
+        "REP-159",
+        "WH-TH-2024-U07-P01",
+        "0.19 米",
+        "(EVENT) 太湖 | 年最低水位较多年平均年最低水位偏高值[较多年平均年最低水位（2.87米）] | 2024年 | 0.19米",
+        "(EVENT) 太湖 | 年最低水位较多年平均年最低水位偏高[较多年平均年最低水位（2.87米）] | 2024年 | 0.19米",
+        1,
+        1
+      ],
+      [
+        "REP-163",
+        "WH-TH-2024-U07-P01",
+        "3.73 米",
+        "(EVENT) 太湖 | 出梅后缓慢下降至水位[出梅后缓慢下降] | 7月11日 | 3.73米",
+        "(EVENT) 太湖 | 水位下降至[出梅后缓慢下降] | 7月11日 | 3.73米",
+        1,
+        1
+      ],
+      [
+        "REP-167",
+        "WH-TH-2024-U07-P01",
+        "3.28 米",
+        "(EVENT) 太湖 | 台风影响前水位[9月10日] | 9月10日 | 3.28米",
+        "(EVENT) 太湖 | 水位上涨前值[9月10日] | 9月10日 | 3.28米",
+        1,
+        1
+      ],
+      [
+        "REP-168",
+        "WH-TH-2024-U07-P01",
+        "3.39 米",
+        "(EVENT) 太湖 | 台风影响前水位[10月31日] | 10月31日 | 3.39米",
+        "(EVENT) 太湖 | 水位上涨前值[10月31日] | 10月31日 | 3.39米",
+        1,
+        1
+      ],
+      [
+        "REP-169",
+        "WH-TH-2024-U07-P01",
+        "3.61 米",
+        "(EVENT) 太湖 | 台风影响后水位[11月5日] | 11月5日 | 3.61米",
+        "(EVENT) 太湖 | 水位上涨后值[11月5日] | 11月5日 | 3.61米",
+        1,
+        1
+      ]
+    ],
+    "OpenIE_auto": {
+      "n": 200,
+      "matched": 1.0,
+      "entity": 1.0,
+      "time": 0.72,
+      "caliber": 0.76,
+      "val_unit": 0.97,
+      "complete": 0.57
+    },
+    "B1_Raw_auto": {
+      "n": 200,
+      "matched": 0.895,
+      "entity": 0.895,
+      "time": 0.865,
+      "caliber": 0.845,
+      "val_unit": 0.885,
+      "complete": 0.805
+    },
+    "B2_SP_L1_auto": {
+      "n": 200,
+      "matched": 0.895,
+      "entity": 0.895,
+      "time": 0.865,
+      "caliber": 0.845,
+      "val_unit": 0.885,
+      "complete": 0.805
+    },
+    "D_Full_auto": {
+      "n": 200,
+      "matched": 0.845,
+      "entity": 0.845,
+      "time": 0.815,
+      "caliber": 0.81,
+      "val_unit": 0.835,
+      "complete": 0.77
+    }
+  },
+  "beijing_layer3a": {
+    "B1_Raw": {
+      "label": "BJ_B1_Raw",
+      "total_all_tracks": 723,
+      "quant_facts": 721,
+      "events": 713,
+      "static_numeric": 8,
+      "static_rel": 2,
+      "event_time_interval_rate": 0.9748,
+      "quant_num_unit_rate": 0.9958
+    },
+    "B2_SP_L1": {
+      "label": "BJ_B2_SP_L1",
+      "total_all_tracks": 721,
+      "quant_facts": 721,
+      "events": 713,
+      "static_numeric": 8,
+      "static_rel": 0,
+      "event_time_interval_rate": 0.9986,
+      "quant_num_unit_rate": 0.9958
+    },
+    "D_Full": {
+      "label": "BJ_D_Full",
+      "total_all_tracks": 714,
+      "quant_facts": 714,
+      "events": 706,
+      "static_numeric": 8,
+      "static_rel": 0,
+      "event_time_interval_rate": 0.9986,
+      "quant_num_unit_rate": 0.9972
+    }
+  },
+  "beijing_layer3b": {
+    "n_targets": 75,
+    "B1_Raw": {
+      "n": 75,
+      "val_recall": 0.9333,
+      "val_plus_year": 0.9333
+    },
+    "B2_SP_L1": {
+      "n": 75,
+      "val_recall": 0.9333,
+      "val_plus_year": 0.9333
+    },
+    "D_Full": {
+      "n": 75,
+      "val_recall": 0.9333,
+      "val_plus_year": 0.9333
+    },
+    "OpenIE_val_plus_year": 0.28
+  }
+}

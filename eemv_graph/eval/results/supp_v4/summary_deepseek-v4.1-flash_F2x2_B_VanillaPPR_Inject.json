@@ -1,0 +1,103 @@
+{
+  "n_questions": 400,
+  "n_retrieval_questions": 320,
+  "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+  "overall_strict_acc": 0.9,
+  "overall_strict_ci95": [
+    0.87,
+    0.93
+  ],
+  "overall_relaxed_acc": 0.9225,
+  "overall_token_f1": 0.8375,
+  "ea_precision": 0.0,
+  "ea_recall": 0.0,
+  "ea_f1": 0.0,
+  "citation_coverage": 0.0,
+  "recall_at_5": 0.8922,
+  "recall_at_10": 0.9326,
+  "ndcg_at_10": 0.8265,
+  "avg_cpu_ms": 12.286,
+  "avg_context_chars": 4146.3,
+  "by_type": {
+    "T1_single_hop": {
+      "n": 80,
+      "strict_acc": 0.975,
+      "strict_ci95": [
+        0.9375,
+        1.0
+      ],
+      "relaxed_acc": 0.975,
+      "token_f1": 0.8324
+    },
+    "T2_static": {
+      "n": 80,
+      "strict_acc": 0.8875,
+      "strict_ci95": [
+        0.8125,
+        0.95
+      ],
+      "relaxed_acc": 0.8875,
+      "token_f1": 0.7328
+    },
+    "T3_multihop": {
+      "n": 80,
+      "strict_acc": 0.8875,
+      "strict_ci95": [
+        0.8125,
+        0.95
+      ],
+      "relaxed_acc": 0.8875,
+      "token_f1": 0.8104
+    },
+    "T4_aggregation": {
+      "n": 80,
+      "strict_acc": 0.8375,
+      "strict_ci95": [
+        0.75,
+        0.9125
+      ],
+      "relaxed_acc": 0.8625,
+      "token_f1": 0.8122
+    },
+    "T5_unanswerable": {
+      "n": 80,
+      "strict_acc": 0.9125,
+      "strict_ci95": [
+        0.85,
+        0.9625
+      ],
+      "relaxed_acc": 1.0,
+      "token_f1": 1.0
+    }
+  },
+  "strict_reason_counts": {
+    "numeric_match": 226,
+    "abstained": 15,
+    "wrong_number_or_unit": 11,
+    "descriptive_keywords": 25,
+    "descriptive_mismatch": 5,
+    "numeric_label_match": 36,
+    "missing_extrema_label:第三场拦蓄洪量": 1,
+    "missing_extrema_label:保育中心": 1,
+    "valid_abstention": 73,
+    "fabricated_quantity": 6,
+    "fabricated_final_number": 1
+  },
+  "est_prompt_tokens": 3079.5,
+  "method": "F2x2_B_VanillaPPR_Inject",
+  "model": "deepseek-v4.1-flash",
+  "wall_sec": 32.83,
+  "run_llm_delta": {
+    "cache_hits": 4,
+    "api_calls": 396,
+    "input_tokens": 1268724,
+    "output_tokens": 25520
+  },
+  "avg_input_tokens": 3203.77,
+  "avg_output_tokens": 64.52,
+  "avg_total_tokens": 3268.29,
+  "token_source": "sqlite_api_usage_cache_exact_prompt",
+  "avg_retrieval_cpu_ms": 14.343,
+  "retrieval_cpu_p50_ms": 13.812,
+  "retrieval_cpu_p95_ms": 17.931
+}

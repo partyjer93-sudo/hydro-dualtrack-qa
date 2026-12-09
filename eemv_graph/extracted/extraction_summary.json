@@ -1,0 +1,22 @@
+{
+  "total_passages": 198,
+  "total_facts": 4988,
+  "by_track": {
+    "STATIC_REL": 163,
+    "EVENT": 4610,
+    "STATIC_NUMERIC": 215
+  },
+  "event_time_parsed": 4447,
+  "event_total": 4610,
+  "event_time_parse_rate": 0.9646,
+  "event_explicit_time_parsed": 4375,
+  "event_explicit_total": 4538,
+  "event_explicit_time_parse_rate": 0.9641,
+  "llm_stats": {
+    "cache_hits": 6,
+    "api_calls": 390,
+    "input_tokens": 866659,
+    "output_tokens": 826606
+  },
+  "elapsed_sec": 451.1
+}

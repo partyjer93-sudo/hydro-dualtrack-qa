@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "source_file": "<LOCAL_WORKSPACE>/Downloads\\adjudication_blind_completed.csv",
+  "source_sha256": "7ff5258b6a45ff1008761a10293dd01f9e73f35fc032dc651039b67507371208",
+  "n_adjudicated": 34,
+  "n_final_items": 80,
+  "final_human_decision_counts": {
+    "PASS": 52,
+    "EXCLUDE": 19,
+    "REVISE": 9
+  },
+  "proposed_v3_action_counts": {
+    "KEEP": 52,
+    "DROP_AND_REPLACE": 19,
+    "REVISE": 9
+  },
+  "answerability_conflicts_n": 0,
+  "benchmark_data_hashes_unchanged": true
+}

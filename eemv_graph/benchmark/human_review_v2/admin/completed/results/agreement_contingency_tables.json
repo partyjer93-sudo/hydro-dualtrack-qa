@@ -1,0 +1,535 @@
+{
+  "status": "COMPLETE",
+  "generated_date": "2026-11-24",
+  "n_items": 80,
+  "source_A": "eemv_graph/benchmark/human_review_v2/admin/completed/response_annotator_A_normalized.csv",
+  "source_B": "eemv_graph/benchmark/human_review_v2/admin/completed/response_annotator_B.csv",
+  "note": "Measures inter-annotator agreement on the n=80 risk-enriched double-blind review sample, not model accuracy. Co-reporting Observed Agreement (Po) alongside Cohen's kappa and contingency matrices addresses the classic high-prevalence paradox (e.g., question_clear Po=0.925 with Pe=0.914 yields kappa=0.127 despite 74/80 unanimous YES/YES agreement).",
+  "headline_four_dimensions": {
+    "answerable_from_evidence": {
+      "n_agree": 79,
+      "n": 80,
+      "observed_agreement_po": 0.9875,
+      "expected_agreement_pe": 0.5975,
+      "cohen_kappa": 0.968944,
+      "kappa_ci95": [
+        0.89704,
+        1.0
+      ],
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.73125
+    },
+    "evidence_sufficient": {
+      "n_agree": 74,
+      "n": 80,
+      "observed_agreement_po": 0.925,
+      "expected_agreement_pe": 0.576563,
+      "cohen_kappa": 0.822878,
+      "kappa_ci95": [
+        0.691781,
+        0.940097
+      ],
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.725
+    },
+    "benchmark_decision": {
+      "n_agree": 60,
+      "n": 80,
+      "observed_agreement_po": 0.75,
+      "expected_agreement_pe": 0.519687,
+      "cohen_kappa": 0.479506,
+      "kappa_ci95": [
+        0.356568,
+        0.60368
+      ],
+      "dominant_category": "PASS",
+      "dominant_rating_share": 0.7
+    },
+    "question_clear": {
+      "n_agree": 74,
+      "n": 80,
+      "observed_agreement_po": 0.925,
+      "expected_agreement_pe": 0.914062,
+      "cohen_kappa": 0.127273,
+      "kappa_ci95": [
+        -0.01983,
+        0.327731
+      ],
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.95625
+    }
+  },
+  "fields": [
+    {
+      "field": "question_clear",
+      "n": 80,
+      "n_agree": 74,
+      "observed_agreement_po": 0.925,
+      "expected_agreement_pe": 0.914062,
+      "cohen_kappa": 0.127273,
+      "kappa_ci95": [
+        -0.01983,
+        0.327731
+      ],
+      "categories": [
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "contingency_matrix_A_rows_B_cols": {
+        "NO": {
+          "NO": 0,
+          "UNCERTAIN": 0,
+          "YES": 0
+        },
+        "UNCERTAIN": {
+          "NO": 1,
+          "UNCERTAIN": 0,
+          "YES": 1
+        },
+        "YES": {
+          "NO": 4,
+          "UNCERTAIN": 0,
+          "YES": 74
+        }
+      },
+      "row_totals_A": {
+        "NO": 0,
+        "UNCERTAIN": 2,
+        "YES": 78
+      },
+      "col_totals_B": {
+        "NO": 5,
+        "UNCERTAIN": 0,
+        "YES": 75
+      },
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.95625,
+      "dominant_vs_rest_2x2": {
+        "positive_class": "YES",
+        "a_both_pos": 74,
+        "b_A_pos_B_other": 4,
+        "c_A_other_B_pos": 1,
+        "d_both_other": 1,
+        "prevalence_index": 0.9125,
+        "bias_index": 0.0375,
+        "binary_po": 0.9375,
+        "pabak": 0.875
+      }
+    },
+    {
+      "field": "answerable_from_evidence",
+      "n": 80,
+      "n_agree": 79,
+      "observed_agreement_po": 0.9875,
+      "expected_agreement_pe": 0.5975,
+      "cohen_kappa": 0.968944,
+      "kappa_ci95": [
+        0.89704,
+        1.0
+      ],
+      "categories": [
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "contingency_matrix_A_rows_B_cols": {
+        "NO": {
+          "NO": 20,
+          "UNCERTAIN": 0,
+          "YES": 0
+        },
+        "UNCERTAIN": {
+          "NO": 0,
+          "UNCERTAIN": 1,
+          "YES": 0
+        },
+        "YES": {
+          "NO": 0,
+          "UNCERTAIN": 1,
+          "YES": 58
+        }
+      },
+      "row_totals_A": {
+        "NO": 20,
+        "UNCERTAIN": 1,
+        "YES": 59
+      },
+      "col_totals_B": {
+        "NO": 20,
+        "UNCERTAIN": 2,
+        "YES": 58
+      },
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.73125,
+      "dominant_vs_rest_2x2": {
+        "positive_class": "YES",
+        "a_both_pos": 58,
+        "b_A_pos_B_other": 1,
+        "c_A_other_B_pos": 0,
+        "d_both_other": 21,
+        "prevalence_index": 0.4625,
+        "bias_index": 0.0125,
+        "binary_po": 0.9875,
+        "pabak": 0.975
+      }
+    },
+    {
+      "field": "single_correct_answer",
+      "n": 80,
+      "n_agree": 70,
+      "observed_agreement_po": 0.875,
+      "expected_agreement_pe": 0.549219,
+      "cohen_kappa": 0.722704,
+      "kappa_ci95": [
+        0.596215,
+        0.847909
+      ],
+      "categories": [
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "contingency_matrix_A_rows_B_cols": {
+        "NO": {
+          "NO": 6,
+          "UNCERTAIN": 0,
+          "YES": 0
+        },
+        "UNCERTAIN": {
+          "NO": 9,
+          "UNCERTAIN": 7,
+          "YES": 1
+        },
+        "YES": {
+          "NO": 0,
+          "UNCERTAIN": 0,
+          "YES": 57
+        }
+      },
+      "row_totals_A": {
+        "NO": 6,
+        "UNCERTAIN": 17,
+        "YES": 57
+      },
+      "col_totals_B": {
+        "NO": 15,
+        "UNCERTAIN": 7,
+        "YES": 58
+      },
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.71875,
+      "dominant_vs_rest_2x2": {
+        "positive_class": "YES",
+        "a_both_pos": 57,
+        "b_A_pos_B_other": 0,
+        "c_A_other_B_pos": 1,
+        "d_both_other": 22,
+        "prevalence_index": 0.4375,
+        "bias_index": 0.0125,
+        "binary_po": 0.9875,
+        "pabak": 0.975
+      }
+    },
+    {
+      "field": "units_caliber_consistent",
+      "n": 80,
+      "n_agree": 61,
+      "observed_agreement_po": 0.7625,
+      "expected_agreement_pe": 0.487187,
+      "cohen_kappa": 0.536868,
+      "kappa_ci95": [
+        0.367915,
+        0.693487
+      ],
+      "categories": [
+        "NA",
+        "NO",
+        "UNCERTAIN",
+        "YES"
+      ],
+      "contingency_matrix_A_rows_B_cols": {
+        "NA": {
+          "NA": 4,
+          "NO": 0,
+          "UNCERTAIN": 0,
+          "YES": 9
+        },
+        "NO": {
+          "NA": 0,
+          "NO": 1,
+          "UNCERTAIN": 0,
+          "YES": 0
+        },
+        "UNCERTAIN": {
+          "NA": 0,
+          "NO": 3,
+          "UNCERTAIN": 10,
+          "YES": 5
+        },
+        "YES": {
+          "NA": 0,
+          "NO": 2,
+          "UNCERTAIN": 0,
+          "YES": 46
+        }
+      },
+      "row_totals_A": {
+        "NA": 13,
+        "NO": 1,
+        "UNCERTAIN": 18,
+        "YES": 48
+      },
+      "col_totals_B": {
+        "NA": 4,
+        "NO": 6,
+        "UNCERTAIN": 10,
+        "YES": 60
+      },
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.675,
+      "dominant_vs_rest_2x2": {
+        "positive_class": "YES",
+        "a_both_pos": 46,
+        "b_A_pos_B_other": 2,
+        "c_A_other_B_pos": 14,
+        "d_both_other": 18,
+        "prevalence_index": 0.35,
+        "bias_index": 0.15,
+        "binary_po": 0.8,
+        "pabak": 0.6
+      }
+    },
+    {
+      "field": "evidence_sufficient",
+      "n": 80,
+      "n_agree": 74,
+      "observed_agreement_po": 0.925,
+      "expected_agreement_pe": 0.576563,
+      "cohen_kappa": 0.822878,
+      "kappa_ci95": [
+        0.691781,
+        0.940097
+      ],
+      "categories": [
+        "NO",
+        "PARTIAL",
+        "YES"
+      ],
+      "contingency_matrix_A_rows_B_cols": {
+        "NO": {
+          "NO": 16,
+          "PARTIAL": 4,
+          "YES": 0
+        },
+        "PARTIAL": {
+          "NO": 0,
+          "PARTIAL": 1,
+          "YES": 0
+        },
+        "YES": {
+          "NO": 0,
+          "PARTIAL": 2,
+          "YES": 57
+        }
+      },
+      "row_totals_A": {
+        "NO": 20,
+        "PARTIAL": 1,
+        "YES": 59
+      },
+      "col_totals_B": {
+        "NO": 16,
+        "PARTIAL": 7,
+        "YES": 57
+      },
+      "dominant_category": "YES",
+      "dominant_rating_share": 0.725,
+      "dominant_vs_rest_2x2": {
+        "positive_class": "YES",
+        "a_both_pos": 57,
+        "b_A_pos_B_other": 2,
+        "c_A_other_B_pos": 0,
+        "d_both_other": 21,
+        "prevalence_index": 0.45,
+        "bias_index": 0.025,
+        "binary_po": 0.975,
+        "pabak": 0.95
+      }
+    },
+    {
+      "field": "benchmark_decision",
+      "n": 80,
+      "n_agree": 60,
+      "observed_agreement_po": 0.75,
+      "expected_agreement_pe": 0.519687,
+      "cohen_kappa": 0.479506,
+      "kappa_ci95": [
+        0.356568,
+        0.60368
+      ],
+      "categories": [
+        "EXCLUDE",
+        "PASS",
+        "REVISE"
+      ],
+      "contingency_matrix_A_rows_B_cols": {
+        "EXCLUDE": {
+          "EXCLUDE": 4,
+          "PASS": 0,
+          "REVISE": 1
+        },
+        "PASS": {
+          "EXCLUDE": 0,
+          "PASS": 54,
+          "REVISE": 2
+        },
+        "REVISE": {
+          "EXCLUDE": 15,
+          "PASS": 2,
+          "REVISE": 2
+        }
+      },
+      "row_totals_A": {
+        "EXCLUDE": 5,
+        "PASS": 56,
+        "REVISE": 19
+      },
+      "col_totals_B": {
+        "EXCLUDE": 19,
+        "PASS": 56,
+        "REVISE": 5
+      },
+      "dominant_category": "PASS",
+      "dominant_rating_share": 0.7,
+      "dominant_vs_rest_2x2": {
+        "positive_class": "PASS",
+        "a_both_pos": 54,
+        "b_A_pos_B_other": 2,
+        "c_A_other_B_pos": 2,
+        "d_both_other": 22,
+        "prevalence_index": 0.4,
+        "bias_index": 0.0,
+        "binary_po": 0.95,
+        "pabak": 0.9
+      }
+    },
+    {
+      "field": "issue_category",
+      "n": 80,
+      "n_agree": 63,
+      "observed_agreement_po": 0.7875,
+      "expected_agreement_pe": 0.517344,
+      "cohen_kappa": 0.559728,
+      "kappa_ci95": [
+        0.430236,
+        0.699812
+      ],
+      "categories": [
+        "AMBIGUOUS_QUESTION",
+        "MISSING_EVIDENCE",
+        "NONE",
+        "SOURCE_CONFLICT",
+        "UNANSWERABLE_MISLABELED",
+        "UNIT_CALIBER",
+        "WRONG_ANSWER"
+      ],
+      "contingency_matrix_A_rows_B_cols": {
+        "AMBIGUOUS_QUESTION": {
+          "AMBIGUOUS_QUESTION": 1,
+          "MISSING_EVIDENCE": 0,
+          "NONE": 0,
+          "SOURCE_CONFLICT": 0,
+          "UNANSWERABLE_MISLABELED": 0,
+          "UNIT_CALIBER": 0,
+          "WRONG_ANSWER": 0
+        },
+        "MISSING_EVIDENCE": {
+          "AMBIGUOUS_QUESTION": 0,
+          "MISSING_EVIDENCE": 7,
+          "NONE": 0,
+          "SOURCE_CONFLICT": 0,
+          "UNANSWERABLE_MISLABELED": 6,
+          "UNIT_CALIBER": 0,
+          "WRONG_ANSWER": 0
+        },
+        "NONE": {
+          "AMBIGUOUS_QUESTION": 0,
+          "MISSING_EVIDENCE": 0,
+          "NONE": 54,
+          "SOURCE_CONFLICT": 1,
+          "UNANSWERABLE_MISLABELED": 0,
+          "UNIT_CALIBER": 1,
+          "WRONG_ANSWER": 0
+        },
+        "SOURCE_CONFLICT": {
+          "AMBIGUOUS_QUESTION": 0,
+          "MISSING_EVIDENCE": 0,
+          "NONE": 0,
+          "SOURCE_CONFLICT": 1,
+          "UNANSWERABLE_MISLABELED": 0,
+          "UNIT_CALIBER": 0,
+          "WRONG_ANSWER": 0
+        },
+        "UNANSWERABLE_MISLABELED": {
+          "AMBIGUOUS_QUESTION": 0,
+          "MISSING_EVIDENCE": 0,
+          "NONE": 0,
+          "SOURCE_CONFLICT": 0,
+          "UNANSWERABLE_MISLABELED": 0,
+          "UNIT_CALIBER": 0,
+          "WRONG_ANSWER": 0
+        },
+        "UNIT_CALIBER": {
+          "AMBIGUOUS_QUESTION": 0,
+          "MISSING_EVIDENCE": 0,
+          "NONE": 2,
+          "SOURCE_CONFLICT": 0,
+          "UNANSWERABLE_MISLABELED": 0,
+          "UNIT_CALIBER": 0,
+          "WRONG_ANSWER": 0
+        },
+        "WRONG_ANSWER": {
+          "AMBIGUOUS_QUESTION": 1,
+          "MISSING_EVIDENCE": 6,
+          "NONE": 0,
+          "SOURCE_CONFLICT": 0,
+          "UNANSWERABLE_MISLABELED": 0,
+          "UNIT_CALIBER": 0,
+          "WRONG_ANSWER": 0
+        }
+      },
+      "row_totals_A": {
+        "AMBIGUOUS_QUESTION": 1,
+        "MISSING_EVIDENCE": 13,
+        "NONE": 56,
+        "SOURCE_CONFLICT": 1,
+        "UNANSWERABLE_MISLABELED": 0,
+        "UNIT_CALIBER": 2,
+        "WRONG_ANSWER": 7
+      },
+      "col_totals_B": {
+        "AMBIGUOUS_QUESTION": 2,
+        "MISSING_EVIDENCE": 13,
+        "NONE": 56,
+        "SOURCE_CONFLICT": 2,
+        "UNANSWERABLE_MISLABELED": 6,
+        "UNIT_CALIBER": 1,
+        "WRONG_ANSWER": 0
+      },
+      "dominant_category": "NONE",
+      "dominant_rating_share": 0.7,
+      "dominant_vs_rest_2x2": {
+        "positive_class": "NONE",
+        "a_both_pos": 54,
+        "b_A_pos_B_other": 2,
+        "c_A_other_B_pos": 2,
+        "d_both_other": 22,
+        "prevalence_index": 0.4,
+        "bias_index": 0.0,
+        "binary_po": 0.95,
+        "pabak": 0.9
+      }
+    }
+  ]
+}

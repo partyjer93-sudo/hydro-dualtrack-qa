@@ -1,0 +1,187 @@
+{
+  "xlsx_source": "<LOCAL_WORKSPACE>/gz\\eemv_graph\\eval\\results\\supp_v4\\representation_audit\\supp_v4_representation_audit.xlsx",
+  "n_valid_verified_facts": 200,
+  "n_skipped_non_quant_spans": 0,
+  "n_unfilled_rows": 0,
+  "n_rows_with_human_notes": 48,
+  "logic_consistency_errors": {
+    "eemv": [],
+    "openie": []
+  },
+  "dimensions": {
+    "entity": {
+      "n": 200,
+      "eemv_acc": 0.82,
+      "openie_acc": 0.825,
+      "delta_eemv_minus_openie": -0.005,
+      "delta_ci95": [
+        -0.075,
+        0.065
+      ],
+      "n10_eemv_only": 23,
+      "n01_openie_only": 24,
+      "mcnemar_p": 1.0,
+      "cohens_g": -0.0106
+    },
+    "time": {
+      "n": 200,
+      "eemv_acc": 0.82,
+      "openie_acc": 0.485,
+      "delta_eemv_minus_openie": 0.335,
+      "delta_ci95": [
+        0.25,
+        0.42
+      ],
+      "n10_eemv_only": 84,
+      "n01_openie_only": 17,
+      "mcnemar_p": 0.0,
+      "cohens_g": 0.3317
+    },
+    "caliber": {
+      "n": 200,
+      "eemv_acc": 0.815,
+      "openie_acc": 0.955,
+      "delta_eemv_minus_openie": -0.14,
+      "delta_ci95": [
+        -0.205,
+        -0.08
+      ],
+      "n10_eemv_only": 8,
+      "n01_openie_only": 36,
+      "mcnemar_p": 2.5e-05,
+      "cohens_g": -0.3182
+    },
+    "val_unit": {
+      "n": 200,
+      "eemv_acc": 0.825,
+      "openie_acc": 0.97,
+      "delta_eemv_minus_openie": -0.145,
+      "delta_ci95": [
+        -0.205,
+        -0.09
+      ],
+      "n10_eemv_only": 6,
+      "n01_openie_only": 35,
+      "mcnemar_p": 5e-06,
+      "cohens_g": -0.3537
+    },
+    "complete": {
+      "n": 200,
+      "eemv_acc": 0.815,
+      "openie_acc": 0.355,
+      "delta_eemv_minus_openie": 0.46,
+      "delta_ci95": [
+        0.38,
+        0.535
+      ],
+      "n10_eemv_only": 97,
+      "n01_openie_only": 5,
+      "mcnemar_p": 0.0,
+      "cohens_g": 0.451
+    }
+  },
+  "conditional_given_value_recalled": {
+    "EEMV": {
+      "n_recalled": 165,
+      "entity_given_recall": 0.9939,
+      "time_given_recall": 0.9879,
+      "caliber_given_recall": 0.9879,
+      "complete_given_recall": 0.9879
+    },
+    "OpenIE": {
+      "n_recalled": 194,
+      "entity_given_recall": 0.8351,
+      "time_given_recall": 0.5,
+      "caliber_given_recall": 0.9845,
+      "complete_given_recall": 0.366
+    }
+  },
+  "by_report_complete_match": {
+    "WH-SX-2019": {
+      "n": 23,
+      "eemv_acc": 1.0,
+      "openie_acc": 0.0,
+      "delta_eemv_minus_openie": 1.0,
+      "delta_ci95": [
+        1.0,
+        1.0
+      ],
+      "n10_eemv_only": 23,
+      "n01_openie_only": 0,
+      "mcnemar_p": 0.0,
+      "cohens_g": 0.5
+    },
+    "WH-SX-2020": {
+      "n": 33,
+      "eemv_acc": 0.9394,
+      "openie_acc": 0.303,
+      "delta_eemv_minus_openie": 0.6364,
+      "delta_ci95": [
+        0.4545,
+        0.8182
+      ],
+      "n10_eemv_only": 22,
+      "n01_openie_only": 1,
+      "mcnemar_p": 6e-06,
+      "cohens_g": 0.4565
+    },
+    "WH-SX-2021": {
+      "n": 29,
+      "eemv_acc": 0.6207,
+      "openie_acc": 0.2069,
+      "delta_eemv_minus_openie": 0.4138,
+      "delta_ci95": [
+        0.1724,
+        0.6207
+      ],
+      "n10_eemv_only": 14,
+      "n01_openie_only": 2,
+      "mcnemar_p": 0.004181,
+      "cohens_g": 0.375
+    },
+    "WH-TH-2023": {
+      "n": 63,
+      "eemv_acc": 0.7302,
+      "openie_acc": 0.3016,
+      "delta_eemv_minus_openie": 0.4286,
+      "delta_ci95": [
+        0.3016,
+        0.5556
+      ],
+      "n10_eemv_only": 27,
+      "n01_openie_only": 0,
+      "mcnemar_p": 0.0,
+      "cohens_g": 0.5
+    },
+    "WH-TH-2024": {
+      "n": 52,
+      "eemv_acc": 0.8654,
+      "openie_acc": 0.6923,
+      "delta_eemv_minus_openie": 0.1731,
+      "delta_ci95": [
+        0.0385,
+        0.3077
+      ],
+      "n10_eemv_only": 11,
+      "n01_openie_only": 2,
+      "mcnemar_p": 0.022461,
+      "cohens_g": 0.3462
+    }
+  },
+  "failure_patterns_when_incomplete": {
+    "EEMV": {
+      "E=0,T=0,C=0,V=0": 34,
+      "E=0,T=0,C=0,V=1": 1,
+      "E=0,T=1,C=0,V=0": 1,
+      "E=1,T=0,C=0,V=1": 1
+    },
+    "OpenIE": {
+      "E=1,T=0,C=1,V=1": 88,
+      "E=0,T=1,C=1,V=1": 26,
+      "E=0,T=0,C=1,V=1": 6,
+      "E=0,T=0,C=0,V=0": 3,
+      "E=1,T=0,C=0,V=1": 3,
+      "E=1,T=0,C=0,V=0": 3
+    }
+  }
+}

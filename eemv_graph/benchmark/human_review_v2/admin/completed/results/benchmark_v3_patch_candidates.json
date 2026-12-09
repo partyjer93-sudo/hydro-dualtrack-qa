@@ -1,0 +1,191 @@
+{
+  "generated_date": "2026-11-24",
+  "status": "CANDIDATES_NOT_APPLIED",
+  "n_patch_candidates": 10,
+  "patches": [
+    {
+      "qid": "TST-352",
+      "action": "DROP_AND_REPLACE",
+      "question_type": "T5_unanswerable",
+      "current_question": "2021年长江1号洪水的最大洪峰流量是多少m³/s？",
+      "proposed_patch": null,
+      "reason": "前提错误：E02明确记载2021年长江流域主汛期水情总体平稳，“未发生编号洪水”（不存在“2021年长江1号洪水”；E03/E05的“第1场洪水”为42000 m³/s的非编号洪水，而“1号洪水”属于2020年E04）。因题干预设了不存在的事件，不应作为合法拒答测试，建议DROP。",
+      "requires_rerun": true,
+      "replacement_required": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-243",
+      "action": "REVISE",
+      "question_type": "T4_aggregation",
+      "current_question": "2019年三峡左右岸电站厂房高程67m水轮机层垂直位移年变化量上限与累计沉降上限两项中，数值最大的是哪一项，数值为多少mm？",
+      "proposed_patch": {
+        "question": "2019年三峡左右岸电站厂房高程67m水轮机层垂直位移年变化量上限与截至12月累计沉降上限分别为多少mm？",
+        "gold_answer": "垂直位移年变化量上限为1.53mm；截至12月累计沉降上限为15.74mm。",
+        "gold_num_val": null,
+        "gold_unit": "",
+        "required_keywords": [
+          "垂直位移年变化量上限1.53mm",
+          "累计沉降上限15.74mm"
+        ],
+        "strict_required_keywords": null,
+        "reason": "Avoid comparing an annual increment with a multi-year cumulative quantity; request both values without a cross-caliber maximum."
+      },
+      "reason": "Avoid comparing an annual increment with a multi-year cumulative quantity; request both values without a cross-caliber maximum.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-208",
+      "action": "REVISE",
+      "question_type": "T3_multihop",
+      "current_question": "2020年报告与2021年报告分别记载的库区干流段（江津至大坝）累计淤积泥沙相差多少万m³？",
+      "proposed_patch": {
+        "question": "按2020年报和2021年报正文直接标注的2020年/2021年库区干流段（江津至大坝）累计淤积泥沙值，两年相差多少万m³（不解释为当年增量）？",
+        "gold_answer": "4160万m³（2020年为10657万m³，2021年为6497万m³）",
+        "gold_num_val": 4160.0,
+        "gold_unit": "万m³",
+        "required_keywords": [],
+        "strict_required_keywords": null,
+        "reason": "Lock the report-year cumulative-value caliber and exclude annual-increment or since-impoundment interpretations."
+      },
+      "reason": "Lock the report-year cumulative-value caliber and exclude annual-increment or since-impoundment interpretations.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-158",
+      "action": "REVISE",
+      "question_type": "T2_static",
+      "current_question": "太湖局水文局（信息中心）开展太湖及河网代表站水位日常化水位预报时，共涉及几个河网代表站？",
+      "proposed_patch": {
+        "question": "2024年太湖局水文局（信息中心）开展太湖及河网代表站水位日常化水位预报时，共涉及几个河网代表站？",
+        "gold_answer": "8个",
+        "gold_num_val": 8.0,
+        "gold_unit": "个",
+        "required_keywords": [],
+        "strict_required_keywords": null,
+        "reason": "Add the missing report year because the station count differs across annual reports."
+      },
+      "reason": "Add the missing report year because the station count differs across annual reports.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-301",
+      "action": "REVISE",
+      "question_type": "T4_aggregation",
+      "current_question": "2024年太湖局水文局（信息中心）全年编制并报送的水情月报、汛情快报、台风防御动态三类材料中，期数并列最多的是哪两类，各为多少期？",
+      "proposed_patch": {
+        "question": "2024年太湖局水文局（信息中心）全年编制并报送的水情月报、汛情快报、台风防御动态三类材料中，编制期数最多的是哪一类或哪几类，各为多少期？",
+        "gold_answer": "水情月报与汛情快报并列最多，均为12期",
+        "gold_num_val": 12.0,
+        "gold_unit": "期",
+        "required_keywords": [],
+        "strict_required_keywords": [
+          "水情月报",
+          "汛情快报"
+        ],
+        "reason": "Remove the answer-structure hint '并列最多的是哪两类' while preserving tied extrema."
+      },
+      "reason": "Remove the answer-structure hint '并列最多的是哪两类' while preserving tied extrema.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-242",
+      "action": "REVISE",
+      "question_type": "T4_aggregation",
+      "current_question": "2024年九龙江北溪支流雁石溪东兴水位站、西溪郑店水文站、北溪浦南水文站三站的年最高水位中，最高的是哪一站，数值为多少米？",
+      "proposed_patch": {
+        "question": "2024年九龙江北溪支流雁石溪东兴水位站、西溪郑店水文站、北溪浦南水文站的年最高水位分别是多少米？",
+        "gold_answer": "雁石溪东兴水位站321.03米，西溪郑店水文站6.13米，北溪浦南水文站8.91米。",
+        "gold_num_val": null,
+        "gold_unit": "",
+        "required_keywords": [
+          "雁石溪东兴水位站321.03米",
+          "西溪郑店水文站6.13米",
+          "北溪浦南水文站8.91米"
+        ],
+        "strict_required_keywords": null,
+        "reason": "Avoid ranking absolute water levels across sites with different vertical datums; request the three reported values instead."
+      },
+      "reason": "Avoid ranking absolute water levels across sites with different vertical datums; request the three reported values instead.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-300",
+      "action": "REVISE",
+      "question_type": "T4_aggregation",
+      "current_question": "2019年与2020年三峡集团长江鲟人工繁殖相关鱼苗合计是多少万尾？",
+      "proposed_patch": {
+        "question": "2019年三峡集团长江鲟人工繁殖获得的孵化仔鱼约多少万尾，2020年成功孵化鱼苗多少万尾，两者合计约多少万尾？",
+        "gold_answer": "2019年孵化仔鱼约5万尾，2020年孵化鱼苗15万尾，合计约20万尾。",
+        "gold_num_val": 20.0,
+        "gold_unit": "万尾",
+        "required_keywords": [
+          "孵化仔鱼",
+          "5万尾",
+          "15万尾",
+          "20万尾"
+        ],
+        "strict_required_keywords": null,
+        "reason": "Define the aggregation caliber as hatched larvae/fry and preserve approximate quantities."
+      },
+      "reason": "Define the aggregation caliber as hatched larvae/fry and preserve approximate quantities.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-318",
+      "action": "REVISE",
+      "question_type": "T4_aggregation",
+      "current_question": "2018—2019年度岁修，三峡电站发变电主设备完成的C级检修19台次与D级检修12台次中，检修数量最大的是哪个分项，数值为多少台次？",
+      "proposed_patch": {
+        "question": "2018—2019年度岁修，三峡电站发变电主设备完成的C级检修与D级检修中，检修数量最大的是哪个分项，数值为多少台次？",
+        "gold_answer": "C级检修最大，为19台次",
+        "gold_num_val": 19.0,
+        "gold_unit": "台次",
+        "required_keywords": [],
+        "strict_required_keywords": [
+          "C级检修"
+        ],
+        "reason": "Remove the two numeric answers from the question to eliminate direct answer leakage."
+      },
+      "reason": "Remove the two numeric answers from the question to eliminate direct answer leakage.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-166",
+      "action": "REVISE",
+      "question_type": "T3_multihop",
+      "current_question": "2020年与2021年三峡水库来水总量相差多少亿m³？",
+      "proposed_patch": {
+        "question": "分别采用2020年报和2021年报正文直接记载的年度来水总量（不混用2021年报回溯的2020年同期值），2020年与2021年三峡水库来水总量相差多少亿m³？",
+        "gold_answer": "710.48亿m³（2020年为5246.88亿m³，2021年为4536.4亿m³）",
+        "gold_num_val": 710.48,
+        "gold_unit": "亿m³",
+        "required_keywords": [],
+        "strict_required_keywords": null,
+        "reason": "Make the cross-report source-adjudication rule explicit because the 2021 report restates 2020 as 5247.8亿m³."
+      },
+      "reason": "Make the cross-report source-adjudication rule explicit because the 2021 report restates 2020 as 5247.8亿m³.",
+      "requires_rerun": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    },
+    {
+      "qid": "TST-336",
+      "action": "DROP_AND_REPLACE",
+      "question_type": "T5_unanswerable",
+      "current_question": "根据太湖流域及东南诸河2024年水文运行报告，太湖局水文局在2025年共开展太湖及8个河网代表站水位日常化水位预报多少期？",
+      "proposed_patch": null,
+      "reason": "题干自相矛盾：明确限定依据“2024年水文运行报告”，却询问“在2025年”的预报期数（实为E01中2024年“开展太湖及8个河网代表站水位日常化水位预报171期”的年份笔误）。因题干内部年份自相矛盾且修正笔误后为可答题（171期），无法形成合法拒答测试，建议DROP。",
+      "requires_rerun": true,
+      "replacement_required": true,
+      "status": "CANDIDATE_NOT_APPLIED"
+    }
+  ],
+  "note": "Frozen v2 files are unchanged. Two T5 replacements must be selected and reviewed before freezing v3."
+}

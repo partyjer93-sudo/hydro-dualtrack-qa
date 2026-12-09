@@ -1,0 +1,59 @@
+{
+  "generated_date": "2026-11-24",
+  "benchmark": "benchmark/test_400_v3.jsonl",
+  "locked_hyperparameters": {
+    "alpha": 0.5,
+    "beta": 0.5
+  },
+  "n_requires_rerun_test_in_diff": 12,
+  "dropped_qids": [
+    "TST-336",
+    "TST-352"
+  ],
+  "active_rerun_qids": [
+    "TST-158",
+    "TST-166",
+    "TST-208",
+    "TST-242",
+    "TST-243",
+    "TST-300",
+    "TST-301",
+    "TST-318",
+    "TST-401",
+    "TST-402"
+  ],
+  "unchanged_items_count": 390,
+  "suites": {
+    "main_8methods_dual_backbone": {
+      "n_items_per_run": 10,
+      "cache_hits": 18,
+      "api_calls": 162,
+      "input_tokens": 363599,
+      "output_tokens": 13120,
+      "embedding_api_calls": 18
+    },
+    "ablations_6variants_deepseek": {
+      "n_items_per_run": 10,
+      "cache_hits": 25,
+      "api_calls": 35,
+      "input_tokens": 85560,
+      "output_tokens": 2753,
+      "embedding_api_calls": 0
+    },
+    "sensitivity_14configs_deepseek": {
+      "n_items_per_run": 10,
+      "cache_hits": 60,
+      "api_calls": 80,
+      "input_tokens": 270968,
+      "output_tokens": 6199,
+      "embedding_api_calls": 0
+    }
+  },
+  "grand_totals": {
+    "cache_hits": 103,
+    "api_calls": 277,
+    "input_tokens": 720127,
+    "output_tokens": 22072,
+    "embedding_api_calls": 18
+  }
+}

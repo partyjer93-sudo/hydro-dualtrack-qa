@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "source_file": "<LOCAL_WORKSPACE>/Downloads\\t5_clarification_blind_completed.csv",
+  "source_sha256": "27fa6f7a3194f4e8fdd8dc4bc2292ce12d8a211d85deca8d72bcfaa88530c202",
+  "n_t5_clarified": 20,
+  "t5_clarification_decisions": {
+    "DROP": 2,
+    "KEEP": 18
+  },
+  "final_human_decision_counts": {
+    "PASS": 70,
+    "EXCLUDE": 2,
+    "REVISE": 8
+  },
+  "proposed_v3_action_counts": {
+    "KEEP": 70,
+    "DROP_AND_REPLACE": 2,
+    "REVISE": 8
+  },
+  "revision_qids": [
+    "TST-158",
+    "TST-166",
+    "TST-208",
+    "TST-242",
+    "TST-243",
+    "TST-300",
+    "TST-301",
+    "TST-318"
+  ],
+  "drop_and_replace_qids": [
+    "TST-336",
+    "TST-352"
+  ],
+  "replacement_shortlist_qids": [
+    "TST-324",
+    "TST-329",
+    "TST-337",
+    "TST-342"
+  ],
+  "n_patch_candidates": 10,
+  "n_replacement_candidates": 4,
+  "benchmark_data_hashes_unchanged": true,
+  "benchmark_data_hash_checks": {
+    "dev_100_v2.jsonl": {
+      "expected": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+      "actual": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+      "match": true
+    },
+    "test_400_v2.jsonl": {
+      "expected": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15",
+      "actual": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15",
+      "match": true
+    },
+    "hydro_multihop_500_v2.jsonl": {
+      "expected": "d0f2ffac03a0ef4e440a79441dbf8aa6d8236fd38cdcd4253f63084035eb0604",
+      "actual": "d0f2ffac03a0ef4e440a79441dbf8aa6d8236fd38cdcd4253f63084035eb0604",
+      "match": true
+    }
+  },
+  "v3_applied": false
+}

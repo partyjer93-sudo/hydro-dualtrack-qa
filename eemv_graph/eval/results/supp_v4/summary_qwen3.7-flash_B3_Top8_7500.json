@@ -1,0 +1,103 @@
+{
+  "n_questions": 400,
+  "n_retrieval_questions": 320,
+  "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+  "overall_strict_acc": 0.905,
+  "overall_strict_ci95": [
+    0.875,
+    0.9325
+  ],
+  "overall_relaxed_acc": 0.95,
+  "overall_token_f1": 0.8484,
+  "ea_precision": 0.0031,
+  "ea_recall": 0.0031,
+  "ea_f1": 0.0031,
+  "citation_coverage": 0.005,
+  "recall_at_5": 0.896,
+  "recall_at_10": 0.9634,
+  "ndcg_at_10": 0.8565,
+  "avg_cpu_ms": 3.206,
+  "avg_context_chars": 6531.9,
+  "by_type": {
+    "T1_single_hop": {
+      "n": 80,
+      "strict_acc": 0.975,
+      "strict_ci95": [
+        0.9375,
+        1.0
+      ],
+      "relaxed_acc": 0.975,
+      "token_f1": 0.8307
+    },
+    "T2_static": {
+      "n": 80,
+      "strict_acc": 0.9625,
+      "strict_ci95": [
+        0.9125,
+        1.0
+      ],
+      "relaxed_acc": 0.9625,
+      "token_f1": 0.7919
+    },
+    "T3_multihop": {
+      "n": 80,
+      "strict_acc": 0.9125,
+      "strict_ci95": [
+        0.85,
+        0.9625
+      ],
+      "relaxed_acc": 0.9125,
+      "token_f1": 0.8125
+    },
+    "T4_aggregation": {
+      "n": 80,
+      "strict_acc": 0.8625,
+      "strict_ci95": [
+        0.7875,
+        0.9375
+      ],
+      "relaxed_acc": 0.9,
+      "token_f1": 0.8069
+    },
+    "T5_unanswerable": {
+      "n": 80,
+      "strict_acc": 0.8125,
+      "strict_ci95": [
+        0.725,
+        0.8875
+      ],
+      "relaxed_acc": 1.0,
+      "token_f1": 1.0
+    }
+  },
+  "strict_reason_counts": {
+    "numeric_match": 235,
+    "abstained": 9,
+    "descriptive_keywords": 25,
+    "descriptive_mismatch": 5,
+    "wrong_number_or_unit": 6,
+    "numeric_label_match": 37,
+    "missing_extrema_label:第三场拦蓄洪量": 1,
+    "missing_extrema_label:中华鲟繁育出苗数": 1,
+    "missing_extrema_label:重力坝各相邻坝段沉降差上限": 1,
+    "valid_abstention": 65,
+    "fabricated_quantity": 15
+  },
+  "est_prompt_tokens": 4701.7,
+  "method": "B3_Top8_7500",
+  "model": "qwen3.7-flash",
+  "wall_sec": 38.24,
+  "run_llm_delta": {
+    "cache_hits": 0,
+    "api_calls": 400,
+    "input_tokens": 2174914,
+    "output_tokens": 32682
+  },
+  "avg_input_tokens": 5437.28,
+  "avg_output_tokens": 81.7,
+  "avg_total_tokens": 5518.99,
+  "token_source": "sqlite_api_usage_cache_exact_prompt",
+  "avg_retrieval_cpu_ms": 2.125,
+  "retrieval_cpu_p50_ms": 1.874,
+  "retrieval_cpu_p95_ms": 4.134
+}

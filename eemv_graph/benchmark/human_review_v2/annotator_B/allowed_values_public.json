@@ -1,0 +1,44 @@
+{
+  "question_clear": [
+    "YES",
+    "NO",
+    "UNCERTAIN"
+  ],
+  "answerable_from_evidence": [
+    "YES",
+    "NO",
+    "UNCERTAIN"
+  ],
+  "single_correct_answer": [
+    "YES",
+    "NO",
+    "UNCERTAIN"
+  ],
+  "units_caliber_consistent": [
+    "YES",
+    "NO",
+    "NA",
+    "UNCERTAIN"
+  ],
+  "evidence_sufficient": [
+    "YES",
+    "PARTIAL",
+    "NO"
+  ],
+  "benchmark_decision": [
+    "PASS",
+    "REVISE",
+    "EXCLUDE"
+  ],
+  "issue_category": [
+    "NONE",
+    "AMBIGUOUS_QUESTION",
+    "WRONG_ANSWER",
+    "UNIT_CALIBER",
+    "AGGREGATION_OVERLAP",
+    "MISSING_EVIDENCE",
+    "UNANSWERABLE_MISLABELED",
+    "SOURCE_CONFLICT",
+    "OTHER"
+  ]
+}

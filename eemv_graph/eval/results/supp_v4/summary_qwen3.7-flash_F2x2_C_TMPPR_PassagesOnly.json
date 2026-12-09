@@ -1,0 +1,102 @@
+{
+  "n_questions": 400,
+  "n_retrieval_questions": 320,
+  "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+  "overall_strict_acc": 0.8575,
+  "overall_strict_ci95": [
+    0.8225,
+    0.89
+  ],
+  "overall_relaxed_acc": 0.91,
+  "overall_token_f1": 0.826,
+  "ea_precision": 0.0031,
+  "ea_recall": 0.0031,
+  "ea_f1": 0.0031,
+  "citation_coverage": 0.005,
+  "recall_at_5": 0.8788,
+  "recall_at_10": 0.932,
+  "ndcg_at_10": 0.8314,
+  "avg_cpu_ms": 11.435,
+  "avg_context_chars": 3677.1,
+  "by_type": {
+    "T1_single_hop": {
+      "n": 80,
+      "strict_acc": 0.9875,
+      "strict_ci95": [
+        0.9625,
+        1.0
+      ],
+      "relaxed_acc": 0.9875,
+      "token_f1": 0.8408
+    },
+    "T2_static": {
+      "n": 80,
+      "strict_acc": 0.9125,
+      "strict_ci95": [
+        0.85,
+        0.9625
+      ],
+      "relaxed_acc": 0.9125,
+      "token_f1": 0.7497
+    },
+    "T3_multihop": {
+      "n": 80,
+      "strict_acc": 0.8,
+      "strict_ci95": [
+        0.7125,
+        0.8875
+      ],
+      "relaxed_acc": 0.8,
+      "token_f1": 0.7524
+    },
+    "T4_aggregation": {
+      "n": 80,
+      "strict_acc": 0.8125,
+      "strict_ci95": [
+        0.725,
+        0.8875
+      ],
+      "relaxed_acc": 0.85,
+      "token_f1": 0.7871
+    },
+    "T5_unanswerable": {
+      "n": 80,
+      "strict_acc": 0.775,
+      "strict_ci95": [
+        0.675,
+        0.8625
+      ],
+      "relaxed_acc": 1.0,
+      "token_f1": 1.0
+    }
+  },
+  "strict_reason_counts": {
+    "numeric_match": 221,
+    "abstained": 20,
+    "descriptive_keywords": 23,
+    "descriptive_mismatch": 7,
+    "wrong_number_or_unit": 10,
+    "missing_extrema_label:第三场拦蓄洪量": 1,
+    "numeric_label_match": 37,
+    "missing_extrema_label:重力坝各相邻坝段沉降差上限": 1,
+    "fabricated_quantity": 18,
+    "valid_abstention": 62
+  },
+  "est_prompt_tokens": 2760.4,
+  "method": "F2x2_C_TMPPR_PassagesOnly",
+  "model": "qwen3.7-flash",
+  "wall_sec": 21.86,
+  "run_llm_delta": {
+    "cache_hits": 201,
+    "api_calls": 199,
+    "input_tokens": 647451,
+    "output_tokens": 15813
+  },
+  "avg_input_tokens": 3231.03,
+  "avg_output_tokens": 81.81,
+  "avg_total_tokens": 3312.84,
+  "token_source": "sqlite_api_usage_cache_exact_prompt",
+  "avg_retrieval_cpu_ms": 13.501,
+  "retrieval_cpu_p50_ms": 12.865,
+  "retrieval_cpu_p95_ms": 17.607
+}

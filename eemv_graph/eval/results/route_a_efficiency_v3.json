@@ -1,0 +1,171 @@
+{
+  "generated_date": "2026-11-24",
+  "benchmark": "test_400_v3.jsonl",
+  "status": "PASS",
+  "api_calls": 0,
+  "unresolved_llm_cache_misses": 0,
+  "exact_prompt_cache_misses": 0,
+  "embedding_cache_misses": 0,
+  "context_reconstructions_verified": 6400,
+  "cached_answers_verified": 6400,
+  "token_match_method_counts": {
+    "exact_prompt": 6400
+  },
+  "token_match_fallbacks": [],
+  "context_length_mismatches": [],
+  "cpu_repeats_per_item": 5,
+  "cpu_aggregation": "mean across 400 per-item medians; p50/p95 across per-item medians",
+  "token_scope": "Stored API usage for each logical QA request; B4 also includes cached Qwen dual-level keyword extraction. Shared prompts may be cache hits in a rerun and are not additional billed calls.",
+  "cpu_scope": "Wall-clock retrieval including cached embedding lookup, graph/lexical scoring, PPR, readout, closure/guard and context packing; excludes all LLM generation and B4 keyword extraction.",
+  "token_match_caveat": "Exact prompt hash plus answer verification is preferred. Unique stage/answer or answer/token-usage fallbacks are used when original prompts cannot be reconstructed byte-for-byte.",
+  "backbones": {
+    "deepseek-v4.1-flash": {
+      "B1_Zero_Shot": {
+        "n": 400,
+        "avg_input_tokens": 320.24,
+        "avg_output_tokens": 54.11,
+        "avg_total_tokens": 374.35,
+        "avg_retrieval_cpu_ms": 0.0,
+        "retrieval_cpu_p50_ms": 0.0,
+        "retrieval_cpu_p95_ms": 0.0
+      },
+      "B2_Naive_Dense_RAG": {
+        "n": 400,
+        "avg_input_tokens": 2907.64,
+        "avg_output_tokens": 63.53,
+        "avg_total_tokens": 2971.17,
+        "avg_retrieval_cpu_ms": 0.028,
+        "retrieval_cpu_p50_ms": 0.026,
+        "retrieval_cpu_p95_ms": 0.042
+      },
+      "B3_Hybrid_BM25_Dense": {
+        "n": 400,
+        "avg_input_tokens": 2880.43,
+        "avg_output_tokens": 63.34,
+        "avg_total_tokens": 2943.76,
+        "avg_retrieval_cpu_ms": 1.866,
+        "retrieval_cpu_p50_ms": 1.729,
+        "retrieval_cpu_p95_ms": 3.249
+      },
+      "B4_LightRAG": {
+        "n": 400,
+        "avg_input_tokens": 2928.27,
+        "avg_output_tokens": 147.87,
+        "avg_total_tokens": 3076.14,
+        "avg_retrieval_cpu_ms": 4.754,
+        "retrieval_cpu_p50_ms": 4.661,
+        "retrieval_cpu_p95_ms": 5.538
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "n": 400,
+        "avg_input_tokens": 2908.04,
+        "avg_output_tokens": 63.11,
+        "avg_total_tokens": 2971.15,
+        "avg_retrieval_cpu_ms": 3.273,
+        "retrieval_cpu_p50_ms": 3.188,
+        "retrieval_cpu_p95_ms": 3.832
+      },
+      "B6_EEMV_Baseline": {
+        "n": 400,
+        "avg_input_tokens": 1087.37,
+        "avg_output_tokens": 63.33,
+        "avg_total_tokens": 1150.69,
+        "avg_retrieval_cpu_ms": 7.264,
+        "retrieval_cpu_p50_ms": 7.198,
+        "retrieval_cpu_p95_ms": 8.306
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "n": 400,
+        "avg_input_tokens": 2923.64,
+        "avg_output_tokens": 64.46,
+        "avg_total_tokens": 2988.1,
+        "avg_retrieval_cpu_ms": 10.743,
+        "retrieval_cpu_p50_ms": 10.528,
+        "retrieval_cpu_p95_ms": 12.56
+      },
+      "Ours_EEMV_HippoRAG": {
+        "n": 400,
+        "avg_input_tokens": 3203.18,
+        "avg_output_tokens": 64.38,
+        "avg_total_tokens": 3267.57,
+        "avg_retrieval_cpu_ms": 13.247,
+        "retrieval_cpu_p50_ms": 12.818,
+        "retrieval_cpu_p95_ms": 16.494
+      }
+    },
+    "qwen3.7-flash": {
+      "B1_Zero_Shot": {
+        "n": 400,
+        "avg_input_tokens": 348.51,
+        "avg_output_tokens": 59.96,
+        "avg_total_tokens": 408.48,
+        "avg_retrieval_cpu_ms": 0.0,
+        "retrieval_cpu_p50_ms": 0.0,
+        "retrieval_cpu_p95_ms": 0.0
+      },
+      "B2_Naive_Dense_RAG": {
+        "n": 400,
+        "avg_input_tokens": 3204.48,
+        "avg_output_tokens": 81.33,
+        "avg_total_tokens": 3285.81,
+        "avg_retrieval_cpu_ms": 0.028,
+        "retrieval_cpu_p50_ms": 0.026,
+        "retrieval_cpu_p95_ms": 0.042
+      },
+      "B3_Hybrid_BM25_Dense": {
+        "n": 400,
+        "avg_input_tokens": 3171.91,
+        "avg_output_tokens": 81.84,
+        "avg_total_tokens": 3253.76,
+        "avg_retrieval_cpu_ms": 1.866,
+        "retrieval_cpu_p50_ms": 1.729,
+        "retrieval_cpu_p95_ms": 3.249
+      },
+      "B4_LightRAG": {
+        "n": 400,
+        "avg_input_tokens": 3263.85,
+        "avg_output_tokens": 168.02,
+        "avg_total_tokens": 3431.87,
+        "avg_retrieval_cpu_ms": 4.754,
+        "retrieval_cpu_p50_ms": 4.661,
+        "retrieval_cpu_p95_ms": 5.538
+      },
+      "B5_Vanilla_HippoRAG2": {
+        "n": 400,
+        "avg_input_tokens": 3209.11,
+        "avg_output_tokens": 80.91,
+        "avg_total_tokens": 3290.02,
+        "avg_retrieval_cpu_ms": 3.273,
+        "retrieval_cpu_p50_ms": 3.188,
+        "retrieval_cpu_p95_ms": 3.832
+      },
+      "B6_EEMV_Baseline": {
+        "n": 400,
+        "avg_input_tokens": 1171.76,
+        "avg_output_tokens": 84.62,
+        "avg_total_tokens": 1256.38,
+        "avg_retrieval_cpu_ms": 7.264,
+        "retrieval_cpu_p50_ms": 7.198,
+        "retrieval_cpu_p95_ms": 8.306
+      },
+      "B7_EEMV_Vanilla_PPR": {
+        "n": 400,
+        "avg_input_tokens": 3228.58,
+        "avg_output_tokens": 82.01,
+        "avg_total_tokens": 3310.59,
+        "avg_retrieval_cpu_ms": 10.743,
+        "retrieval_cpu_p50_ms": 10.528,
+        "retrieval_cpu_p95_ms": 12.56
+      },
+      "Ours_EEMV_HippoRAG": {
+        "n": 400,
+        "avg_input_tokens": 3573.07,
+        "avg_output_tokens": 82.42,
+        "avg_total_tokens": 3655.48,
+        "avg_retrieval_cpu_ms": 13.247,
+        "retrieval_cpu_p50_ms": 12.818,
+        "retrieval_cpu_p95_ms": 16.494
+      }
+    }
+  }
+}

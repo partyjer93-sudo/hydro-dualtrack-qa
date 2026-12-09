@@ -1,0 +1,61 @@
+{
+  "benchmark_name": "HydroMultiHop-500-v3",
+  "author_model": "glm-5.2",
+  "source_isolation": "Built strictly from corpus/passages.jsonl; zero access to EEMV graph nodes/edges",
+  "dev_count": 100,
+  "test_count": 400,
+  "total_count": 500,
+  "by_type_dev": {
+    "T1_single_hop": 20,
+    "T2_static": 20,
+    "T3_multihop": 20,
+    "T4_aggregation": 20,
+    "T5_unanswerable": 20
+  },
+  "by_type_test": {
+    "T1_single_hop": 80,
+    "T2_static": 80,
+    "T3_multihop": 80,
+    "T4_aggregation": 80,
+    "T5_unanswerable": 80
+  },
+  "raw_verified_pool_sizes": {
+    "T1": 176,
+    "T2": 224,
+    "T3": 144,
+    "T4": 140,
+    "T5": 193
+  },
+  "sha256": {
+    "dev_100_v3.jsonl": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+    "test_400_v3.jsonl": "20c27a4946eed58262ec740d1601935c44c39236f59537dca3112a162e721636",
+    "hydro_multihop_500_v3.jsonl": "7cb61ecf68187c1c04b2b77080898725a5a4cc06098560fe99091412384d8ab2"
+  },
+  "version": "v3",
+  "frozen_status": "FROZEN_V3_HUMAN_REVIEW_PATCHED",
+  "parent_sha256": {
+    "dev_100_v2.jsonl": "bc95898847604e634c1b008f60e93a2265f59deecb07df0129bd8ea5a3e2c24b",
+    "test_400_v2.jsonl": "70d9db204ae24165f6d942a9e760b50aeaa1f30cd8f832dceace726e5f74bd15",
+    "hydro_multihop_500_v2.jsonl": "d0f2ffac03a0ef4e440a79441dbf8aa6d8236fd38cdcd4253f63084035eb0604"
+  },
+  "qc_changed_items": 10,
+  "qc_requires_rerun_test": 12,
+  "human_blind_review_completed": true,
+  "available_types": [
+    "T1_single_hop",
+    "T2_static",
+    "T3_multihop",
+    "T4_aggregation",
+    "T5_unanswerable"
+  ],
+  "schema_note": "T5_unanswerable is the abstention type; there is no separate T5_mixed or T6_unanswerable subset.",
+  "human_review_receipt": "benchmark/human_review_v2/admin/benchmark_human_review_receipt.json",
+  "replacement_qids": [
+    "TST-401",
+    "TST-402"
+  ],
+  "removed_qids": [
+    "TST-336",
+    "TST-352"
+  ]
+}

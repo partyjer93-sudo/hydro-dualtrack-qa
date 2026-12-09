@@ -1,0 +1,9 @@
+T5 拒答题规则澄清复核
+
+本包用于纠正一个可能的规则理解偏差，不改变此前的独立 κ 或原始裁决记录。
+1. 本题候选属于 T5_unanswerable。没有答案、年份不在语料中、报告未记载，均可以是合法拒答原因。
+2. 请判断问题是否清晰、是否确实无法从本 Benchmark 语料回答、是否适合作为拒答测试。
+3. clarified_decision: KEEP=合法拒答题，保留；REVISE=修改后可成为合法拒答题；DROP=前提错误、自相矛盾或无法形成合法拒答测试。
+4. valid_unanswerable_test: YES/NO/UNCERTAIN。answerable_from_evidence 通常应为 NO；若认为可答，请给出答案并说明原标注问题。
+5. evidence_sufficient_for_abstention: YES/PARTIAL/NO，判断所给证据是否足以支持“无法回答”的结论。
+6. 不要查看 A/B/ADJ 原标签或标准答案；无法判断时使用 UNCERTAIN。

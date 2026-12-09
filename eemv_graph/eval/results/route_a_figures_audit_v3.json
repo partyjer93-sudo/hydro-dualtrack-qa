@@ -1,0 +1,84 @@
+{
+  "generated_date": "2026-11-24",
+  "benchmark": "HydroMultiHop-500-v3",
+  "status": "PASS",
+  "n_figures": 4,
+  "n_files": 12,
+  "files": [
+    "fig1_eemv_hipporag_framework.svg",
+    "fig1_eemv_hipporag_framework.png",
+    "fig1_eemv_hipporag_framework.pdf",
+    "fig2_main_comparison_by_type.svg",
+    "fig2_main_comparison_by_type.png",
+    "fig2_main_comparison_by_type.pdf",
+    "fig3_ablation_study.svg",
+    "fig3_ablation_study.png",
+    "fig3_ablation_study.pdf",
+    "fig4_sensitivity_and_pareto.svg",
+    "fig4_sensitivity_and_pareto.png",
+    "fig4_sensitivity_and_pareto.pdf"
+  ],
+  "sha256": {
+    "fig1_eemv_hipporag_framework.svg": "23bcd1097e453830da16b63e9c27f1623644de5885a70ac93e47e770a3a59baf",
+    "fig1_eemv_hipporag_framework.png": "f8b60cef4fbf4f9b9497d582a452632a9aef2644cf3bbcb8b836505fb701433e",
+    "fig1_eemv_hipporag_framework.pdf": "983e14deecaf5410111939ba01b3d1c8e1698e1512825414cb07eb2c1fa70da0",
+    "fig2_main_comparison_by_type.svg": "7c138707e78f9d88ab52ff980df62061adf008120619a9359f2e3fd5b007f2b2",
+    "fig2_main_comparison_by_type.png": "6a0933c8faa766806251bae4d7bec833453a258e3ace964911df6c1ab14273b7",
+    "fig2_main_comparison_by_type.pdf": "8b3984f486f30d5c44c1c44586f1e8bec39262c4f0bc37ca142e04e0bf6483f0",
+    "fig3_ablation_study.svg": "b3d307ff6dfd3cebb00051f629a021caca84f8d8ca6330aea3646afc1b7417ae",
+    "fig3_ablation_study.png": "489c6a4e4cb85f059bc4628f12c61e8c9cff47692b1d818d8fae7dd96b48849f",
+    "fig3_ablation_study.pdf": "d0cd51bcde04620fe8b6ea3da591c42e7f6c3fd516b81a8045bf64195af90c37",
+    "fig4_sensitivity_and_pareto.svg": "05d804a4af40b0e4d28f623b90da2ed1967f6aac30e070cffd99651d51780889",
+    "fig4_sensitivity_and_pareto.png": "99a322c56ff8802f13068491ca72e2879babe06218068ef9c5eabb85e5b2e6d4",
+    "fig4_sensitivity_and_pareto.pdf": "369180ee7c8ed4b385ffca7b5aa206c1ac15ebcf55b8053580e8d299390c075f"
+  },
+  "checks": {
+    "fig1_eemv_hipporag_framework": {
+      "svg_xml": true,
+      "png_rgb_300dpi": true,
+      "pdf_one_page_text": true
+    },
+    "fig2_main_comparison_by_type": {
+      "svg_xml": true,
+      "png_rgb_300dpi": true,
+      "pdf_one_page_text": true
+    },
+    "fig3_ablation_study": {
+      "svg_xml": true,
+      "png_rgb_300dpi": true,
+      "pdf_one_page_text": true
+    },
+    "fig4_sensitivity_and_pareto": {
+      "svg_xml": true,
+      "png_rgb_300dpi": true,
+      "pdf_one_page_text": true
+    }
+  },
+  "data_consistency": {
+    "v3_data_verified": true,
+    "b7_in_main_and_fig2": true,
+    "t3_t4_holm_in_fig2": true,
+    "ours_labels_match_v3_json": true,
+    "ablation_labels_match_v3_json": true,
+    "retrieval_denominator_test_320": true,
+    "measured_token_label": true,
+    "efficiency_api_calls": 0,
+    "token_match_method_counts": {
+      "exact_prompt": 6400
+    }
+  },
+  "manual_visual_review": {
+    "completed": true,
+    "reviewer": "main_agent",
+    "checked": [
+      "clipping",
+      "legends",
+      "zero baselines",
+      "zoomed-axis disclosure",
+      "Panel C leader-line separation",
+      "B7 visibility",
+      "T3+T4 Holm brackets",
+      "Test-320 note"
+    ]
+  }
+}

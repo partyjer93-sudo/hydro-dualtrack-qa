@@ -1,0 +1,219 @@
+{
+  "@context": {
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "ssn": "http://www.w3.org/ns/ssn/",
+    "time": "http://www.w3.org/2006/time#",
+    "qb": "http://purl.org/linked-data/cube#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "eemv": "https://w3id.org/eemv/vocab#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:eemv:observation:fact_b5dc0c4f3801",
+      "@type": [
+        "sosa:Observation",
+        "qb:Observation",
+        "prov:Entity"
+      ],
+      "sosa:hasFeatureOfInterest": {
+        "@id": "urn:eemv:entity:三峡水库",
+        "@type": "sosa:FeatureOfInterest",
+        "rdfs:label": "三峡水库"
+      },
+      "sosa:observedProperty": {
+        "@id": "urn:eemv:metric:入库沙量",
+        "@type": "sosa:ObservableProperty",
+        "rdfs:label": "入库沙量",
+        "eemv:statisticalCaliber": "入库沙峰过程"
+      },
+      "sosa:phenomenonTime": {
+        "@id": "urn:eemv:time:fact_b5dc0c4f3801",
+        "@type": "time:Interval",
+        "rdfs:label": "2020年8月13—23日",
+        "time:hasBeginning": {
+          "@type": "time:Instant",
+          "time:inXSDDate": {
+            "@value": "2020-08-13",
+            "@type": "xsd:date"
+          }
+        },
+        "time:hasEnd": {
+          "@type": "time:Instant",
+          "time:inXSDDate": {
+            "@value": "2020-08-23",
+            "@type": "xsd:date"
+          }
+        }
+      },
+      "sosa:hasResult": {
+        "@type": "qudt:QuantityValue",
+        "qudt:numericValue": {
+          "@value": 12650.0,
+          "@type": "xsd:decimal"
+        },
+        "eemv:rawUnit": "万t",
+        "eemv:canonicalUnit": "亿t",
+        "eemv:canonicalNumericValue": {
+          "@value": 1.265,
+          "@type": "xsd:decimal"
+        }
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "urn:eemv:passage:WH-SX-2020-U11-P01",
+        "@type": "prov:Entity",
+        "eemv:passageId": "WH-SX-2020-U11-P01",
+        "eemv:unitId": "WH-SX-2020-U11",
+        "prov:isPartOf": {
+          "@id": "urn:eemv:document:WH-SX-2020",
+          "@type": "prov:Entity",
+          "eemv:docId": "WH-SX-2020",
+          "eemv:publicationYear": {
+            "@value": 2020,
+            "@type": "xsd:gYear"
+          }
+        },
+        "prov:value": "对应入库沙量为12650万ｔ"
+      },
+      "eemv:extractionSource": "llm"
+    },
+    {
+      "@id": "urn:eemv:observation:fact_eb4ae1987f63",
+      "@type": [
+        "sosa:Observation",
+        "qb:Observation",
+        "prov:Entity"
+      ],
+      "sosa:hasFeatureOfInterest": {
+        "@id": "urn:eemv:entity:太湖",
+        "@type": "sosa:FeatureOfInterest",
+        "rdfs:label": "太湖"
+      },
+      "sosa:observedProperty": {
+        "@id": "urn:eemv:metric:最高水位",
+        "@type": "sosa:ObservableProperty",
+        "rdfs:label": "最高水位",
+        "eemv:statisticalCaliber": "年最高"
+      },
+      "sosa:phenomenonTime": {
+        "@id": "urn:eemv:time:fact_eb4ae1987f63",
+        "@type": "time:Interval",
+        "rdfs:label": "2023年",
+        "time:hasBeginning": {
+          "@type": "time:Instant",
+          "time:inXSDDate": {
+            "@value": "2023-01-01",
+            "@type": "xsd:date"
+          }
+        },
+        "time:hasEnd": {
+          "@type": "time:Instant",
+          "time:inXSDDate": {
+            "@value": "2023-12-31",
+            "@type": "xsd:date"
+          }
+        }
+      },
+      "sosa:hasResult": {
+        "@type": "qudt:QuantityValue",
+        "qudt:numericValue": {
+          "@value": 3.7,
+          "@type": "xsd:decimal"
+        },
+        "eemv:rawUnit": "米",
+        "eemv:canonicalUnit": "m",
+        "eemv:canonicalNumericValue": {
+          "@value": 3.7,
+          "@type": "xsd:decimal"
+        }
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "urn:eemv:passage:WH-TH-2023-U02-P01",
+        "@type": "prov:Entity",
+        "eemv:passageId": "WH-TH-2023-U02-P01",
+        "eemv:unitId": "WH-TH-2023-U02",
+        "prov:isPartOf": {
+          "@id": "urn:eemv:document:WH-TH-2023",
+          "@type": "prov:Entity",
+          "eemv:docId": "WH-TH-2023",
+          "eemv:publicationYear": {
+            "@value": 2023,
+            "@type": "xsd:gYear"
+          }
+        },
+        "prov:value": "太湖最高水位3.70 米"
+      },
+      "eemv:extractionSource": "llm"
+    },
+    {
+      "@id": "urn:eemv:observation:fact_7cbc42cce5bf",
+      "@type": [
+        "sosa:Observation",
+        "qb:Observation",
+        "prov:Entity"
+      ],
+      "sosa:hasFeatureOfInterest": {
+        "@id": "urn:eemv:entity:海淀区",
+        "@type": "sosa:FeatureOfInterest",
+        "rdfs:label": "海淀区"
+      },
+      "sosa:observedProperty": {
+        "@id": "urn:eemv:metric:生产生活用水量（不含损失）",
+        "@type": "sosa:ObservableProperty",
+        "rdfs:label": "生产生活用水量（不含损失）",
+        "eemv:statisticalCaliber": "不含损失"
+      },
+      "sosa:phenomenonTime": {
+        "@id": "urn:eemv:time:fact_7cbc42cce5bf",
+        "@type": "time:Interval",
+        "rdfs:label": "2023年",
+        "time:hasBeginning": {
+          "@type": "time:Instant",
+          "time:inXSDDate": {
+            "@value": "2023-01-01",
+            "@type": "xsd:date"
+          }
+        },
+        "time:hasEnd": {
+          "@type": "time:Instant",
+          "time:inXSDDate": {
+            "@value": "2023-12-31",
+            "@type": "xsd:date"
+          }
+        }
+      },
+      "sosa:hasResult": {
+        "@type": "qudt:QuantityValue",
+        "qudt:numericValue": {
+          "@value": 28924.9,
+          "@type": "xsd:decimal"
+        },
+        "eemv:rawUnit": "万m³",
+        "eemv:canonicalUnit": "亿m³",
+        "eemv:canonicalNumericValue": {
+          "@value": 2.89249,
+          "@type": "xsd:decimal"
+        }
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "urn:eemv:passage:WH-BJ-2023-U09-P02",
+        "@type": "prov:Entity",
+        "eemv:passageId": "WH-BJ-2023-U09-P02",
+        "eemv:unitId": "WH-BJ-2023-U09",
+        "prov:isPartOf": {
+          "@id": "urn:eemv:document:WH-BJ-2023",
+          "@type": "prov:Entity",
+          "eemv:docId": "WH-BJ-2023",
+          "eemv:publicationYear": {
+            "@value": 2023,
+            "@type": "xsd:gYear"
+          }
+        },
+        "prov:value": "行政区=海淀区；生产生活用水量（不含损失）=28924.9万m³"
+      },
+      "eemv:extractionSource": "llm"
+    }
+  ]
+}

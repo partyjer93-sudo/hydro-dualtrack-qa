@@ -1,0 +1,26 @@
+HydroMultiHop-500-v2 人工双盲复核材料（管理员版）
+
+分发
+1. 将 annotator_A.zip 与 annotator_B.zip 分别发给两名互不讨论的标注者。
+2. ADMIN 目录仅管理员可见。不得在标注完成前向标注者泄露答案键或映射。
+3. 标注者完成后收集两份 response CSV；保留原始文件，不覆盖。
+
+汇总
+python calculate_kappa.py --a annotator_A_completed.csv --b annotator_B_completed.csv --manifest sample_manifest_ADMIN.json --out results
+
+输出
+- kappa_by_field.csv/json：逐字段 Cohen κ、原始一致率、成对完整样本数、5000 次 bootstrap 95% CI。
+- disagreements.csv：至少一个核心分类字段不一致的题目及双方标签。
+- completion_report.json：ID 集合、缺失值、非法值及完整性检查。
+- reference_comparison.json：解盲后与 Benchmark 可答性标签的对照，仅用于发现潜在错标，不作为人工 κ。
+
+解释
+- κ 是标注者一致性，不是 Benchmark 正确率，也不是模型性能。
+- 风险加强样本的字段一致率不能直接外推为全库比例。
+- 不预设一个事后阈值来“通过”质检；逐字段报告 κ，并对全部分歧进行独立裁决。
+- 对 REVISE/EXCLUDE、可答性分歧、单位/口径分歧，使用 adjudication_template.csv 记录最终结论与依据。
+- 若修改 Benchmark，必须保留 v2 原文件，新建版本并记录前后差异；不得覆盖冻结文件。
+
+限制
+- 对无黄金证据的 T5 题，标注者只能依据提供的检索上下文判断“现有证据是否支持回答”。
+- “UNCERTAIN”是有效标签，不应为了强行一致而删除。

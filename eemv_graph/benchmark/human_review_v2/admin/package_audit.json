@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "generated_date": "2026-11-24",
+  "n_items": 80,
+  "n_evidence_rows": 214,
+  "public_leakage_scan": {
+    "annotator_A": {
+      "TST-": false,
+      "DEV-": false,
+      "gold_answer": false,
+      "question_type": false,
+      "qc_note": false,
+      "requires_rerun": false,
+      "sample_manifest_ADMIN": false
+    },
+    "annotator_B": {
+      "TST-": false,
+      "DEV-": false,
+      "gold_answer": false,
+      "question_type": false,
+      "qc_note": false,
+      "requires_rerun": false,
+      "sample_manifest_ADMIN": false
+    }
+  },
+  "zip_audit": {
+    "ADMIN_only.zip": {
+      "n_files": 10,
+      "crc_check": true,
+      "files": [
+        "ADMIN_only/instructions_ADMIN.txt",
+        "ADMIN_only/sample_manifest_ADMIN.json",
+        "ADMIN_only/answer_key_ADMIN.csv",
+        "ADMIN_only/adjudication_template.csv",
+        "ADMIN_only/selection_report.json",
+        "ADMIN_only/material_audit.json",
+        "ADMIN_only/script_test_report.json",
+        "ADMIN_only/calculate_kappa.py",
+        "ADMIN_only/build_pack.py",
+        "ADMIN_only/package_materials.py"
+      ]
+    },
+    "annotator_A.zip": {
+      "n_files": 6,
+      "crc_check": true,
+      "files": [
+        "annotator_A/instructions_ANNOTATOR.txt",
+        "annotator_A/review_packet.html",
+        "annotator_A/response_template.csv",
+        "annotator_A/sample_public.json",
+        "annotator_A/evidence_public.json",
+        "annotator_A/allowed_values_public.json"
+      ]
+    },
+    "annotator_B.zip": {
+      "n_files": 6,
+      "crc_check": true,
+      "files": [
+        "annotator_B/instructions_ANNOTATOR.txt",
+        "annotator_B/review_packet.html",
+        "annotator_B/response_template.csv",
+        "annotator_B/sample_public.json",
+        "annotator_B/evidence_public.json",
+        "annotator_B/allowed_values_public.json"
+      ]
+    }
+  },
+  "package_sha256": {
+    "ADMIN_only.zip": "91f7a55019d4c41eb75c51a8874d95f1a851d3d931f812f9a6f91c804dc10861",
+    "annotator_A.zip": "a89414e14a67e57b83151508ab1b6f7cb2ff612600907b47b79110ade0f31abd",
+    "annotator_B.zip": "9eb6840757d66e77c9b66c3a9053b7c52f1580b6d03d9ece00a65bbe89dfb468"
+  },
+  "source_file_sha256": {
+    "admin/adjudication_template.csv": "453c0277123c5e28af978fb7a73ea5f16e4c8173d0cccbecc4ae90035ee57567",
+    "admin/answer_key_ADMIN.csv": "bb1c6a090cd14e395325f221a9691a01e5255c68c20b31b6e706f552295f3360",
+    "admin/instructions_ADMIN.txt": "4b6a1848f10a25a353ce79eb8ca5e0cf499ebc3e1cf55789da77e795a21ca552",
+    "admin/material_audit.json": "a25e1fed90fc59f7009b0f8f934d400b804548ff143b60a82a3468a05e86b58f",
+    "admin/package_audit.json": "2772bfe40735820a94c338e5e55a36cd89e2e81de652a30cea9a7e44cd6f9e50",
+    "admin/sample_manifest_ADMIN.json": "0c516ff842d61c9f06d9621205bd9c4f843cc2f2b056efcab43f20cb65b99967",
+    "admin/script_test_report.json": "f33d90a3d39d36e13808f3329b7c156b637e34473a7d0564d329fceb4313dbb0",
+    "admin/selection_report.json": "6bf3b2eb105150e435c5825ed5c237505e6d7118bdbe43ef386c90ae3d5e1a7a",
+    "annotator_A/allowed_values_public.json": "bf3b918bf86bec062f9cfa18b0bac01e3c415303bdf8b2f850702906d3de26a6",
+    "annotator_A/evidence_public.json": "2fca3625646257a1ea9bbd1af7d60cb5114aa4e4741535043815969f299e86ca",
+    "annotator_A/instructions_ANNOTATOR.txt": "4768f40ffa0ccf9f65fed2ee81a47e8ce7a7f9b4b4251c167426aa541c512c11",
+    "annotator_A/response_template.csv": "942181be3a0f6e06ca5d73d3c517e8a71f7cc23508094357558246fb8b8d07e1",
+    "annotator_A/review_packet.html": "dd616df6d35ffedea6a1a4acc8d09d29cd2721ce9d85111dafcd40d29b15bcd7",
+    "annotator_A/sample_public.json": "cc53ec12a59e1e4e74887a5ef0255e5ae846cdb5881786a8608e581c9f768657",
+    "annotator_B/allowed_values_public.json": "bf3b918bf86bec062f9cfa18b0bac01e3c415303bdf8b2f850702906d3de26a6",
+    "annotator_B/evidence_public.json": "2fca3625646257a1ea9bbd1af7d60cb5114aa4e4741535043815969f299e86ca",
+    "annotator_B/instructions_ANNOTATOR.txt": "4768f40ffa0ccf9f65fed2ee81a47e8ce7a7f9b4b4251c167426aa541c512c11",
+    "annotator_B/response_template.csv": "942181be3a0f6e06ca5d73d3c517e8a71f7cc23508094357558246fb8b8d07e1",
+    "annotator_B/review_packet.html": "d134d4af05727818c9d34f13d93ccdadf8320ce4e78e41807df9184e0be84d30",
+    "annotator_B/sample_public.json": "cc53ec12a59e1e4e74887a5ef0255e5ae846cdb5881786a8608e581c9f768657",
+    "build_pack.py": "e7fc586e88fecd9d04c9c268316198f351e39039edbce7b3139c5ae549a6bba9",
+    "calculate_kappa.py": "ece6ee59418db0a1ab3adf7130acb84858845d9954cd6fa3322a9b2cee0136d0",
+    "package_materials.py": "1e8e17ec95c754c048f1b047ab886937746f12f7623dbd0b63e3e0684dfc9ba4",
+    "shared/allowed_values_public.json": "bf3b918bf86bec062f9cfa18b0bac01e3c415303bdf8b2f850702906d3de26a6",
+    "shared/evidence_public.json": "2fca3625646257a1ea9bbd1af7d60cb5114aa4e4741535043815969f299e86ca",
+    "shared/instructions_ANNOTATOR.txt": "4768f40ffa0ccf9f65fed2ee81a47e8ce7a7f9b4b4251c167426aa541c512c11",
+    "shared/sample_public.json": "cc53ec12a59e1e4e74887a5ef0255e5ae846cdb5881786a8608e581c9f768657"
+  },
+  "human_review_completed": false,
+  "cohen_kappa": null,
+  "note": "Packages are ready for distribution; no human annotations or kappa values are included."
+}

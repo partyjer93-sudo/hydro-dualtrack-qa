@@ -1,0 +1,10 @@
+{
+  "total_passages": 24,
+  "total_facts": 714,
+  "by_track": {
+    "EVENT": 706,
+    "STATIC_NUMERIC": 8
+  },
+  "event_time_parse_rate": 0.9986,
+  "elapsed_sec": 74.6
+}

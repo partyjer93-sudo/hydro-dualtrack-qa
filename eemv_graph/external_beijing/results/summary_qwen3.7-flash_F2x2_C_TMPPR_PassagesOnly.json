@@ -1,0 +1,94 @@
+{
+  "n_questions": 100,
+  "n_retrieval_questions": 90,
+  "retrieval_denominator": "T1-T4 answerable Test items only; T5 excluded",
+  "overall_strict_acc": 0.91,
+  "overall_strict_ci95": [
+    0.85,
+    0.96
+  ],
+  "overall_relaxed_acc": 0.92,
+  "overall_token_f1": 0.8344,
+  "ea_precision": 0.0,
+  "ea_recall": 0.0,
+  "ea_f1": 0.0,
+  "citation_coverage": 0.0,
+  "recall_at_5": 0.9722,
+  "recall_at_10": 0.9778,
+  "ndcg_at_10": 0.9035,
+  "avg_cpu_ms": 2.465,
+  "avg_context_chars": 4007.2,
+  "by_type": {
+    "T1_single_hop": {
+      "n": 15,
+      "strict_acc": 1.0,
+      "strict_ci95": [
+        1.0,
+        1.0
+      ],
+      "relaxed_acc": 1.0,
+      "token_f1": 0.85
+    },
+    "T2_static": {
+      "n": 15,
+      "strict_acc": 1.0,
+      "strict_ci95": [
+        1.0,
+        1.0
+      ],
+      "relaxed_acc": 1.0,
+      "token_f1": 0.8824
+    },
+    "T3_multihop": {
+      "n": 30,
+      "strict_acc": 0.9,
+      "strict_ci95": [
+        0.7667,
+        1.0
+      ],
+      "relaxed_acc": 0.9333,
+      "token_f1": 0.8092
+    },
+    "T4_aggregation": {
+      "n": 30,
+      "strict_acc": 0.8,
+      "strict_ci95": [
+        0.6333,
+        0.9333
+      ],
+      "relaxed_acc": 0.8,
+      "token_f1": 0.7727
+    },
+    "T5_unanswerable": {
+      "n": 10,
+      "strict_acc": 1.0,
+      "strict_ci95": [
+        1.0,
+        1.0
+      ],
+      "relaxed_acc": 1.0,
+      "token_f1": 1.0
+    }
+  },
+  "strict_reason_counts": {
+    "numeric_match": 60,
+    "descriptive_keywords": 9,
+    "wrong_number_or_unit": 7,
+    "abstained": 2,
+    "numeric_label_match": 12,
+    "valid_abstention": 10
+  },
+  "est_prompt_tokens": 2984.9,
+  "method": "F2x2_C_TMPPR_PassagesOnly",
+  "model": "qwen3.7-flash",
+  "wall_sec": 3.27,
+  "run_llm_delta": {
+    "cache_hits": 71,
+    "api_calls": 29,
+    "input_tokens": 100423,
+    "output_tokens": 2171
+  },
+  "avg_input_tokens": 3448.87,
+  "avg_output_tokens": 84.35,
+  "avg_total_tokens": 3533.22
+}
