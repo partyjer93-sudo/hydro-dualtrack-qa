@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "n": 500,
+  "n_answerable": 400,
+  "n_numeric_gold": 363,
+  "by_type": {
+    "T1_single_hop": 100,
+    "T2_static": 100,
+    "T3_multihop": 100,
+    "T4_aggregation": 100,
+    "T5_unanswerable": 100
+  },
+  "unique_qids": 500,
+  "unique_questions": 500,
+  "answerable_evidence_verbatim_check": true,
+  "gold_passage_existence_check": true,
+  "t3_two_passage_check": true,
+  "t4_extrema_label_check": true,
+  "manifest_hash_check": true,
+  "v2_hashes_unchanged": true,
+  "replacement_duplicate_check": true,
+  "human_blind_review_completed": true,
+  "human_review_n": 80,
+  "replacement_selection_method": "PI_DIRECT_CONFIRMATION_FROM_ZERO_API_CACHE_RECOVERY",
+  "errors": []
+}
