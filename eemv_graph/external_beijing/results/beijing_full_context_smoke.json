@@ -1,0 +1,143 @@
+{
+  "mode": "smoke",
+  "context_metadata": {
+    "n_chunks": 24,
+    "raw_text_chars_sum": 19951,
+    "formatted_context_chars": 21221,
+    "passage_ids": [
+      "WH-BJ-2023-U01-P01",
+      "WH-BJ-2023-U02-P01",
+      "WH-BJ-2023-U03-P01",
+      "WH-BJ-2023-U04-P01",
+      "WH-BJ-2023-U05-P01",
+      "WH-BJ-2023-U06-P01",
+      "WH-BJ-2023-U07-P01",
+      "WH-BJ-2023-U08-P01",
+      "WH-BJ-2023-U09-P01",
+      "WH-BJ-2023-U09-P02",
+      "WH-BJ-2023-U09-P03",
+      "WH-BJ-2023-U10-P01",
+      "WH-BJ-2024-U01-P01",
+      "WH-BJ-2024-U02-P01",
+      "WH-BJ-2024-U03-P01",
+      "WH-BJ-2024-U04-P01",
+      "WH-BJ-2024-U05-P01",
+      "WH-BJ-2024-U06-P01",
+      "WH-BJ-2024-U07-P01",
+      "WH-BJ-2024-U08-P01",
+      "WH-BJ-2024-U09-P01",
+      "WH-BJ-2024-U09-P02",
+      "WH-BJ-2024-U09-P03",
+      "WH-BJ-2024-U10-P01"
+    ]
+  },
+  "client_stats": {
+    "cache_hits": 0,
+    "api_calls": 2,
+    "input_tokens": 30922,
+    "output_tokens": 124
+  },
+  "elapsed_sec": 2.83,
+  "models": {
+    "deepseek-v4.1-flash": {
+      "summary": {
+        "n": 1,
+        "overall": 1.0,
+        "basic_T1T2": 1.0,
+        "complex_T3T4": null,
+        "T1_single_hop": 1.0,
+        "T2_static": null,
+        "T3_multihop": null,
+        "T4_aggregation": null,
+        "T5_unanswerable": null,
+        "json_parsed_rate": 1.0,
+        "mean_input_tokens": 14440.0,
+        "mean_output_tokens": 58.0,
+        "total_input_tokens": 14440,
+        "total_output_tokens": 58,
+        "mean_latency_ms": 1183.4,
+        "response_models_observed": [
+          "deepseek-v4.1-flash"
+        ],
+        "system_fingerprints_observed": [
+          "None"
+        ]
+      },
+      "records": [
+        {
+          "qid": "EXT-BJ-001",
+          "question_type": "T1_single_hop",
+          "context_chars": 21221,
+          "pred_answer": "2023年密云区生活用水-居民家庭为2324.1万m³。",
+          "final_number": 2324.1,
+          "final_unit": "万m³",
+          "abstained": false,
+          "strict_correct": 1,
+          "strict_reason": "structured_match",
+          "relaxed_correct": 1,
+          "token_f1": 0.85,
+          "json_parsed_ok": true,
+          "request_model": "deepseek-v4.1-flash",
+          "response_model": "deepseek-v4.1-flash",
+          "system_fingerprint": null,
+          "input_tokens": 14440,
+          "output_tokens": 58,
+          "total_tokens": 14498,
+          "latency_ms": 1183.4,
+          "cached": false,
+          "created_iso": "2026-12-09T13:37:06.925814+00:00"
+        }
+      ]
+    },
+    "qwen3.7-flash": {
+      "summary": {
+        "n": 1,
+        "overall": 1.0,
+        "basic_T1T2": 1.0,
+        "complex_T3T4": null,
+        "T1_single_hop": 1.0,
+        "T2_static": null,
+        "T3_multihop": null,
+        "T4_aggregation": null,
+        "T5_unanswerable": null,
+        "json_parsed_rate": 1.0,
+        "mean_input_tokens": 16482.0,
+        "mean_output_tokens": 66.0,
+        "total_input_tokens": 16482,
+        "total_output_tokens": 66,
+        "mean_latency_ms": 1630.5,
+        "response_models_observed": [
+          "qwen3.7-flash"
+        ],
+        "system_fingerprints_observed": [
+          "None"
+        ]
+      },
+      "records": [
+        {
+          "qid": "EXT-BJ-001",
+          "question_type": "T1_single_hop",
+          "context_chars": 21221,
+          "pred_answer": "2023年密云区生活用水-居民家庭为2324.1万m³。",
+          "final_number": 2324.1,
+          "final_unit": "万m³",
+          "abstained": false,
+          "strict_correct": 1,
+          "strict_reason": "structured_match",
+          "relaxed_correct": 1,
+          "token_f1": 0.85,
+          "json_parsed_ok": true,
+          "request_model": "qwen3.7-flash",
+          "response_model": "qwen3.7-flash",
+          "system_fingerprint": null,
+          "input_tokens": 16482,
+          "output_tokens": 66,
+          "total_tokens": 16548,
+          "latency_ms": 1630.53,
+          "cached": false,
+          "created_iso": "2026-12-09T13:37:08.564541+00:00"
+        }
+      ]
+    }
+  }
+}

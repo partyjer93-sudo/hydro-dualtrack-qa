@@ -15,16 +15,22 @@ hydro-dualtrack-qa-release/
 │   ├── eval/
 │   │   ├── audit_scorer_sensitivity_offline.py  # Zero-API Strict-Final-Only & SFO+Sign audit
 │   │   ├── qa_metrics_v2.py            # Strict v2 / ULP numeric + unit + label scorer
+│   │   ├── route1_llm_client.py        # Isolated SQLite client preserving response metadata
 │   │   ├── route_a_statistics.py       # Paired bootstrap, McNemar, and Holm correction
+│   │   ├── run_beijing_full_context.py # Beijing 24-chunk full-context 3-reader evaluation
+│   │   ├── run_kimi_third_family.py    # Third-family (kimi-k3.1-pro) frozen-context replication
+│   │   ├── run_phase1_offline_audits.py # Zero-overlap Dev/Test audit, Ours vs B8 table & 100-item sample
 │   │   ├── run_v3_closure.py           # Main v3 & 2x2 factorial evaluation pipeline
-│   │   └── results/                    # Frozen v3, supp_v4, and v4_3_audit receipts & workbooks
+│   │   ├── strict_v3_ulp_scorer.py     # Canonical deterministic Strict v3+ULP & SFO scorer
+│   │   ├── summarize_route1_experiments.py # Full summary & paired statistics for extended runs
+│   │   └── results/                    # Frozen v3, supp_v4, and v4_3_audit receipts, CSVs & JSONs
 │   ├── examples/
 │   │   ├── export_eemv_jsonld.py       # Reproducible W3C JSON-LD exporter
 │   │   └── eemv_semantic_examples.jsonld # SOSA/SSN, OWL-Time, QB, PROV-O, QUDT samples
 │   ├── external_beijing/
 │   │   ├── benchmark/                  # HydroExt-Beijing-100 (100 external cross-genre questions)
 │   │   ├── extracted/                  # EEMV extracted facts (metadata & short quotes)
-│   │   └── results/                    # Frozen DeepSeek & Qwen evaluation details/summaries
+│   │   └── results/                    # DeepSeek, Qwen, Kimi & Beijing full-context JSON summaries
 │   ├── extracted/                      # Main-corpus EEMV facts & extraction summary
 │   ├── retrieval/                      # TM-PPR graph walk, B8 flat dual-track, R3 router, OpenIE
 │   ├── domain_config.py                # Hydraulic entity aliases, calibers & antonym exclusions
@@ -44,13 +50,22 @@ Install minimal Python dependencies (`Python >= 3.10`):
 pip install -r requirements.txt
 ```
 
-### 1. Re-run Offline Scorer Sensitivity Audit (`Strict-Final-Only` & `SFO+Sign`)
+### 1. Re-run Offline Scorer Sensitivity, Non-Overlap, & Human Validation Audits
 
 ```bash
 python eemv_graph/eval/audit_scorer_sensitivity_offline.py
+python eemv_graph/eval/run_phase1_offline_audits.py
 ```
 
-Reads frozen prediction details under `eemv_graph/eval/results/` and `eemv_graph/external_beijing/results/`, verifying `Strict v2 → Strict-Final-Only` and Beijing `T3` sign-convention equivalence (`SFO+Sign`) without external LLM calls.
+Reads frozen prediction details under `eemv_graph/eval/results/` and `eemv_graph/external_beijing/results/`, verifying `Strict v2 → Strict-Final-Only`, Beijing `T3` sign-convention equivalence (`SFO+Sign`), the strictly non-overlapping Dev/Test subset (`n=212` / `n=64` complex), explicit `Ours` vs. `B8` paired contrasts, and `Strict v3+ULP` human validation statistics (`100` stratified items in `eval/results/v4_3_audit/scorer_human_validation_100.csv`, `90.00%` agreement, Cohen's kappa `0.7368`, zero false positives) without external LLM calls.
+
+### 2. Re-score & Summarize Extended Three-Reader / Full-Context Results Offline
+
+```bash
+python eemv_graph/eval/summarize_route1_experiments.py
+```
+
+Aggregates deterministic `Strict v3+ULP` scores and paired McNemar/Holm statistics across the Beijing 24-chunk full-context runs (`deepseek-v4.1-flash`, `qwen3.7-flash`, `kimi-k3.1-pro`) and the third-family `kimi-k3.1-pro` frozen-context replication (`1,500` queries across `B3`, `B8`, and `Ours`).
 
 ### 2. Re-export W3C-Aligned Semantic Examples (JSON-LD)
 

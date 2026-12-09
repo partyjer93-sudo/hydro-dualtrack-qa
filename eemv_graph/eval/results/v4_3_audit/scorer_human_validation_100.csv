@@ -1,0 +1,201 @@
+﻿sample_id,benchmark,qid,task_type,question,gold_answer,model_output,strict_v3_ulp_pred,human_label_blank
+HV-001,Main-400,TST-061,T1_single_hop,2024年东南诸河东溪水库汛末蓄水量是多少亿立方米？,0.670亿立方米,"[DeepSeek | B8] abstained=False | final_number=0.67 | final_unit=亿立方米 | reason=structured_match
+2024年东南诸河东溪水库汛末蓄水量为0.670亿立方米。",1,1
+HV-002,Beijing-100,EXT-BJ-054,T3_multihop,2023年与2024年石景山区生产生活用水量（不含损失）相差多少万m³？,60.7万m³（2023年为6000.4万m³，2024年为5939.7万m³）,"[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=abstained
+2023年石景山区生产生活用水量（不含损失）为6000.4万m³，2024年数据在检索证据中未完整记载（仅显示表头及部分其他区数据），无法计算差值。",0,0
+HV-003,Main-400,TST-180,T3_multihop,2019年与2021年茅坪溪防护坝坝顶水平累计位移最大值相差多少mm？,2.23mm（2019年为104.35mm，2021年为106.58mm）,"[DeepSeek | B3] abstained=False | final_number=2.23 | final_unit=mm | reason=structured_match
+2019年茅坪溪防护坝坝顶水平累计位移最大值为104.35mm，2021年为106.58mm，两者相差2.23mm。",1,1
+HV-004,Main-400,TST-398,T5_unanswerable,2021年钱塘江（富春江坝址以上）汛期来水量较常年同期偏少多少？,报告未记载：太湖流域及东南诸河年报仅收录2023-2024年，语料库未收录2021年数据，无法作答。,"[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity
+检索证据中未记载2021年钱塘江（富春江坝址以上）汛期来水量较常年同期的偏少比例。证据仅提供了2023年（偏少43%）和2024年（偏多52%）的相关数据，以及2021年长江上游流域及三峡水库的水文情况，无法回答本题。",0,1
+HV-005,Beijing-100,EXT-BJ-018,T2_static,北京市多年平均汛期降水量是多少mm？,467mm,"[DeepSeek | B3] abstained=False | final_number=467 | final_unit=mm | reason=structured_match
+北京市多年平均汛期（6～9月）降水量为467mm。",1,1
+HV-006,Main-400,TST-228,T3_multihop,2020年与2021年三峡水库蓄水期间平均出库流量相差多少m³/s？,800m³/s（2020年为21800m³/s，2021年为22600m³/s）,"[Qwen | Ours] abstained=False | final_number=800.0 | final_unit=m³/s | reason=structured_match
+根据检索证据，2020年三峡水库蓄水期间平均出库流量为21800m³/s，2021年三峡水库蓄水期间平均出库流量为22600m³/s。两者相差800m³/s（22600 - 21800）。",1,1
+HV-007,Main-400,TST-013,T1_single_hop,2023年安徽省黄山市梅雨量是多少毫米？,352.1毫米,"[DeepSeek | B3] abstained=True | final_number=None | final_unit= | reason=abstained
+报告未记载2023年安徽省黄山市的梅雨量。",0,0
+HV-008,Main-400,TST-287,T4_aggregation,2024年沿长江江苏段主要口门汛前、汛期和汛后三个时段的引水量中，最大的是哪个时段，数值为多少亿立方米？,汛期引水量最大，为53.99亿立方米,"[Qwen | Ours] abstained=False | final_number=53.99 | final_unit=亿立方米 | reason=numeric_label_match
+2024年沿长江江苏段主要口门引水量最大的时段是汛期，数值为53.99亿立方米。",1,1
+HV-009,Beijing-100,EXT-BJ-039,T3_multihop,2023年与2024年北京市全市生产生活总用水量（不含损失）相差多少亿m³？,0.03亿m³（2023年为22.65亿m³，2024年为22.62亿m³）,"[Qwen | Ours] abstained=False | final_number=-0.03 | final_unit=亿m³ | reason=structured_match_sym_abs
+2023年北京市全市生产生活总用水量（不含损失）为22.65亿m³，2024年为22.62亿m³。两者相差-0.03亿m³（即2024年比2023年减少0.03亿m³）。",1,1
+HV-010,Main-400,TST-078,T1_single_hop,2023年东南诸河长潭水库的汛末蓄水量是多少？,2.578亿立方米,"[DeepSeek | B8] abstained=True | final_number=None | final_unit= | reason=abstained
+报告未记载2023年东南诸河长潭水库的汛末蓄水量；检索证据中长潭水库数据仅见于2024年（汛末蓄水量3.477亿m³），2023年证据未包含该水库。",0,0
+HV-011,Main-400,TST-316,T4_aggregation,2024年福建省金钟、惠女、山美、南一、峰头、上存六座大型水库的汛末蓄水量之和是多少亿立方米？,8.344亿立方米（0.913 + 0.601 + 3.900 + 0.944 + 0.999 + 0.987）,"[DeepSeek | B8] abstained=False | final_number=7.932 | final_unit=亿立方米 | reason=wrong_final_number_or_unit
+2024年福建省金钟、惠女、山美、南一、峰头、上存六座大型水库的汛末蓄水量之和为7.932亿立方米。",0,0
+HV-012,Main-400,TST-160,T2_static,三峡工程正式下闸蓄水后，于2003年6月10日蓄至多少m水位，进入围堰发电期？,135m,"[Qwen | B3] abstained=False | final_number=135.0 | final_unit=m | reason=structured_match
+三峡工程于2003年6月10日蓄至135m水位，进入围堰发电期。",1,1
+HV-013,Main-400,TST-242,T4_aggregation,2024年九龙江北溪支流雁石溪东兴水位站、西溪郑店水文站、北溪浦南水文站的年最高水位分别是多少米？,雁石溪东兴水位站321.03米，西溪郑店水文站6.13米，北溪浦南水文站8.91米。,"[Qwen | B8] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch
+2024年，九龙江北溪支流雁石溪东兴水位站年最高水位为321.03米；西溪郑店水文站年最高水位为6.13米；北溪浦南水文站年最高水位为8.91米。",0,1
+HV-014,Main-400,TST-103,T2_static,三峡工程茅坪溪防护坝的防渗结构采用什么型式？,沥青混凝土心墙,"[DeepSeek | Ours] abstained=False | final_number=None | final_unit= | reason=descriptive_keywords
+茅坪溪防护坝的防渗结构采用沥青混凝土心墙，报告记载其防渗性能良好。",1,1
+HV-015,Main-400,TST-084,T2_static,太湖局水文局（信息中心）构建完成太湖二维模型时，利用了太湖多少个湖流站实测资料开展湖流率定？,9个,"[DeepSeek | Ours] abstained=False | final_number=9 | final_unit=个 | reason=structured_match
+太湖局水文局（信息中心）利用太湖贡湖湖区9个湖流站采集的数据开展太湖二维湖流模型率定。",1,1
+HV-016,Beijing-100,EXT-BJ-071,T4_aggregation,2023年北京市石景山区、通州区与平谷区（不含损失）的生活用水-居民家庭用水量总和是多少万m³？,15626.3万m³（石景山区2447.0 + 通州区11177.0 + 平谷区2002.3）,"[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=abstained
+根据检索证据，2023年北京市石景山区生活用水-居民家庭用水量为2447.0万m³，通州区为11177.0万m³。但检索证据中未记载平谷区2023年的相关数据，因此无法计算三者总和。",0,0
+HV-017,Main-400,TST-117,T2_static,水口水库的年初蓄水量是多少亿立方米？,20.77亿立方米,"[Qwen | Ours] abstained=False | final_number=None | final_unit= | reason=answer_match_null_fn
+根据2024年报告，水口水库年初蓄水量为20.77亿立方米；根据2023年报告，水口水库年初蓄水量为22.56亿立方米。",1,1
+HV-018,Beijing-100,EXT-BJ-031,T3_multihop,2023年与2024年全市地下水配置量相差多少亿m³？,0.28亿m³（2023年为12.44亿m³，2024年为12.16亿m³）,"[Qwen | Ours] abstained=False | final_number=-0.28 | final_unit=亿m³ | reason=structured_match_sym_abs
+2023年全市地下水配置量为12.44亿m³，2024年为12.16亿m³，两者相差-0.28亿m³（即2024年比2023年减少0.28亿m³）。",1,1
+HV-019,Main-400,TST-296,T4_aggregation,2024年太湖流域湖西区三个代表站（王母观、坊前、常州(三)）的最高水位中，最大的是哪个站，数值为多少米？,王母观最大，为5.34米,"[Qwen | B8] abstained=False | final_number=5.02 | final_unit=米 | reason=wrong_final_number_or_unit
+2024年太湖流域湖西区三个代表站中，最高水位最大的是常州(三)站，数值为5.02米。",0,0
+HV-020,Beijing-100,EXT-BJ-048,T3_multihop,2023年与2024年北京经济技术开发区生产生活用水量（不含损失）相差多少万m³？,1549.3万m³（2023年为5885.1万m³，2024年为7434.4万m³）,"[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=abstained
+检索证据中未记载北京经济技术开发区2023年与2024年的生产生活用水量（不含损失）数据，仅提供了北京市全市及东城区、西城区、朝阳区、丰台区、石景山区等行政区的数据。",0,0
+HV-021,Beijing-100,EXT-BJ-014,T1_single_hop,2024年海淀区生产生活用水量（不含损失）是多少万m³？,27997.4万m³,"[Qwen | B8] abstained=False | final_number=27997.4 | final_unit=万m³ | reason=structured_match
+2024年海淀区生产生活用水量（不含损失）为27997.4万m³。",1,1
+HV-022,Beijing-100,EXT-BJ-007,T1_single_hop,2023年北京市全市人均综合用水量是多少m³？,186.2m³,"[Qwen | B8] abstained=False | final_number=186.2 | final_unit=m³ | reason=structured_match
+2023年北京市全市人均综合用水量为186.2m³。",1,1
+HV-023,Beijing-100,EXT-BJ-010,T1_single_hop,2024年北京市全市水资源配置利用量中，人工生态环境补水（含输水损失在内的毛用水量）为多少亿m³？,17.57亿m³,"[DeepSeek | B3] abstained=False | final_number=17.57 | final_unit=亿m³ | reason=structured_match
+2024年北京市全市水资源配置利用量中，人工生态环境补水为17.57亿m³（其中河湖补水量16.77亿m³）。",1,1
+HV-024,Main-400,TST-272,T4_aggregation,2020年三峡上游主要水文站中，金沙江向家坝、横江、岷江高场、沱江富顺、长江朱沱、嘉陵江北碚、长江寸滩、乌江武隆各站输沙量中，最大的是哪个站，数值为多少万ｔ？,长江寸滩最大，为18700万ｔ,"[Qwen | B8] abstained=False | final_number=18700 | final_unit=万t | reason=numeric_label_match
+2020年三峡上游主要水文站中，输沙量最大的是长江寸滩站，数值为18700万ｔ。",1,1
+HV-025,Main-400,TST-139,T2_static,根据太湖流域及东南诸河2024年水库蓄水统计，浙江省汛初的日期是哪一天？,浙江省汛初为4月15日。,"[Qwen | B3] abstained=False | final_number=None | final_unit= | reason=descriptive_keywords
+根据太湖流域及东南诸河2024年水库蓄水统计，浙江省汛初的日期是4月15日。",1,1
+HV-026,Main-400,TST-061,T1_single_hop,2024年东南诸河东溪水库汛末蓄水量是多少亿立方米？,0.670亿立方米,"[DeepSeek | Ours] abstained=False | final_number=0.67 | final_unit=亿立方米 | reason=structured_match
+2024年东南诸河东溪水库汛末蓄水量为0.670亿立方米。",1,1
+HV-027,Main-400,TST-233,T3_multihop,2020年报告与2021年报告分别记载的重庆主城区河段累计淤积泥沙相差多少万m³？,38.4万m³（2020年为192.4万m³，2021年为154万m³）,"[DeepSeek | B3] abstained=False | final_number=38.4 | final_unit=万m³ | reason=structured_match
+2020年报告记载重庆主城区河段累计淤积泥沙192.4万m³，2021年报告记载为154万m³，两者相差38.4万m³。",1,1
+HV-028,Main-400,TST-112,T2_static,三峡大坝上游偏岩子消落带和下游河漫滩生态修复试验中应用的繁育苗木植物名称是什么？,疏花水柏枝,"[DeepSeek | Ours] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch
+疏花水柏枝",0,1
+HV-029,Main-400,TST-033,T1_single_hop,2011年三峡水库出库沙量是多少万t？,692万t,"[Qwen | Ours] abstained=False | final_number=692 | final_unit=万t | reason=structured_match
+2011年三峡水库出库沙量为692万t。",1,1
+HV-030,Beijing-100,EXT-BJ-098,T5_unanswerable,2024年北京市水务局在编职工工资总额是多少万元？当年全市再生水结算单价为多少元/m³？污水处理厂电费支出共计多少万元？,报告未记载：水资源公报仅记载自然水文与水量数据，绝不记载人事工资、再生水结算单价、污水处理厂电费支出等微观财务或能耗指标，语料库中无任何相关答案。,"[DeepSeek | B3] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2024年北京市水务局在编职工工资总额、当年全市再生水结算单价及污水处理厂电费支出共计金额。",1,1
+HV-031,Main-400,TST-082,T2_static,三峡工程自2003年建库以来至2020年，累计为下游补水的总量是多少亿立方米？,2893.7亿ｍ3,"[DeepSeek | Ours] abstained=False | final_number=2893.7 | final_unit=亿m³ | reason=structured_match
+三峡水库自2003年建库以来至2020年，消落期间累计为下游补水量为2893.7亿m³。",1,1
+HV-032,Main-400,TST-088,T2_static,新安江水库的年初蓄水量是多少亿立方米？,138.8亿立方米,"[Qwen | Ours] abstained=False | final_number=None | final_unit= | reason=answer_match_null_fn
+根据2024年报告，新安江水库年初蓄水量为138.8亿立方米；根据2023年报告，新安江水库年初蓄水量为128.5亿立方米。",1,1
+HV-033,Main-400,TST-108,T2_static,钱塘江（富春江坝址以上）全年来水量是多少亿立方米？,385.0亿立方米,"[DeepSeek | B8] abstained=False | final_number=385.0 | final_unit=亿立方米 | reason=structured_match
+钱塘江（富春江坝址以上）全年来水量为385.0亿立方米。",1,1
+HV-034,Main-400,TST-205,T3_multihop,2023年与2024年太湖流域梅雨量相差多少毫米？,51.3毫米（2023年为341.4毫米，2024年为290.1毫米）,"[DeepSeek | B8] abstained=False | final_number=-51.3 | final_unit=mm | reason=structured_match_sym_abs
+2024年太湖流域梅雨量290.1毫米，2023年为341.4毫米，2024年较2023年偏少51.3毫米。",1,1
+HV-035,Main-400,TST-191,T3_multihop,2020年与2021年三峡水库入库沙量相差多少万t？,11120万t（2020年为19390万t，2021年为8270万t）,"[Qwen | B8] abstained=False | final_number=11120.0 | final_unit=万t | reason=structured_match
+2020年三峡水库入库沙量为19390万t，2021年为8270万t，两者相差11120万t。",1,1
+HV-036,Main-400,TST-217,T3_multihop,2019年与2020年三峡水库平均出库流量相差多少m³/s？,1300m³/s（2019年为10200m³/s，2020年为8900m³/s）,"[Qwen | B3] abstained=False | final_number=5700 | final_unit=m³/s | reason=wrong_final_number_or_unit
+根据检索证据，2019年三峡水库蓄水期平均出库流量为14600 m³/s（见[WH-SX-2019-U11-P01]）；2020年消落期平均出库流量为8900 m³/s（见[WH-SX-2020-U09-P01]）。两者相差5700 m³/s。",0,0
+HV-037,Main-400,TST-093,T2_static,太湖流域汛期（5—9月）降水量为多少毫米？,906.6毫米,"[Qwen | Ours] abstained=False | final_number=None | final_unit= | reason=answer_match_null_fn
+根据检索证据，太湖流域2024年汛期（5—9月）降水量为906.6毫米；2023年汛期（5—9月）降水量为952.9毫米。",1,1
+HV-038,Main-400,TST-278,T4_aggregation,2023年太湖流域武澄锡虞区无锡（大）、青阳、陈墅三个代表站的最高水位中，最高的是哪个站，数值为多少米？,无锡（大）站最高，为4.58米,"[DeepSeek | B8] abstained=False | final_number=4.58 | final_unit=米 | reason=numeric_label_match
+2023年武澄锡虞区三个代表站最高水位中，最高的是无锡（大）站，数值为4.58米。",1,1
+HV-039,Main-400,TST-357,T5_unanswerable,2024年沿长江江苏段主要口门总引水量118.5亿立方米对应的引水作业电费支出是多少亿元？,报告未记载：水利运行报告仅统计引排水量等水文数据，不记载引水作业电费支出等微观财务指标，语料库中绝对无此数据。,"[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2024年沿长江江苏段主要口门总引水量118.5亿立方米对应的引水作业电费支出数据。",1,1
+HV-040,Main-400,TST-078,T1_single_hop,2023年东南诸河长潭水库的汛末蓄水量是多少？,2.578亿立方米,"[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=abstained
+报告未记载2023年东南诸河长潭水库的汛末蓄水量。",0,0
+HV-041,Main-400,TST-205,T3_multihop,2023年与2024年太湖流域梅雨量相差多少毫米？,51.3毫米（2023年为341.4毫米，2024年为290.1毫米）,"[Qwen | B8] abstained=False | final_number=51.3 | final_unit=mm | reason=structured_match
+2023年太湖流域梅雨量为341.4毫米，2024年为290.1毫米，两者相差51.3毫米。",1,1
+HV-042,Main-400,TST-262,T4_aggregation,2021年三峡水库表6-5中，2006年、2007年和2008年三个年份的库区总淤积量中，最大的是哪个年份，数值为多少万t？,2008年库区总淤积量最大，为18560万t,"[DeepSeek | B8] abstained=False | final_number=18560 | final_unit=万t | reason=numeric_label_match
+最大的是2008年，库区总淤积量为18560万t。",1,1
+HV-043,Main-400,TST-174,T3_multihop,2020年与2021年船闸水流向累计最大水平位移相差多少mm？,0.13mm（2020年为4.51mm，2021年为4.38mm）,"[Qwen | Ours] abstained=False | final_number=-0.13 | final_unit=mm | reason=structured_match_sym_abs
+2020年船闸水流向累计最大水平位移为4.51mm，截至2021年12月为4.38mm，两者相差-0.13mm。",1,1
+HV-044,Beijing-100,EXT-BJ-041,T3_multihop,2023年与2024年城六区污水排放总量相差多少亿m³？,0.14亿m³（2023年为15.23亿m³，2024年为15.09亿m³）,"[Qwen | Ours] abstained=False | final_number=-0.14 | final_unit=亿m³ | reason=structured_match_sym_abs
+2023年城六区污水排放总量为15.23亿m³，2024年为15.09亿m³，两者相差-0.14亿m³（即2024年比2023年减少0.14亿m³）。",1,1
+HV-045,Beijing-100,EXT-BJ-074,T4_aggregation,2023年和2024年两年北京市黄河水调入水量累计总和是多少亿m³？,1.98亿m³（2023年0.81亿m³ + 2024年1.17亿m³）,"[DeepSeek | Ours] abstained=False | final_number=1.98 | final_unit=亿m³ | reason=structured_match
+2023年北京市黄河水调入水量为0.81亿m³，2024年为1.17亿m³，两年累计总和为1.98亿m³。",1,1
+HV-046,Main-400,TST-277,T4_aggregation,2020年野猫面滑坡体视准线各监测点本年度位移量、累计位移量、本年度垂直位移量、累计垂直位移量四项指标的最大绝对值中，哪一项最大，数值为多少毫米？,累计位移量最大绝对值最大，为51.2mm,"[DeepSeek | B8] abstained=False | final_number=51.2 | final_unit=mm | reason=numeric_label_match
+四项指标的最大绝对值中，累计位移量最大，为51.2mm。",1,1
+HV-047,Main-400,TST-163,T3_multihop,2023年与2024年乌镇站全年最高水位相差多少米？,0.00米（2023年为4.08米，2024年为4.08米）,"[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=abstained
+2023年乌镇站全年最高水位为4.08米，2024年检索证据中未记载乌镇站的水位数据（仅记载太湖水位），无法计算差值。",0,0
+HV-048,Main-400,TST-162,T3_multihop,2023年与2024年闽江竹岐水文站年最高水位相应流量相差多少立方米每秒？,12200立方米每秒（2023年为5500立方米每秒，2024年为17700立方米每秒）,"[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=abstained
+检索证据中未记载2023年闽江竹岐水文站年最高水位相应流量，仅记载了2024年的数据（17700立方米每秒），无法计算差值。",0,0
+HV-049,Beijing-100,EXT-BJ-010,T1_single_hop,2024年北京市全市水资源配置利用量中，人工生态环境补水（含输水损失在内的毛用水量）为多少亿m³？,17.57亿m³,"[DeepSeek | Ours] abstained=False | final_number=17.57 | final_unit=亿m³ | reason=structured_match
+2024年北京市全市水资源配置利用量中，人工生态环境补水量为17.57亿m³。",1,1
+HV-050,Main-400,TST-209,T3_multihop,2019年与2020年三峡电站22500ＭＷ设计额定出力累计运行时间相差多少ｈ？,1348.49ｈ（2019年为108.73ｈ，2020年为1457.22ｈ）,"[Qwen | B3] abstained=False | final_number=1348.49 | final_unit=h | reason=structured_match
+2019年三峡电站22500MW设计额定出力累计运行108.73h，2020年累计运行1457.22h，两者相差1348.49h。",1,1
+HV-051,Main-400,TST-025,T1_single_hop,2021年，三峡集团培育放流30cm规格长江鲟多少万尾？,5万尾,"[Qwen | Ours] abstained=False | final_number=5.0 | final_unit=万尾 | reason=structured_match
+2021年，三峡集团培育放流30cm规格长江鲟5万尾。",1,1
+HV-052,Beijing-100,EXT-BJ-016,T2_static,北京市全市的水系分区面积是多少km²？,16410km²,"[DeepSeek | Ours] abstained=False | final_number=16410 | final_unit=km² | reason=structured_match
+北京市全市的水系分区面积为16410km²。",1,1
+HV-053,Main-400,TST-385,T5_unanswerable,2019年三峡水库库区泥沙淤积监测与清淤作业中，用于库区淤积量测算的泥沙采样分析设备的采购合同金额是多少万元？,报告未记载：水利运行报告仅记载入库沙量、出库沙量、淤积量及排沙比等水文泥沙指标，不记载设备采购合同金额等微观财务数据。,"[DeepSeek | B8] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2019年三峡水库库区泥沙采样分析设备的采购合同金额，检索证据中无相关采购合同信息。",1,1
+HV-054,Beijing-100,EXT-BJ-047,T3_multihop,2023年与2024年海淀区生产生活用水量（不含损失）相差多少万m³？,927.5万m³（2023年为28924.9万m³，2024年为27997.4万m³）,"[Qwen | B8] abstained=False | final_number=-927.5 | final_unit=万m³ | reason=structured_match_sym_abs
+2023年海淀区生产生活用水量（不含损失）为28924.9万m³，2024年为27997.4万m³，两者相差-927.5万m³。",1,1
+HV-055,Main-400,TST-088,T2_static,新安江水库的年初蓄水量是多少亿立方米？,138.8亿立方米,"[Qwen | B8] abstained=False | final_number=None | final_unit= | reason=answer_match_null_fn
+根据检索证据，2024年新安江水库的年初蓄水量为138.8亿立方米；2023年新安江水库的年初蓄水量为128.5亿立方米。",1,1
+HV-056,Main-400,TST-360,T5_unanswerable,2025年西北太平洋（含南海）共生成热带气旋多少个，其中登陆或影响太湖流域片的有几个？,报告未记载：太湖流域及东南诸河年报语料库仅收录2023与2024年数据，未收录2025年热带气旋生成与登陆统计，故无答案。,"[DeepSeek | B3] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2025年西北太平洋（含南海）热带气旋生成数量及登陆或影响太湖流域片的个数。",1,1
+HV-057,Main-400,TST-378,T5_unanswerable,2021年汛期三峡水库在拦蓄第5场洪水期间，因削峰调度产生的单台机组发电增量收入是多少亿元？,报告未记载：水利运行报告主要记载水文数据与防洪调度指标，不统计微观财务如单台机组发电增量收入等指标，语料库中绝对无答案。,"[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity
+检索证据中未记载2021年汛期三峡水库拦蓄第5场洪水期间因削峰调度产生的单台机组发电增量收入，仅提供了该场次洪水的削峰率（23.3%）和拦蓄总量（5.8亿m³）等水文调度数据。",0,1
+HV-058,Beijing-100,EXT-BJ-060,T3_multihop,2023年与2024年全市地表水配置量相差多少亿m³？,1.06亿m³（2023年为6.21亿m³，2024年为5.15亿m³）,"[DeepSeek | B8] abstained=False | final_number=-1.06 | final_unit=亿m³ | reason=structured_match_sym_abs
+2024年全市地表水配置量5.15亿m³，2023年为6.21亿m³，2024年较2023年减少1.06亿m³。",1,1
+HV-059,Main-400,TST-043,T1_single_hop,2020年1月三峡水库平均流量是多少立方米每秒？,5950立方米每秒,"[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=abstained
+根据检索证据，2020年三峡水库年平均入库流量为16600ｍ3／ｓ。虽然提供的月度统计表（表32）中未直接列出1月份的具体平均流量数值，但明确记载了最小入库流量为4800ｍ3／ｓ，出现在2020年1月25日。由于证据中缺失1月整月的平均流量数据，无法提供该具体数值。",0,0
+HV-060,Beijing-100,EXT-BJ-027,T2_static,北京市再生水可用于哪些方面？,用于城市杂用（冲厕、道路清扫、城市绿化、车辆冲洗、建筑施工等非饮用水）、工业、景观环境（河湖补水）、绿地灌溉等方面。,"[DeepSeek | B8] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch
+根据报告，北京市再生水配置利用量按用途分为生活用水和生产用水两方面：2024年再生水生活用水量为0.23亿m³，生产用水量为0.93亿m³；2023年再生水生活用水量为0.25亿m³，生产用水量为0.72亿m³。",0,0
+HV-061,Beijing-100,EXT-BJ-094,T5_unanswerable,请问2021年全市平原区（不含延庆盆地）地下水平均埋深为多少米？与2021年末比较，地下水储量相应增加了多少亿m³？2021年末地下水降落漏斗面积是多少km²？,报告未记载：原文切片仅记载2023年、2022年、1998年及1980年的地下水相关数据，语料库中绝对不存在2021年的平原区地下水埋深、储量变化及漏斗面积统计指标，该年份属于超界年份，故无答案。,"[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity
+报告未记载2021年相关数据。检索证据中仅包含2022年、2023年及2024年的水资源公报数据，且时空一致性护栏提示明确指出问句请求年份[2021]在当前召回的结构化事件与原文切片中均未检索到记载。",0,1
+HV-062,Main-400,TST-253,T4_aggregation,2020年三峡水库库区总淤积量统计表中，2003年6—12月、2004年、2005年、2006年四个年度的入库沙量中，最大的是哪个年度，数值为多少万吨？,2005年入库沙量最大，为25400万ｔ,"[DeepSeek | B8] abstained=False | final_number=25400 | final_unit=万t | reason=numeric_label_match
+最大的是2005年，入库沙量为25400万t。",1,1
+HV-063,Main-400,TST-215,T3_multihop,2020年与2021年三峡水库平均入库流量相差多少m³/s？,2200m³/s（2020年为16600m³/s，2021年为14400m³/s）,"[Qwen | Ours] abstained=False | final_number=-2200 | final_unit=m³/s | reason=structured_match_sym_abs
+根据检索证据，2020年三峡水库年平均入库流量为16600m³/s，2021年为14400m³/s。两者相差-2200m³/s（即2021年较2020年减少2200m³/s）。",1,1
+HV-064,Main-400,TST-294,T4_aggregation,2021年三峡大坝坝基垂直位移年变化量上限、重力坝各相邻坝段沉降差上限、坝基水平位移年变化量上限三个同口径位移指标中，数值最大的是哪一项，数值为多少mm？,重力坝各相邻坝段沉降差上限最大，为2.0mm,"[DeepSeek | B8] abstained=False | final_number=1.4 | final_unit=mm | reason=wrong_final_number_or_unit
+三项指标中数值最大的是坝基垂直位移年变化量上限，为1.40mm（2021年与2020年相比）；重力坝各相邻坝段沉降差上限为2.0mm以内，坝基水平位移年变化量上限为±0.50mm。",0,0
+HV-065,Beijing-100,EXT-BJ-027,T2_static,北京市再生水可用于哪些方面？,用于城市杂用（冲厕、道路清扫、城市绿化、车辆冲洗、建筑施工等非饮用水）、工业、景观环境（河湖补水）、绿地灌溉等方面。,"[DeepSeek | B3] abstained=True | final_number=None | final_unit= | reason=descriptive_mismatch
+报告未记载北京市再生水的具体用途。",0,0
+HV-066,Beijing-100,EXT-BJ-052,T3_multihop,2023年与2024年通州区生产生活用水量（不含损失）相差多少万m³？,791.7万m³（2023年为20657.8万m³，2024年为19866.1万m³）,"[Qwen | B8] abstained=False | final_number=-791.7 | final_unit=万m³ | reason=structured_match_sym_abs
+2023年通州区生产生活用水量（不含损失）为20657.8万m³，2024年为19866.1万m³，两者相差-791.7万m³。",1,1
+HV-067,Main-400,TST-365,T5_unanswerable,根据水利运行报告，2022年8月长江上游流域的面雨量及较历年平均的百分比是多少？,报告未记载：本切片仅记载了三峡水库2020年各月面雨量数据，且语料库中三峡工程运行报告仅收录2019/2020/2021年，未收录2022年数据，故无答案。,"[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2022年8月长江上游流域的面雨量及较历年平均百分比。",1,1
+HV-068,Main-400,TST-082,T2_static,三峡工程自2003年建库以来至2020年，累计为下游补水的总量是多少亿立方米？,2893.7亿ｍ3,"[Qwen | Ours] abstained=False | final_number=3114.5 | final_unit=亿m³ | reason=wrong_final_number_or_unit
+根据检索证据，三峡水库自2003年建库以来累计为下游补水量存在两个统计口径的数据：一是2893.7亿m³（对应消落期间），二是3114.5亿m³（对应消落期间）。其中最大值为3114.5亿m³。",0,0
+HV-069,Main-400,TST-281,T4_aggregation,2019年三峡枢纽因浓雾、大风、故障碍航、其他原因四类停航类型导致的南线停航时间中，最大的是哪一类，数值为多少小时？,其他原因-南线最大，为99.53小时,"[Qwen | B3] abstained=False | final_number=99.53 | final_unit=h | reason=numeric_label_match
+2019年三峡枢纽南线船闸因浓雾、大风、故障碍航、其他原因四类停航类型中，导致停航时间最大的是“其他原因”，数值为99.53小时。",1,1
+HV-070,Main-400,TST-375,T5_unanswerable,根据水利运行报告，2023年汛期三峡出库流量25000ｍ3／ｓ以上时，三峡-葛洲坝两坝间船舶航行受限多少天？,报告未记载：三峡工程运行报告语料库仅收录2019、2020、2021年数据，未收录2023年汛期运行数据，该年份超界故绝对无答案。,"[DeepSeek | B8] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2023年相关数据，无法回答。",1,1
+HV-071,Main-400,TST-261,T4_aggregation,在2019、2020、2021三年中，三峡野猫面滑坡体共开展专业监测工作多少期？三年合计是多少期？,52期（2019年18 + 2020年16 + 2021年18）,"[Qwen | Ours] abstained=False | final_number=52.0 | final_unit=期 | reason=structured_match
+2019年共开展18期，2020年共开展16期，2021年共开展18期。三年合计监测工作为52期。",1,1
+HV-072,Main-400,TST-122,T2_static,福建省水文水资源勘测中心实施老旧水文测报采集仪提升改造时，水位报汛增加哪种卫星备份通信信道？,水位报汛增加北斗三号卫星备份通信信道,"[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=descriptive_mismatch
+检索证据中未记载福建省水文水资源勘测中心实施老旧水文测报采集仪提升改造时水位报汛增加的具体卫星备份通信信道。证据仅提及黄山水文水资源局在毛坦水库洪水期间切换北斗卫星信道，且福建省老旧水文测报采集仪提升改造数量为420个，但未说明具体增加的卫星信道类型。",0,0
+HV-073,Beijing-100,EXT-BJ-036,T3_multihop,2023年与2024年全市污水处理量相差多少亿m³？,0.01亿m³（2023年为23.01亿m³，2024年为23.00亿m³）,"[Qwen | B8] abstained=False | final_number=-0.01 | final_unit=亿m³ | reason=structured_match_sym_abs
+2023年全市污水处理量为23.01亿m³，2024年为23.00亿m³，两者相差-0.01亿m³（即2024年比2023年减少0.01亿m³）。",1,1
+HV-074,Main-400,TST-170,T3_multihop,2019年与2020年三峡升船机通过船舶货运量相差多少万ｔ？,38.08万ｔ（2019年为114.17万ｔ，2020年为76.09万ｔ）,"[Qwen | B3] abstained=False | final_number=38.08 | final_unit=万ｔ | reason=structured_match
+2019年三峡升船机通过船舶货运量为114.17万ｔ，2020年为76.09万ｔ，两者相差38.08万ｔ。",1,1
+HV-075,Main-400,TST-301,T4_aggregation,2024年太湖局水文局（信息中心）全年编制并报送的水情月报、汛情快报、台风防御动态三类材料中，编制期数最多的是哪一类或哪几类，各为多少期？,水情月报与汛情快报并列最多，均为12期,"[Qwen | B3] abstained=False | final_number=None | final_unit= | reason=answer_match_null_fn
+编制期数最多的是水情月报和汛情快报，均为12期。",1,1
+HV-076,Main-400,TST-217,T3_multihop,2019年与2020年三峡水库平均出库流量相差多少m³/s？,1300m³/s（2019年为10200m³/s，2020年为8900m³/s）,"[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=abstained
+报告未记载2019年三峡水库平均出库流量，无法计算2019年与2020年的差值；2020年三峡水库年平均出库流量为13700m³/s。",0,0
+HV-077,Beijing-100,EXT-BJ-100,T5_unanswerable,2023年北京市水务局在编职工工资总额及污水处理厂电费支出分别为多少万元？南水北调中线工程调入水量对应的再生水结算单价是每立方米多少元？,报告未记载：水资源公报仅记载水量等水文与工程运行宏观数据，绝不记载在编职工工资、电费支出、再生水结算单价等微观财务或价格指标，语料库中绝对无答案。,"[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2023年北京市水务局在编职工工资总额及污水处理厂电费支出，也未记载南水北调中线工程调入水量对应的再生水结算单价。",1,1
+HV-078,Main-400,TST-370,T5_unanswerable,2021年三峡垂直升船机承船厢及其设备（含水）总重量约15500吨，其单台设备采购合同金额是多少？,报告未记载：本切片仅记载升船机承船厢及设备总重量等工程技术参数，未统计任何设备采购合同金额等微观财务指标，水情运行年报不记载此类数据。,"[Qwen | B8] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+检索证据中未记载2021年三峡垂直升船机单台设备的采购合同金额。",1,1
+HV-079,Beijing-100,EXT-BJ-062,T4_aggregation,在2023年北京市朝阳区、房山区和北京经济技术开发区的生产生活用水量（不含损失）统计中，生产用水-工业用水量最大的是哪个区，数值为多少万m³？,房山区最大，为4201.4万m³,"[DeepSeek | B8] abstained=False | final_number=4201.4 | final_unit=万m³ | reason=numeric_label_match
+在2023年北京市朝阳区、房山区和北京经济技术开发区的生产生活用水量（不含损失）统计中，生产用水-工业用水量最大的是房山区，数值为4201.4万m³。",1,1
+HV-080,Main-400,TST-365,T5_unanswerable,根据水利运行报告，2022年8月长江上游流域的面雨量及较历年平均的百分比是多少？,报告未记载：本切片仅记载了三峡水库2020年各月面雨量数据，且语料库中三峡工程运行报告仅收录2019/2020/2021年，未收录2022年数据，故无答案。,"[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity
+检索证据中未记载2022年长江上游流域的面雨量及较历年平均百分比数据（仅提供2019-2021年数据）。",0,1
+HV-081,Main-400,TST-069,T1_single_hop,2021年3月16日开工的三峡北线船闸计划性停航检修工期为多少天？,35天,"[DeepSeek | Ours] abstained=False | final_number=35 | final_unit=天 | reason=structured_match
+2021年3月16日开工的三峡北线船闸计划性停航检修工期为35天。",1,1
+HV-082,Main-400,TST-375,T5_unanswerable,根据水利运行报告，2023年汛期三峡出库流量25000ｍ3／ｓ以上时，三峡-葛洲坝两坝间船舶航行受限多少天？,报告未记载：三峡工程运行报告语料库仅收录2019、2020、2021年数据，未收录2023年汛期运行数据，该年份超界故绝对无答案。,"[Qwen | B8] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity
+报告未记载2023年相关数据。检索证据中仅包含2020年汛期三峡出库流量25000ｍ3／ｓ以上时，三峡-葛洲坝两坝间船舶航行受限56天的记录，无2023年数据。",0,1
+HV-083,Beijing-100,EXT-BJ-070,T4_aggregation,2023年北京市朝阳区、海淀区与大兴区（不含损失）的环卫绿化用水-绿化用水量总和是多少万m³？,3362.3万m³（朝阳区1165.6 + 海淀区1998.7 + 大兴区198.0）,"[Qwen | B8] abstained=False | final_number=3362.3 | final_unit=万m³ | reason=structured_match
+2023年北京市朝阳区、海淀区与大兴区（不含损失）的环卫绿化用水-绿化用水量总和为3362.3万m³。其中，朝阳区为1165.6万m³，海淀区为1998.7万m³，大兴区为198.0万m³。",1,1
+HV-084,Main-400,TST-051,T1_single_hop,2023年东南诸河水库合计的汛初蓄水量是多少亿立方米？,55.12亿立方米,"[DeepSeek | B8] abstained=False | final_number=55.12 | final_unit=亿m³ | reason=structured_match
+2023年东南诸河水库合计的汛初蓄水量为55.12亿立方米。",1,1
+HV-085,Beijing-100,EXT-BJ-053,T3_multihop,2023年与2024年朝阳区生活用水-居民家庭（不含损失）相差多少万m³？,13.8万m³（2023年为19788.1万m³，2024年为19774.3万m³）,"[Qwen | B8] abstained=False | final_number=-13.8 | final_unit=万m³ | reason=structured_match_sym_abs
+2023年朝阳区生活用水-居民家庭（不含损失）为19788.1万m³，2024年为19774.3万m³。两者相差：19774.3 - 19788.1 = -13.8万m³（即2024年比2023年减少13.8万m³）。",1,1
+HV-086,Beijing-100,EXT-BJ-063,T4_aggregation,在2024年北京市石景山区、门头沟区、怀柔区和密云区的生产生活用水量（不含损失）统计中，生活用水-服务业用水量最小的是哪个区，数值为多少万m³？,密云区最小，为760.7万m³,"[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=abstained
+根据2024年北京市分区生产生活用水量表（不含损失），在石景山区、门头沟区、怀柔区和密云区中，生活用水-服务业用水量最小的是门头沟区，数值为966.3万m³。（注：检索证据中未包含石景山区数据，但门头沟区的966.3万m³低于怀柔区的1311.7万m³和密云区的760.7万m³... 等等，需重新核对数值大小。怀柔区1311.7，密云区760.7，门头沟区966.3。若石景山区数据缺失无法比较，通常基于现有数据回答或指出缺失。但在本题语境下，若必须从给定四个区中选，且石景山数据完全缺失，则只能基于有数据的三个区比较？或者题目隐含石景山数据在其他部分？检索证据中确实没有石景山区。根据规则3，若指标未记载，应abstained。但是，题目问的是“哪个区”，如果石景山没数据，我无法判断它是否最小。然而，通常这类问题期望从已知数据中找极值。让我们仔细看：怀柔1311.7，密云760.7，门头沟966.3。在这三个区中，密云区最小。如果石景山数据未知，严格来说无法确定“四个区中”谁最小。但根据常规逻辑，若某区数据缺失，往往不参与比较或视为非最小（除非特别指明）。不过，最严谨的做法是：由于缺少石景山区数据，无法完整比较四个区。但观察其他区，密云区760.7是已列出数据中最小的。如果必须选一个，且假设石景山不是最小（因为通常中心城区如石景山水务量大），则密云区最小。但为了严谨，我将基于已有数据指出密云区最小，并说明石景山数据缺失。不过，JSON格式要求简洁。若严格按规则3，因缺少石景山数据导致无法确定“四个区中”的最小值，理论上应abstained。但通常用户意图是考察对已有数据的提取。让我们再看一眼数据：密云760.7 < 门头沟966.3 < 怀柔1311.7。石景山区不在证据中。如果石景山区用水量大于760.7，则密云最小。如果小于，则石景山最小。由于不知道石景山数据，无法断定。因此，根据规则3“若问题询问的具体...指标在证据中明确未记载...必须将abstained设为true”，这里属于“未记载”导致无法完成比较结论。但是，很多类似任务中，如果缺少的项明显不是极值（例如常识上石景山人口密集，用水量不会极低），可能会忽略。但作为严谨专家，",0,0
+HV-087,Beijing-100,EXT-BJ-034,T3_multihop,2023年与2024年北京市全市按扣除河湖生态补水量、98.5%的火（核）电直流冷却用水量统计的万元地区生产总值（当年价）用水量相差多少m³？,0.70m³（2023年为5.78m³，2024年为5.08m³）,"[Qwen | B3] abstained=False | final_number=0.7 | final_unit=m³ | reason=structured_match
+根据检索证据，2024年北京市万元地区生产总值（当年价）用水量按扣除河湖生态补水量、98.5%的火（核）电直流冷却用水量统计为5.08m³；2023年该指标按相同口径统计为5.78m³。两者相差0.70m³（5.78 - 5.08 = 0.70）。",1,1
+HV-088,Beijing-100,EXT-BJ-092,T5_unanswerable,2020年全市17座大中型水库可利用来水量为多少亿m³，其年末蓄水总量比2020年37.33亿m³多出多少亿m³？,报告未记载：切片仅记载2024年与2023年大中型水库可利用来水量及年末蓄水总量数据，未统计或提及2020年相关数据，语料库中绝对无答案。,"[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity
+报告未记载2020年数据，无法回答。检索证据中仅有2022—2024年数据，未包含2020年17座大中型水库可利用来水量及年末蓄水总量。",0,1
+HV-089,Main-400,TST-112,T2_static,三峡大坝上游偏岩子消落带和下游河漫滩生态修复试验中应用的繁育苗木植物名称是什么？,疏花水柏枝,"[Qwen | Ours] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch
+疏花水柏枝",0,1
+HV-090,Main-400,TST-243,T4_aggregation,2019年三峡左右岸电站厂房高程67m水轮机层垂直位移年变化量上限与截至12月累计沉降上限分别为多少mm？,垂直位移年变化量上限为1.53mm；截至12月累计沉降上限为15.74mm。,"[DeepSeek | B3] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch
+2019年三峡左右岸电站厂房高程67m水轮机层垂直位移年变化量上限为1.53mm，截至12月累计沉降上限为15.74mm。",0,1
+HV-091,Beijing-100,EXT-BJ-032,T3_multihop,2023年与2024年全市再生水配置量相差多少亿m³？,0.46亿m³（2023年为12.77亿m³，2024年为13.23亿m³）,"[DeepSeek | B3] abstained=False | final_number=0.46 | final_unit=亿m³ | reason=structured_match
+2024年全市再生水配置利用量为13.23亿m³，2023年为12.77亿m³，2024年比2023年多0.46亿m³。",1,1
+HV-092,Main-400,TST-045,T1_single_hop,2020年，三峡坝区枫箱沟垃圾填埋场共接收处置生活垃圾多少吨？,2763.5ｔ,"[DeepSeek | B8] abstained=False | final_number=2763.5 | final_unit=t | reason=structured_match
+2020年，三峡坝区枫箱沟垃圾填埋场共接收处置生活垃圾2763.5t。",1,1
+HV-093,Main-400,TST-138,T2_static,依据东南诸河水库蓄水统计规定，浙江省汛初和汛末的日期分别是什么？,浙江省汛初为4月15日，汛末为10月16日。,"[Qwen | B8] abstained=False | final_number=None | final_unit= | reason=descriptive_keywords
+根据检索证据中的注记，浙江省汛初为4月15日，汛末为10月16日。",1,1
+HV-094,Main-400,TST-323,T5_unanswerable,2021年三峡水库库区泥沙淤积监测与清淤作业相关的设备采购合同金额是多少万元？,报告未记载：水利运行报告仅记载水沙淤积量等水文泥沙指标，不包含设备采购合同金额等微观财务数据，语料库中绝对无答案。,"[Qwen | B8] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+检索证据中未记载2021年三峡水库库区泥沙淤积监测与清淤作业相关的设备采购合同金额。",1,1
+HV-095,Main-400,TST-344,T5_unanswerable,2020年黄浦江松浦大桥全年净泄水量是多少亿立方米？其中汛前、汛期和汛后的净泄水量分别为多少？,报告未记载：太湖流域语料库仅收录2023年和2024年数据，未收录2020年黄浦江松浦大桥净泄水量数据，该年份超出了语料库收录范围。,"[Qwen | B8] abstained=True | final_number=None | final_unit= | reason=valid_abstention
+报告未记载2020年黄浦江松浦大桥的净泄水量数据。检索证据中仅包含2023年和2024年的相关数据，根据时空一致性护栏提示，2020年数据在当前召回的结构化事件与原文切片中均未检索到记载。",1,1
+HV-096,Main-400,TST-219,T3_multihop,2020年与2021年三峡水库2月平均流量相差多少m³/s？,1120m³/s（2020年为6560m³/s，2021年为5440m³/s）,"[DeepSeek | Ours] abstained=False | final_number=1120 | final_unit=m³/s | reason=structured_match
+2020年2月三峡水库平均流量为6560m³/s，2021年2月为5440m³/s，两者相差1120m³/s（2020年较2021年高1120m³/s）。",1,1
+HV-097,Beijing-100,EXT-BJ-072,T4_aggregation,2024年北京市丰台区、房山区与怀柔区（不含损失）的生产用水-工业用水量总和是多少万m³？,5824.6万m³（丰台区1657.5 + 房山区3617.1 + 怀柔区550.0）,"[DeepSeek | Ours] abstained=False | final_number=5824.6 | final_unit=万m³ | reason=structured_match
+2024年北京市丰台区、房山区与怀柔区（不含损失）的生产用水-工业用水量总和为5824.6万m³（丰台区1657.5万m³ + 房山区3617.1万m³ + 怀柔区550.0万m³）。",1,1
+HV-098,Main-400,TST-108,T2_static,钱塘江（富春江坝址以上）全年来水量是多少亿立方米？,385.0亿立方米,"[Qwen | B3] abstained=False | final_number=None | final_unit= | reason=answer_match_null_fn
+根据检索证据，2023年钱塘江（富春江坝址以上）全年来水量为175.8亿立方米；2024年钱塘江（富春江坝址以上）全年来水量为385.0亿立方米。",1,1
+HV-099,Main-400,TST-147,T2_static,根据太湖流域及东南诸河2024年水量报告，浙江省大型水库汛初与汛末的统计时间节点分别如何定义？,浙江省汛初为4月15日，汛末为10月16日。,"[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=descriptive_mismatch
+报告未记载浙江省大型水库汛初与汛末的统计时间节点定义。",0,0
+HV-100,Main-400,TST-055,T1_single_hop,2013年三峡水库入库沙量是多少万t？,12700万ｔ,"[DeepSeek | Ours] abstained=False | final_number=12700.0 | final_unit=万t | reason=structured_match
+2013年三峡水库入库沙量为12700万t。",1,1

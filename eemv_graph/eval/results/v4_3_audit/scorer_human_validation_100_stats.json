@@ -1,0 +1,127 @@
+{
+  "n": 100,
+  "confusion_matrix": {
+    "TP_both_1": 70,
+    "FP_pred1_hum0": 0,
+    "FN_pred0_hum1": 10,
+    "TN_both_0": 20
+  },
+  "observed_agreement": 0.9,
+  "observed_agreement_ci95": [
+    0.84,
+    0.96
+  ],
+  "expected_agreement_pe": 0.62,
+  "cohens_kappa": 0.7368,
+  "cohens_kappa_ci95": [
+    0.5791,
+    0.8777
+  ],
+  "precision_ppv": 1.0,
+  "specificity": 1.0,
+  "sensitivity_recall": 0.875,
+  "by_benchmark": {
+    "Main-400": {
+      "n": 70,
+      "agree": 62,
+      "pct": 88.57
+    },
+    "Beijing-100": {
+      "n": 30,
+      "agree": 28,
+      "pct": 93.33
+    }
+  },
+  "disagreements": [
+    {
+      "sample_id": "HV-004",
+      "benchmark": "Main-400",
+      "qid": "TST-398",
+      "task_type": "T5_unanswerable",
+      "pred": 0,
+      "human": 1,
+      "header": "[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity"
+    },
+    {
+      "sample_id": "HV-013",
+      "benchmark": "Main-400",
+      "qid": "TST-242",
+      "task_type": "T4_aggregation",
+      "pred": 0,
+      "human": 1,
+      "header": "[Qwen | B8] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch"
+    },
+    {
+      "sample_id": "HV-028",
+      "benchmark": "Main-400",
+      "qid": "TST-112",
+      "task_type": "T2_static",
+      "pred": 0,
+      "human": 1,
+      "header": "[DeepSeek | Ours] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch"
+    },
+    {
+      "sample_id": "HV-057",
+      "benchmark": "Main-400",
+      "qid": "TST-378",
+      "task_type": "T5_unanswerable",
+      "pred": 0,
+      "human": 1,
+      "header": "[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity"
+    },
+    {
+      "sample_id": "HV-061",
+      "benchmark": "Beijing-100",
+      "qid": "EXT-BJ-094",
+      "task_type": "T5_unanswerable",
+      "pred": 0,
+      "human": 1,
+      "header": "[Qwen | Ours] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity"
+    },
+    {
+      "sample_id": "HV-080",
+      "benchmark": "Main-400",
+      "qid": "TST-365",
+      "task_type": "T5_unanswerable",
+      "pred": 0,
+      "human": 1,
+      "header": "[Qwen | B3] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity"
+    },
+    {
+      "sample_id": "HV-082",
+      "benchmark": "Main-400",
+      "qid": "TST-375",
+      "task_type": "T5_unanswerable",
+      "pred": 0,
+      "human": 1,
+      "header": "[Qwen | B8] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity"
+    },
+    {
+      "sample_id": "HV-088",
+      "benchmark": "Beijing-100",
+      "qid": "EXT-BJ-092",
+      "task_type": "T5_unanswerable",
+      "pred": 0,
+      "human": 1,
+      "header": "[DeepSeek | Ours] abstained=True | final_number=None | final_unit= | reason=fabricated_quantity"
+    },
+    {
+      "sample_id": "HV-089",
+      "benchmark": "Main-400",
+      "qid": "TST-112",
+      "task_type": "T2_static",
+      "pred": 0,
+      "human": 1,
+      "header": "[Qwen | Ours] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch"
+    },
+    {
+      "sample_id": "HV-090",
+      "benchmark": "Main-400",
+      "qid": "TST-243",
+      "task_type": "T4_aggregation",
+      "pred": 0,
+      "human": 1,
+      "header": "[DeepSeek | B3] abstained=False | final_number=None | final_unit= | reason=descriptive_mismatch"
+    }
+  ]
+}
