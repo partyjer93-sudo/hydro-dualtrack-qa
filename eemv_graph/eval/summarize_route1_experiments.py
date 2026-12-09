@@ -200,15 +200,16 @@ def main() -> None:
     for i, hp in zip(fam_kimi_idxs, holm([kimi_contrasts[i]["raw_p"] for i in fam_kimi_idxs])):
         kimi_contrasts[i]["holm_4test_p"] = round(hp, 6)
 
-    # DB integrity & API call ledger
-    db = sqlite3.connect(EEMV_DIR / "cache" / "llm_cache_v4_4_route1.sqlite")
-    db_stats = db.execute(
-        "SELECT request_model, response_model, system_fingerprint, COUNT(*), SUM(input_tokens), SUM(output_tokens), AVG(latency_ms) "
-        "FROM llm_cache_route1 GROUP BY request_model, response_model, system_fingerprint"
-    ).fetchall()
-
-    out = {
-        "sqlite_cache_audit": [
+    # DB integrity & API call ledger (falls back to archived summary ledger when SQLite cache is omitted in lightweight release)
+    db_path = EEMV_DIR / "cache" / "llm_cache_v4_4_route1.sqlite"
+    summary_path = AUDIT_DIR / "route1_full_experiments_summary.json"
+    if db_path.exists():
+        db = sqlite3.connect(db_path)
+        db_stats = db.execute(
+            "SELECT request_model, response_model, system_fingerprint, COUNT(*), SUM(input_tokens), SUM(output_tokens), AVG(latency_ms) "
+            "FROM llm_cache_route1 GROUP BY request_model, response_model, system_fingerprint"
+        ).fetchall()
+        sqlite_audit = [
             {
                 "request_model": r[0],
                 "response_model": r[1],
@@ -219,7 +220,14 @@ def main() -> None:
                 "avg_latency_ms": round(r[6], 2),
             }
             for r in db_stats
-        ],
+        ]
+    elif summary_path.exists():
+        sqlite_audit = json.loads(summary_path.read_text(encoding="utf-8")).get("sqlite_cache_audit", [])
+    else:
+        sqlite_audit = []
+
+    out = {
+        "sqlite_cache_audit": sqlite_audit,
         "experiment_a_full_context": {
             "context_metadata": full_ctx_data["context_metadata"],
             "summaries_by_model": exp_a_summary,
